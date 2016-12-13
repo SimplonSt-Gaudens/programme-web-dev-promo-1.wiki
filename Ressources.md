@@ -31,8 +31,8 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [Unix](http://www.audeladelherbeseche.fr/unix/index.html)
 * [:tv: Inside You're computer (4mn)](https://www.youtube.com/watch?v=AkFi90lZmXA)
 * [OC Reprennez le controle à l'aide de linux](https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux)
-* [History of the Computer](http://www.jeremymeyers.com/comp/)
-* [Cathédrale du bazar](http://www.linux-france.org/article/these/cathedrale-bazar/cathedrale-bazar.html)
+* [:book: History of the Computer :clock1030:](http://www.jeremymeyers.com/comp/)
+* [:book: Cathédrale du bazar](http://www.linux-france.org/article/these/cathedrale-bazar/cathedrale-bazar.html)
  
 
 
