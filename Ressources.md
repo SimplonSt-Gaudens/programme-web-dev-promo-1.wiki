@@ -65,6 +65,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [Apprendre le css MDN](https://developer.mozilla.org/fr/Apprendre/CSS)
 * [Getting started ](https://docs.webplatform.org/wiki/guides/getting_started_with_css)
 * [CSS tutorials](https://docs.webplatform.org/wiki/css/tutorials)
+* [Générateur de box-shadow](https://developer.mozilla.org/fr/docs/Web/CSS/Mod%C3%A8le_de_bo%C3%AEte_CSS/G%C3%A9n%C3%A9rateur_box-shadow)
 
 * [CSS Dinner](http://flukeout.github.io/)
 * [Learn layout](http://learnlayout.com)
