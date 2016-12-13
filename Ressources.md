@@ -18,6 +18,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [:book: Historique détails :clock1: ](http://www.internetsociety.org/fr/internet/qu’est-ce-que-l’internet/histoire-de-l’internet/un-bref-historique-de-linternet)
 * [Fonctionnement du web ](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Le_fonctionnement_du_Web)
 * [What is the World Wide web : 4mn](https://www.youtube.com/watch?v=J8hzJxb0rpc)
+* [What is a hacker ?](https://www.cs.berkeley.edu/~bh/hacker.html)
 
 
 # Linux
@@ -27,6 +28,12 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [Documentation apt-get](https://doc.ubuntu-fr.org/apt-get)
 * [Documentation dpkg](https://doc.ubuntu-fr.org/dpkg)
 * [Shortcut Sublime Text](http://docs.sublimetext.info/en/latest/reference/keyboard_shortcuts_win.html)
+* [Unix](http://www.audeladelherbeseche.fr/unix/index.html)
+* [:tv: Inside You're computer (4mn)](https://www.youtube.com/watch?v=AkFi90lZmXA)
+* [OC Reprennez le controle à l'aide de linux](https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux)
+* [History of the Computer](http://www.jeremymeyers.com/comp/)
+* [Cathédrale du bazar](http://www.linux-france.org/article/these/cathedrale-bazar/cathedrale-bazar.html)
+ 
 
 
 # CLI
@@ -167,6 +174,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [What is kanban](http://kanbanblog.com/explained/)
 * [Kanban](https://www.atlassian.com/agile/kanban)
 * [What is kanban board](https://leankit.com/learn/kanban/kanban-board/)
+* [Comment poser des questions de manière intelligente](http://www.linux-france.org/article/these/smart-questions/smart-questions-fr.html)
 
 
 # Misc & WTF
