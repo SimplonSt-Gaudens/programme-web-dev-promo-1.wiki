@@ -1,4 +1,4 @@
-# Semaine 1 (Prairie)
+# Semaine 3
 ## Objectifs
 * Retrouvailles avec Bootstrap
 * Découverte d’autres frameworks CSS   
