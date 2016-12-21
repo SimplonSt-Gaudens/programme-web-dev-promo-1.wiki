@@ -6,7 +6,7 @@ ___
 [Ressources](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Ressources)
 
 
-# Supports de cours
+# Programme
 ___
 
-[Supports](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Supports)
+[Programme](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Programme)
