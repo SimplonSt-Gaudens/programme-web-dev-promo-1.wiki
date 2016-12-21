@@ -3,5 +3,5 @@ Le programme, semaine par semaine.
 Pour la prairie (semaine 1 & 2), voir : https://github.com/SimplonSt-Gaudens/programme-web-dev
 ___
 
-[Semaine 3](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine 3)
-[Semaine 4](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine 4)
+* [Semaine 3](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine 3)
+* [Semaine 4](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine 4)
