@@ -6,15 +6,15 @@
 ## Mardi
 ### Installation des outils
 Installation des outils nécessaires pour son environnement de travail:
-* Caddy server <https://caddyserver.com/>
-* NodeJS <https://nodejs.org/en/>
-* NPM <https://www.npmjs.com/>
-* Browser-Sync <https://www.browsersync.io/>  
+* [Caddy server] <https://caddyserver.com/>
+* [NodeJS] <https://nodejs.org/en/>
+* [NPM] <https://www.npmjs.com/>
+* [Browser-Sync] <https://www.browsersync.io/>  
 
 ### Les différents frameworks
-* SemanticUI <http://semantic-ui.com/>
-* Zurb Foundation <http://foundation.zurb.com/>
-* Twitter Bootstarp <http://getbootstrap.com/>  
+* [SemanticUI] <http://semantic-ui.com/>
+* [Zurb Foundation] <http://foundation.zurb.com/>
+* [Twitter Bootstrap] <http://getbootstrap.com/>  
 
 ### Projet AirBnB
 Par groupe vous allez refaire le site de AirBnB avec les framework CSS qui vous seront assignés par table :
