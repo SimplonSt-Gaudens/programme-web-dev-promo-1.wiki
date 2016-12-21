@@ -26,7 +26,7 @@ Par groupe vous allez refaire le site de AirBnB avec les framework CSS qui vous 
 Rendu : ce soir minuit!  
 
 ## Mercredi
-### Projet AirBnB :+1:  le retour!
+### Projet AirBnB :  le retour!
 Par groupe vous allez refaire le site de AirBnB avec les framework CSS qui vous seront assignés par table. Cette fois, on fait tourner les frameworks
 * Table 1 : Semantic UI
 * Table 2 : Foundation
