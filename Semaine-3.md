@@ -40,7 +40,7 @@ Journée de team-building et apprendre à apprendre avec Victor.
 
 ## Vendredi
 
-Exercice intro au javascript [Mini-CRM]()
+Exercice intro au javascript [Mini-CRM](https://github.com/SimplonSt-Gaudens/mini-crm)
 
 ### Blast from the past
 Vous vous souvenez de la ToDoList en Js?
