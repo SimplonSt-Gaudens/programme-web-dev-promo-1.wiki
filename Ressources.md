@@ -151,6 +151,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [Cheatsheet - Assemble.io](http://assemble.io/docs/Cheatsheet-Markdown.html)
 # Mailing
 * [Good email copy](http://www.goodemailcopy.com/) Des exemples de mail bien conçus
+* [Jottings](https://jottings.co/) éditeur de markdown collaboratif
 
 
 # MVC
