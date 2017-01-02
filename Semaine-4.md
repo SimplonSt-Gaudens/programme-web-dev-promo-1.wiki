@@ -54,9 +54,8 @@ Node.js, c'est quoi?
 * http://www.w3resource.com/javascript-exercises/javascript-dom-exercises.php
 * [La calculatrice node.js] (https://github.com/SimplonSt-Gaudens/calc-node-correction)
 
-#### Correction des exercices rendus  
- 
-   
+#### Correction des exercices rendus   
+
 ### Mercredi
 #### jQuery, c'est parti!
 * [Présentation] (http://boulogne.simplon.co/wp-content/uploads/2016/01/Tutoriel-Javascript-JQuery-Consolidation.pdf)
