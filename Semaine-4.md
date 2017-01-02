@@ -12,7 +12,7 @@ En Javascript, écrire une fonction “masquer()” telle que :
 
 #### Manipuler le DOM
 * [Présentation](http://boulogne.simplon.co/wp-content/uploads/2015/12/Tutoriel-Javascript-DOM.pdf)
-* [Tester en ligne](https://jsfiddle.net/)  
+* [Tester en ligne : HyperDev!](https://gomix.com/)  
 
 ### Mercredi
 #### jQuery, c'est parti!
