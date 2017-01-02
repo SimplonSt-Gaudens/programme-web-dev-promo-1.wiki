@@ -86,7 +86,16 @@ En Javascript, écrire une fonction “maxEtMin()”telle que :
 * maxEtMin("1 9 3 4 -5"); // return "9 -5"  
 
 
+#### C'est beau, ça bouge : jQuery UI 
+* [Le site qui va bien] (https://jqueryui.com/)
+
+
 ### Vendredi
+#### Show & Tell  
+
+#### jQuery Mobile
+![ET phone home](http://orig11.deviantart.net/83c7/f/2013/134/5/f/et_phone_home_by_brandtk-d65asj0.jpg)
+* [Le site qui va bien] (http://demos.jquerymobile.com/1.0.1/)
 
 
 
