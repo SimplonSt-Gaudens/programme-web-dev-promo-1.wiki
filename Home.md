@@ -30,4 +30,4 @@ Chaque semaine :
 
 # Nos apprenants ont un incroyable talent (voire plusieurs)
 ___
-[Liens utiles pour chacun]
+[Liens utiles pour chacun] (https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Promo-%231)
