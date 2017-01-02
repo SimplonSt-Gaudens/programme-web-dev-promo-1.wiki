@@ -65,6 +65,14 @@ Hootsuite
 > Attention! Au cours de vos explorations pour vous former à jQuery, on vous parlera souvent d'AJAX. Pour l'instant, ne prêtez pas attention à cela. On en parlera plus tard.
 ![Run, you fools!](https://img.buzzfeed.com/buzzfeed-static/static/enhanced/terminal01/2011/4/28/16/enhanced-buzz-28256-1304022880-33.jpg)
 
+##### Pourquoi jQuery?
+* Un framework pour ne pas réinventer la roue
+* Faciliter la compatibilité avec les navigateurs
+* Rajouter des animations
+* Manipuler le DOM plus facilement
+* Avoir des outils pour les formulaires
+
+##### Plein de liens!
 * [Présentation] (http://boulogne.simplon.co/wp-content/uploads/2016/01/Tutoriel-Javascript-JQuery-Consolidation.pdf)
 * [Codecademy] (https://www.codecademy.com/learn/jquery)
 * [Site de référence] (http://learn.jquery.com/about-jquery/how-jquery-works/)  
@@ -72,6 +80,9 @@ Hootsuite
 * openclassrooms est toujours votre ami (pas autant que google mais presque)
 * [RTFM : l'API jQuery] (http://api.jquery.com/)
 * [Mémento jQuery] (https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/memento-des-principales-fonctions)
+
+##### Exercices à rendre dimanche 08/01
+* [J'aime les pandas] (https://github.com/SimplonSt-Gaudens/love-pandas)
 
 #### Révisions
 
