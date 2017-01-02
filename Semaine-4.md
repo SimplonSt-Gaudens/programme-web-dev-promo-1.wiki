@@ -54,7 +54,11 @@ Ouvrir la console dév.
 
 #### Exercices
 * http://www.w3resource.com/javascript-exercises/javascript-dom-exercises.php
-* [La calculatrice node.js] (https://github.com/SimplonSt-Gaudens/calc-node-correction)  
+* [La calculatrice node.js] (https://github.com/SimplonSt-Gaudens/calc-node-correction)
+
+#### Un mois plus tard...
+Reprenez votre CV, complétez-le et profitez d'un framework CSS au choix pour le rendre plus beau.
+Rendez-le pour dimanche 08/01.  
 
 
 ### Mercredi
@@ -83,6 +87,8 @@ Hootsuite
 
 ##### Exercices à rendre dimanche 08/01
 * [J'aime les pandas] (https://github.com/SimplonSt-Gaudens/love-pandas)
+* [Le bouton magique] (https://github.com/SimplonSt-Gaudens/jquery-switcher)
+* [Formulaire de bienvenue] (https://github.com/SimplonSt-Gaudens/jq-bienvenue)
 
 #### Révisions
 
@@ -98,8 +104,12 @@ En Javascript, écrire une fonction “maxEtMin()”telle que :
 * maxEtMin("1 9 3 4 -5"); // return "9 -5"  
 
 #### C'est beau, ça bouge : jQuery UI 
+Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices à rendre cette semaine?
 * [Le site qui va bien] (https://jqueryui.com/)
 
+##### Exercices à rendre dimanche 08/01
+* [Colors] (https://github.com/SimplonSt-Gaudens/jq-colors)
+* [La revanche du quatre-quarts] (https://github.com/SimplonSt-Gaudens/jq-cookie-clicker)
 
 ### Vendredi
 #### Show & Tell  
@@ -107,6 +117,11 @@ En Javascript, écrire une fonction “maxEtMin()”telle que :
 #### jQuery Mobile
 ![ET phone home](http://orig11.deviantart.net/83c7/f/2013/134/5/f/et_phone_home_by_brandtk-d65asj0.jpg)
 * [Le site qui va bien] (http://demos.jquerymobile.com/1.0.1/)
+
+#### Bonus
+* Vous avez déjà largement de quoi vous occuper mais pourquoi ne pas essayer de développer une version mobile pour l'un de vos projets?
+* Bonus du bonus : comment faire pour détecter automatiquement s'il faut utiliser la version mobile ou la version standard?
+
 
 
 
