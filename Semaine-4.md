@@ -4,17 +4,17 @@
 * Réaliser un programme complet
 * Se faciliter la vie avec jQuery  
 
-### Mardi
-#### Kata
+## Mardi
+### Kata
 En Javascript, écrire une fonction “masquer()” telle que : 
 * 1 string en entrée
 * remplace tous les caractères sauf les 4 derniers par “#”
 
-#### Révision express
+### Révision express
 Node.js, c'est quoi?  
 
-#### Quelques notions essentielles pour la suite
-#####Les types en Js
+### Quelques notions essentielles pour la suite
+####Les types en Js
 Dans l'adresse du navigateur, tapez about:blank
 Ouvrir la console dév.
 > var a = "hello";
@@ -41,42 +41,42 @@ Ouvrir la console dév.
 > 1 === "1"
 > 1 == "1"
 
-##### La coercition
+#### La coercition
 **Exercice :** créer une fonction qui prend deux objets en entrée et écrit dans la console si leur type est * identique ou pas.
 * pareil(2, 3); // le type est le même 
 * pareil(2,"2"); // le type est différent 
 
-#### Manipuler le DOM
+### Manipuler le DOM
 * [Présentation](http://boulogne.simplon.co/wp-content/uploads/2015/12/Tutoriel-Javascript-DOM.pdf)
 * [Tester en ligne : HyperDev!](https://gomix.com/)  
 
-#### Correction des exercices rendus   
+### Correction des exercices rendus   
 
-#### Exercices
+### Exercices
 * http://www.w3resource.com/javascript-exercises/javascript-dom-exercises.php
 * [La calculatrice node.js] (https://github.com/SimplonSt-Gaudens/calc-node-correction)
 
-#### Un mois plus tard...
+### Un mois plus tard...
 Reprenez votre CV, complétez-le et profitez d'un framework CSS au choix pour le rendre plus beau.
 Rendez-le pour dimanche 08/01.  
 
 
-### Mercredi
-#### Show & Tell 
+## Mercredi
+### Show & Tell 
 Hootsuite
 
-#### jQuery, c'est parti!
+### jQuery, c'est parti!
 > Attention! Au cours de vos explorations pour vous former à jQuery, on vous parlera souvent d'AJAX. Pour l'instant, ne prêtez pas attention à cela. On en parlera plus tard.
 ![Run, you fools!](https://img.buzzfeed.com/buzzfeed-static/static/enhanced/terminal01/2011/4/28/16/enhanced-buzz-28256-1304022880-33.jpg)
 
-##### Pourquoi jQuery?
+#### Pourquoi jQuery?
 * Un framework pour ne pas réinventer la roue
 * Faciliter la compatibilité avec les navigateurs
 * Rajouter des animations
 * Manipuler le DOM plus facilement
 * Avoir des outils pour les formulaires
 
-##### Plein de liens!
+#### Plein de liens!
 * [Présentation] (http://boulogne.simplon.co/wp-content/uploads/2016/01/Tutoriel-Javascript-JQuery-Consolidation.pdf)
 * [Codecademy] (https://www.codecademy.com/learn/jquery)
 * [Site de référence] (http://learn.jquery.com/about-jquery/how-jquery-works/)  
@@ -85,15 +85,15 @@ Hootsuite
 * [RTFM : l'API jQuery] (http://api.jquery.com/)
 * [Mémento jQuery] (https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/memento-des-principales-fonctions)
 
-##### Exercices à rendre dimanche 08/01
+#### Exercices à rendre dimanche 08/01
 * [J'aime les pandas] (https://github.com/SimplonSt-Gaudens/love-pandas)
 * [Le bouton magique] (https://github.com/SimplonSt-Gaudens/jquery-switcher)
 * [Formulaire de bienvenue] (https://github.com/SimplonSt-Gaudens/jq-bienvenue)
 
-#### Révisions
+### Révisions
 
-### Jeudi
-#### Randori
+## Jeudi
+### Randori
 En Javascript, écrire une fonction “maxEtMin()”telle que : 
 * 1 string constitué de chiffres séparés par des espaces en entrée
 * renvoie un string contenant le nombre le plus haut ainsi que le plus bas
@@ -103,22 +103,22 @@ En Javascript, écrire une fonction “maxEtMin()”telle que :
 * maxEtMin("1 2 -3 4 5"); // return "5 -3"
 * maxEtMin("1 9 3 4 -5"); // return "9 -5"  
 
-#### C'est beau, ça bouge : jQuery UI 
+### C'est beau, ça bouge : jQuery UI 
 Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices à rendre cette semaine?
 * [Le site qui va bien] (https://jqueryui.com/)
 
-##### Exercices à rendre dimanche 08/01
+#### Exercices à rendre dimanche 08/01
 * [Colors] (https://github.com/SimplonSt-Gaudens/jq-colors)
 * [La revanche du quatre-quarts] (https://github.com/SimplonSt-Gaudens/jq-cookie-clicker)
 
-### Vendredi
-#### Show & Tell  
+## Vendredi
+### Show & Tell  
 
-#### jQuery Mobile
+### jQuery Mobile
 ![ET phone home](http://orig11.deviantart.net/83c7/f/2013/134/5/f/et_phone_home_by_brandtk-d65asj0.jpg)
 * [Le site qui va bien] (http://demos.jquerymobile.com/1.0.1/)
 
-#### Bonus
+### Bonus
 * Vous avez déjà largement de quoi vous occuper mais pourquoi ne pas essayer de développer une version mobile pour l'un de vos projets?
 * Bonus du bonus : comment faire pour détecter automatiquement s'il faut utiliser la version mobile ou la version standard?
 
