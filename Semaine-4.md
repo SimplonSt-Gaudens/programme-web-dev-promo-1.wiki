@@ -18,7 +18,7 @@ En Javascript, écrire une fonction “masquer()” telle que :
 * http://www.w3resource.com/javascript-exercises/javascript-dom-exercises.php
 
 
-#### Correction des exercices rendus
+#### Correction des exercices rendus   
 
 ### Mercredi
 #### jQuery, c'est parti!
