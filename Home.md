@@ -25,3 +25,9 @@ Chaque semaine :
 * Mercredi : révisions en livecoding
 * Jeudi : randori
 * Vendredi : show & tell   
+
+
+
+# Nos apprenants ont un incroyable talent (voire plusieurs)
+___
+[Liens utiles pour chacun]
