@@ -1,5 +1,11 @@
 Welcome to the programme-web-dev wiki!
 
+# Deadlines
+___
+* Vendredi 30/12/2016 : défi_restaurent, calculatrice, nombre_mystere, scratch, todolist, défi_intégration
+* Lundi 02/01/2017 : questions (recherche doc)  
+
+
 # Tools
 ___
 
@@ -15,4 +21,4 @@ ___
 * Mardi : kata
 * Mercredi : révisions en livecoding
 * Jeudi : randori
-* Vendredi : show & tell
+* Vendredi : show & tell   
