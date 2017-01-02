@@ -10,6 +10,9 @@ En Javascript, écrire une fonction “masquer()” telle que :
 * 1 string en entrée
 * remplace tous les caractères sauf les 4 derniers par “#”
 
+#### Révision express
+Node.js, c'est quoi?  
+
 #### Quelques notions essentielles pour la suite
 #####Les types en Js
 Dans l'adresse du navigateur, tapez about:blank
@@ -43,18 +46,15 @@ Ouvrir la console dév.
 * pareil(2, 3); // le type est le même 
 * pareil(2,"2"); // le type est différent 
 
-#### Show & tell
-Node.js, c'est quoi?  
-
 #### Manipuler le DOM
 * [Présentation](http://boulogne.simplon.co/wp-content/uploads/2015/12/Tutoriel-Javascript-DOM.pdf)
 * [Tester en ligne : HyperDev!](https://gomix.com/)  
 
+#### Correction des exercices rendus   
+
 #### Exercices
 * http://www.w3resource.com/javascript-exercises/javascript-dom-exercises.php
-* [La calculatrice node.js] (https://github.com/SimplonSt-Gaudens/calc-node-correction)
-
-#### Correction des exercices rendus   
+* [La calculatrice node.js] (https://github.com/SimplonSt-Gaudens/calc-node-correction)  
 
 ### Mercredi
 #### jQuery, c'est parti!
