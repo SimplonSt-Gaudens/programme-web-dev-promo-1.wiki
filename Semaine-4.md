@@ -10,13 +10,16 @@ En Javascript, écrire une fonction “masquer()” telle que :
 * 1 string en entrée
 * remplace tous les caractères sauf les 4 derniers par “#”
 
+#### Show & tell
+Node.js, c'est quoi?  
+
 #### Manipuler le DOM
 * [Présentation](http://boulogne.simplon.co/wp-content/uploads/2015/12/Tutoriel-Javascript-DOM.pdf)
 * [Tester en ligne : HyperDev!](https://gomix.com/)  
 
 #### Exercices
 * http://www.w3resource.com/javascript-exercises/javascript-dom-exercises.php
-
+* [La calculatrice node.js] (https://github.com/SimplonSt-Gaudens/calc-node-correction)
 
 #### Correction des exercices rendus   
 
