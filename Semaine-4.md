@@ -11,12 +11,11 @@ En Javascript, écrire une fonction “masquer()” telle que :
 * remplace tous les caractères sauf les 4 derniers par “#”
 
 #### Quelques notions essentielles pour la suite
-Les types en Js
-> // Dans l'adresse du navigateur tapez about:blank
-> // Ouvrir la console dév.
+#####Les types en Js
+Dans l'adresse du navigateur, tapez about:blank
+Ouvrir la console dév.
 > var a = "hello";
 > a;
-
 > typeof a;
 
 > var b;
@@ -38,27 +37,11 @@ Les types en Js
 
 > 1 === "1"
 > 1 == "1"
-La coercission
-/*
-Dans un nouveau fichier pareil.js
-créer une fonction qui prend deux arguments, et qui
-console.log("le type est le meme") si le type 
-des deux variable est similaires 
-*/
-if(parseInt("32", 10) === 32) {}
-if("32" == 32) {}
 
-// correction
-function pareil(a, b) {
-    if (typeof a === typeof b) {
-        console.log('le type est le meme')
-    } else {
-        console.log('le type est different')
-    }
-}
-
-pareil(2, 3); // le type est le meme
-pareil(2,"2"); // le type est différent
+##### La coercition
+**Exercice :** créer une fonction qui prend deux objets en entrée et écrit dans la console si leur type est * identique ou pas.
+* pareil(2, 3); // le type est le même 
+* pareil(2,"2"); // le type est différent 
 
 #### Show & tell
 Node.js, c'est quoi?  
