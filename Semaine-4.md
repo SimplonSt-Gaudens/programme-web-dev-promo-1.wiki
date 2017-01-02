@@ -11,10 +11,15 @@ En Javascript, écrire une fonction “masquer()” telle que :
 * remplace tous les caractères sauf les 4 derniers par “#”
 
 #### Manipuler le DOM
-[Présentation](http://boulogne.simplon.co/wp-content/uploads/2015/12/Tutoriel-Javascript-DOM.pdf)
-[Tester en ligne](https://jsfiddle.net/)  
+* [Présentation](http://boulogne.simplon.co/wp-content/uploads/2015/12/Tutoriel-Javascript-DOM.pdf)
+* [Tester en ligne](https://jsfiddle.net/)  
 
 ### Mercredi
+#### jQuery, c'est parti!
+* [Présentation] (http://boulogne.simplon.co/wp-content/uploads/2016/01/Tutoriel-Javascript-JQuery-Consolidation.pdf)
+* [Codecademy] (https://www.codecademy.com/learn/jquery)
+* [Site de référence] (http://learn.jquery.com/about-jquery/how-jquery-works/)  
+
 
 ### Jeudi
 #### Randori
@@ -25,7 +30,7 @@ En Javascript, écrire une fonction “maxEtMin()”telle que :
 **Exemple**
 * maxEtMin("1 2 3 4 5"); // return "5 1"
 * maxEtMin("1 2 -3 4 5"); // return "5 -3"
-* maxEtMin("1 9 3 4 -5"); // return "9 -5"
+* maxEtMin("1 9 3 4 -5"); // return "9 -5"  
 
 
 ### Vendredi
