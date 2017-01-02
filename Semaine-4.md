@@ -50,15 +50,15 @@ Ouvrir la console dév.
 * [Présentation](http://boulogne.simplon.co/wp-content/uploads/2015/12/Tutoriel-Javascript-DOM.pdf)
 * [Tester en ligne : HyperDev!](https://gomix.com/)  
 
-### Correction des exercices rendus   
-
 ### Exercices
 * http://www.w3resource.com/javascript-exercises/javascript-dom-exercises.php
 * [La calculatrice node.js] (https://github.com/SimplonSt-Gaudens/calc-node-correction)
 
 ### Un mois plus tard...
 Reprenez votre CV, complétez-le et profitez d'un framework CSS au choix pour le rendre plus beau.
-Rendez-le pour dimanche 08/01.  
+Rendez-le pour dimanche 08/01. 
+
+### Correction des exercices rendus    
 
 
 ## Mercredi
