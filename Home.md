@@ -17,7 +17,7 @@ ___
 # Programme
 ___
 
-[Programme](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Programme)
+[Programme semaine par semaine](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Programme)
 
 Chaque semaine : 
 * Lundi : correction des exercices
