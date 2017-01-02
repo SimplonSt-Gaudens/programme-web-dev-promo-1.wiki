@@ -56,12 +56,18 @@ Ouvrir la console dév.
 * http://www.w3resource.com/javascript-exercises/javascript-dom-exercises.php
 * [La calculatrice node.js] (https://github.com/SimplonSt-Gaudens/calc-node-correction)  
 
+
 ### Mercredi
+#### Show & Tell 
+Hootsuite
+
 #### jQuery, c'est parti!
 * [Présentation] (http://boulogne.simplon.co/wp-content/uploads/2016/01/Tutoriel-Javascript-JQuery-Consolidation.pdf)
 * [Codecademy] (https://www.codecademy.com/learn/jquery)
 * [Site de référence] (http://learn.jquery.com/about-jquery/how-jquery-works/)  
 * [Tutoriels pour jQuery] (https://www.grafikart.fr/tutoriels/jquery)
+
+#### Révisions
 
 ### Jeudi
 #### Randori
