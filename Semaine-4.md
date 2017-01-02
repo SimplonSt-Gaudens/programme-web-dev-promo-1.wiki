@@ -12,32 +12,32 @@ En Javascript, écrire une fonction “masquer()” telle que :
 
 #### Quelques notions essentielles pour la suite
 Les types en Js
-`// Dans l'adresse du navigateur tapez about:blank`
-`// Ouvrir la console dév.`
-`var a = "hello";`
-`a;`
+> // Dans l'adresse du navigateur tapez about:blank
+> // Ouvrir la console dév.
+> var a = "hello";
+> a;
 
-`typeof a;`
+> typeof a;
 
-`var b;`
-`typeof b;`
+> var b;
+> typeof b;
 
-`var c = function(){};`
-`typeof c;`
-`typeof c();`
+> var c = function(){};
+> typeof c;
+> typeof c();
 
-`var d = function(){return 1;};`
-`typeof d;`
-`typeof d();`
+> var d = function(){return 1;};
+> typeof d;
+> typeof d();
 
-`var e = function(){return "hello";}`
-`typeof e();`
+> var e = function(){return "hello";}
+> typeof e();
 
-`typeof 1;`
-`typeof "1";`
+> typeof 1;
+> typeof "1";
 
-`1 === "1"`
-`1 == "1"`
+> 1 === "1"
+> 1 == "1"
 La coercission
 /*
 Dans un nouveau fichier pareil.js
