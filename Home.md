@@ -17,6 +17,7 @@ ___
 
 [Programme](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Programme)
 
+Chaque semaine : 
 * Lundi : correction des exercices
 * Mardi : kata
 * Mercredi : révisions en livecoding
