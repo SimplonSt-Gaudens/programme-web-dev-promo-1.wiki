@@ -14,12 +14,17 @@ En Javascript, écrire une fonction “masquer()” telle que :
 * [Présentation](http://boulogne.simplon.co/wp-content/uploads/2015/12/Tutoriel-Javascript-DOM.pdf)
 * [Tester en ligne : HyperDev!](https://gomix.com/)  
 
+#### Correction des exercices
+
 ### Mercredi
 #### jQuery, c'est parti!
 * [Présentation] (http://boulogne.simplon.co/wp-content/uploads/2016/01/Tutoriel-Javascript-JQuery-Consolidation.pdf)
 * [Codecademy] (https://www.codecademy.com/learn/jquery)
 * [Site de référence] (http://learn.jquery.com/about-jquery/how-jquery-works/)  
+* [Tutoriels pour jQuery] (https://www.grafikart.fr/tutoriels/jquery)
 
+#### Exercices
+* http://www.w3resource.com/javascript-exercises/javascript-dom-exercises.php
 
 ### Jeudi
 #### Randori
