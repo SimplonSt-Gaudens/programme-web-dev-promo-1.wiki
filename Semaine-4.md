@@ -4,11 +4,31 @@
 * Réaliser un programme complet
 * Se faciliter la vie avec jQuery  
 
-### Lundi
+### Mardi
 #### Kata
 En Javascript, écrire une fonction “masquer()” telle que : 
 * 1 string en entrée
 * remplace tous les caractères sauf les 4 derniers par “#”
+
+#### Manipuler le DOM
+[Présentation](http://boulogne.simplon.co/wp-content/uploads/2015/12/Tutoriel-Javascript-DOM.pdf)
+[Tester en ligne](https://jsfiddle.net/)  
+
+### Mercredi
+
+### Jeudi
+#### Randori
+En Javascript, écrire une fonction “maxEtMin()”telle que : 
+* 1 string constitué de chiffres séparés par des espaces en entrée
+* renvoie un string contenant le nombre le plus haut ainsi que le plus bas
+
+**Exemple**
+* maxEtMin("1 2 3 4 5"); // return "5 1"
+* maxEtMin("1 2 -3 4 5"); // return "5 -3"
+* maxEtMin("1 9 3 4 -5"); // return "9 -5"
+
+
+### Vendredi
 
 
 
