@@ -71,6 +71,7 @@ Attention! Au cours de vos explorations pour vous former à jQuery, on vous parl
 * [Tutoriels pour jQuery] (https://www.grafikart.fr/tutoriels/jquery)
 * openclassrooms est toujours votre ami (pas autant que google mais presque)
 * [RTFM : l'API jQuery] (http://api.jquery.com/)
+* [Mémento jQuery] (https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/memento-des-principales-fonctions)
 
 #### Révisions
 
@@ -84,7 +85,6 @@ En Javascript, écrire une fonction “maxEtMin()”telle que :
 * maxEtMin("1 2 3 4 5"); // return "5 1"
 * maxEtMin("1 2 -3 4 5"); // return "5 -3"
 * maxEtMin("1 9 3 4 -5"); // return "9 -5"  
-
 
 #### C'est beau, ça bouge : jQuery UI 
 * [Le site qui va bien] (https://jqueryui.com/)
