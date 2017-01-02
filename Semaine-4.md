@@ -67,6 +67,7 @@ Hootsuite
 * [Site de référence] (http://learn.jquery.com/about-jquery/how-jquery-works/)  
 * [Tutoriels pour jQuery] (https://www.grafikart.fr/tutoriels/jquery)
 * openclassrooms est toujours votre ami (pas autant que google mais presque)
+* [RTFM : l'API jQuery] (http://api.jquery.com/)
 
 #### Révisions
 
