@@ -19,6 +19,31 @@ Il s'agit d'un espace de pixels prédéfinit dans le html et initialement transp
 * [Un tuto rapide] (https://openclassrooms.com/courses/la-balise-canvas-avec-javascript)
 * [API] (https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
 
+#### Entraînement
+* Dessinez le logo de Simplon Occitanie avec canvas.
+
+## Mardi
+### Kata
+
+#### Paint canvas
+* Par groupes de 3 ou 4, avec la méthodo Scrum, développez votre version du logiciel Paint en HTML/CSS/Js grâce à Canvas. Projet à rendre pour dimanche 15/01.
+* Découpez le projet en étapes : quelles fonctionnalités? A quoi ressemble l'IHM? -> un seul wireframe
+* Déduisez-en les tâches à effectuer et répartissez-les dans le groupe.
+* Et si vous utilisiez HyperDev pour bosser ensemble en direct?
+* **Bonus : ** est-ce que votre Paint fonctionne sur mobile? Pouvez-vous enregistrer ce que vous avez fait?
+
+## Mercredi
+### Révisions
+
+## Jeudi
+### Randori
+### Point d'avancement sur Paint Canvas
+
+## Vendredi
+### Show & tell
+
+
+
 
 
 
