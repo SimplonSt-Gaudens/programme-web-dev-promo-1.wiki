@@ -17,9 +17,18 @@ https://github.com/jefb31
 https://jeromeguiraudweb.wordpress.com/
 https://github.com/JGuiraud
 
+## Lesly
+https://github.com/LeslyK
+
+## Kevin
+https://github.com/Kevinp31800
+
 ## Odile
 http://odile-cadiou.blogspot.fr/
 https://github.com/Dilou89
+
+## Patrick
+https://github.com/Patrick31000
 
 ## Quentin
 https://github.com/qgouaze
