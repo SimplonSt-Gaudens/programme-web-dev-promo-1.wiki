@@ -1,52 +1,52 @@
 Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 
 ## Aymeric
-https://sites.google.com/site/aymeric31000/home
-https://github.com/Aymeric31
+* https://sites.google.com/site/aymeric31000/home
+* https://github.com/Aymeric31
 
 ## Carole
-https://github.com/carole1975
+* https://github.com/carole1975
 
 ## Cyril
-https://github.com/CyrilDenoyelle
+* https://github.com/CyrilDenoyelle
 
 ## David
-https://github.com/ddiez31
+* https://github.com/ddiez31
 
 ## Gena
-https://sites.google.com/view/gena99/
-https://github.com/Gena99
+* https://sites.google.com/view/gena99/
+* https://github.com/Gena99
 
 ## Jean-François
-https://github.com/jefb31
+* https://github.com/jefb31
 
 ## Jérôme
-https://jeromeguiraudweb.wordpress.com/
-https://github.com/JGuiraud
+* https://jeromeguiraudweb.wordpress.com/
+* https://github.com/JGuiraud
 
 ## Julien
-https://github.com/julien31210
+* https://github.com/julien31210
 
 ## Lesly
-https://github.com/LeslyK
+* https://github.com/LeslyK
 
 ## Kevin
-https://github.com/Kevinp31800
+* https://github.com/Kevinp31800
 
 ## Odile
-http://odile-cadiou.blogspot.fr/
-https://github.com/Dilou89
+* http://odile-cadiou.blogspot.fr/
+* https://github.com/Dilou89
 
 ## Patrick
-https://github.com/Patrick31000
+* https://github.com/Patrick31000
 
 ## Quentin
-https://github.com/qgouaze
+* https://github.com/qgouaze
 
 ## Raphaël
-https://sites.google.com/site/blographaelmoudens/
-https://github.com/raphael1979
+* https://sites.google.com/site/blographaelmoudens/
+* https://github.com/raphael1979
 
 ## Thibault
-https://maformationsimplon.wordpress.com/
-https://github.com/ThibaultDBVLL
+* https://maformationsimplon.wordpress.com/
+* https://github.com/ThibaultDBVLL
