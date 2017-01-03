@@ -6,6 +6,8 @@ ___
 
 * Vendredi 30/12/2016 : défi_restaurent, calculatrice, nombre_mystere, scratch, todolist, défi_intégration
 * Lundi 02/01/2017 : questions (recherche doc)  
+* Mardi 03/01/2017 : exercice js pour vérif type identique.
+* Dimanche 08/01 : CV mis à jour, lien vers le blog avec au moins deux articles.
 
 
 # Tools
