@@ -2,6 +2,12 @@ Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 
 ## Aymeric
 https://sites.google.com/site/aymeric31000/home
+https://github.com/Aymeric31
+
+## Carole
+https://github.com/carole1975
+
+## Cyril
 
 ## David
 https://github.com/ddiez31
@@ -16,6 +22,8 @@ https://github.com/jefb31
 ## Jérôme
 https://jeromeguiraudweb.wordpress.com/
 https://github.com/JGuiraud
+
+## Julien
 
 ## Lesly
 https://github.com/LeslyK
@@ -39,3 +47,4 @@ https://github.com/raphael1979
 
 ## Thibault
 https://maformationsimplon.wordpress.com/
+https://github.com/ThibaultDBVLL
