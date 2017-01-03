@@ -1,0 +1,23 @@
+# Semaine 5
+## Objectifs 
+* Encore et toujours du javascript
+* Découvrir Canvas  
+
+## Lundi
+### Correction des exercices
+
+### Découvrir Canvas en douceur
+
+#### Qu'est-ce que Canvas ?
+Il s'agit d'un espace de pixels prédéfinit dans le html et initialement transparent. Cela fonctionne en symbiose avec du code JavaScript pour réaliser un bon nombre de fonctions graphiques directement dans notre page. Canvas permet donc la création de dessins 2D voir 3D (mais pour l'instant nous allons rester sur un tutoriel 2D) directement dans le navigateur, allant du simple tracé jusqu’à des animations.
+
+#### Présentation détaillée
+[Lien vers le diaporama de présentation] (http://boulogne.simplon.co/wp-content/uploads/2015/12/Tutoriel-HTML5JS-Canvas-partie-1.pdf)
+
+#### Liens
+* [Un exemple simple] (https://gomix.com/#!/project/crabby-border)
+
+
+
+
+
