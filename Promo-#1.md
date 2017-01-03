@@ -8,6 +8,7 @@ https://github.com/Aymeric31
 https://github.com/carole1975
 
 ## Cyril
+https://github.com/CyrilDenoyelle
 
 ## David
 https://github.com/ddiez31
@@ -24,6 +25,7 @@ https://jeromeguiraudweb.wordpress.com/
 https://github.com/JGuiraud
 
 ## Julien
+https://github.com/julien31210
 
 ## Lesly
 https://github.com/LeslyK
