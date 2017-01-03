@@ -56,13 +56,13 @@ Ouvrir la console dév.
 
 ### Un mois plus tard...
 Reprenez votre CV, complétez-le et profitez d'un framework CSS au choix pour le rendre plus beau.
-Rendez-le pour dimanche 08/01. 
-
-### Correction des exercices rendus    
+Rendez-le pour dimanche 08/01.  
 
 
-## Mercredi
-### Show & Tell 
+## Mercredi  
+### Point matos   
+### Révisions /correction des exercices rendus   
+### Show & Tell  
 Hootsuite
 
 ### jQuery, c'est parti!
@@ -89,8 +89,6 @@ Hootsuite
 * [J'aime les pandas] (https://github.com/SimplonSt-Gaudens/love-pandas)
 * [Le bouton magique] (https://github.com/SimplonSt-Gaudens/jquery-switcher)
 * [Formulaire de bienvenue] (https://github.com/SimplonSt-Gaudens/jq-bienvenue)
-
-### Révisions
 
 ## Jeudi
 ### Randori
