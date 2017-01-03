@@ -16,6 +16,8 @@ Il s'agit d'un espace de pixels prédéfinit dans le html et initialement transp
 
 #### Liens
 * [Un exemple simple] (https://gomix.com/#!/project/crabby-border)
+* [Un tuto rapide] (https://openclassrooms.com/courses/la-balise-canvas-avec-javascript)
+* [API] (https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
 
 
 
