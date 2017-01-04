@@ -111,6 +111,7 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices Ã
 
 ## Vendredi
 ### Show & Tell  
+* Visual Studio Code par David
 
 ### jQuery Mobile
 ![ET phone home](http://orig11.deviantart.net/83c7/f/2013/134/5/f/et_phone_home_by_brandtk-d65asj0.jpg)
