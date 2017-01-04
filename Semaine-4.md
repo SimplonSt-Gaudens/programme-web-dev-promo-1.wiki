@@ -91,6 +91,9 @@ Hootsuite
 * [Formulaire de bienvenue] (https://github.com/SimplonSt-Gaudens/jq-bienvenue)
 
 ## Jeudi
+### Le moment rassurant
+![Not alone](http://www.nobledeedsandhotbaths.com/wp-content/uploads/2015/03/keep-calm-cause-you-are-not-alone.jpg)
+* [Le désespoir du développeur] (https://www.vikingcodeschool.com/posts/why-learning-to-code-is-so-damn-hard)
 ### Randori
 En Javascript, écrire une fonction “maxEtMin()”telle que : 
 * 1 string constitué de chiffres séparés par des espaces en entrée
