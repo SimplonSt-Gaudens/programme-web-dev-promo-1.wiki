@@ -95,7 +95,6 @@ Hootsuite
 ### Le moment rassurant
 ![Not alone](http://www.nobledeedsandhotbaths.com/wp-content/uploads/2015/03/keep-calm-cause-you-are-not-alone.jpg)
 * [Le désespoir du développeur] (https://www.vikingcodeschool.com/posts/why-learning-to-code-is-so-damn-hard)  
-* [Le meilleur framework pour apprendre Javascript!] (http://vanilla-js.com/)
 
 ### Randori
 En Javascript, écrire une fonction “maxEtMin()”telle que : 
