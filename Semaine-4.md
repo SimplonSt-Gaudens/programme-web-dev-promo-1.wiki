@@ -125,6 +125,7 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 ### Bonus
 * Vous avez déjà largement de quoi vous occuper mais pourquoi ne pas essayer de développer une version mobile pour l'un de vos projets?
 * Bonus du bonus : comment faire pour détecter automatiquement s'il faut utiliser la version mobile ou la version standard?
+* (Envie de réaliser une carte de voeux pour l'Ecole du Numérique?) [http://putaindecode.io/fr/articles/js/de-jquery-a-vanillajs/] C'est l'occasion de mettre en avant votre formation alors n'hésitez pas!
 
 
 
