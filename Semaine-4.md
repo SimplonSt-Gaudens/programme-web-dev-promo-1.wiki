@@ -86,6 +86,10 @@ Hootsuite
 * [RTFM : l'API jQuery] (http://api.jquery.com/)
 * [Mémento jQuery] (https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/memento-des-principales-fonctions)
 
+#### Debug
+![Bug](http://www.mongodbspain.com/wp-content/uploads/2014/02/2585-dbe24bb5_680_400.jpg)
+* [Le mode d'emploi] (https://developers.google.com/web/tools/chrome-devtools/javascript/add-breakpoints)
+
 #### Exercices à rendre dimanche 08/01
 * [J'aime les pandas] (https://github.com/SimplonSt-Gaudens/love-pandas)
 * [Le bouton magique] (https://github.com/SimplonSt-Gaudens/jquery-switcher)
