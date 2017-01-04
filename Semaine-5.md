@@ -24,8 +24,15 @@ Il s'agit d'un espace de pixels prédéfinit dans le html et initialement transp
 
 ## Mardi
 ### Kata
+Grâce à une fonction findUniq(), trouvez le nombre unique dans une liste de nombres.
+Exemple :   
+ 
+       findUniq([ 1, 1, 1, 2, 1, 1 ]) === 2
+       findUniq([ 0, 0, 0.55, 0, 0 ]) === 0.55    
+       findUniq([ 1, 3, 1, 2, 3, 1 ]) === 2
 
-#### Paint canvas
+
+### Projet : paint canvas
 * Par groupes de 3 ou 4, avec la méthodo Scrum, développez votre version du logiciel Paint en HTML/CSS/Js grâce à Canvas. Projet à rendre pour dimanche 15/01.
 * Découpez le projet en étapes : quelles fonctionnalités? A quoi ressemble l'IHM? -> un seul wireframe
 * Déduisez-en les tâches à effectuer et répartissez-les dans le groupe.
