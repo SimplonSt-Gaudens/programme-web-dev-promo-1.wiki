@@ -23,13 +23,13 @@ Il s'agit d'un espace de pixels prédéfinit dans le html et initialement transp
 * Dessinez le logo de Simplon Occitanie avec canvas.
 
 ## Mardi
-### Kata
-Grâce à une fonction findUniq(), trouvez le nombre unique dans une liste de nombres.
+### Kata : nombre unique
+Grâce à une fonction findUniqNumber(), trouvez le nombre unique dans une liste de nombres.
 Exemple :   
  
-       findUniq([ 1, 1, 1, 2, 1, 1 ]) === 2
-       findUniq([ 0, 0, 0.55, 0, 0 ]) === 0.55    
-       findUniq([ 1, 3, 1, 2, 3, 1 ]) === 2
+       findUniqNumber([ 1, 1, 1, 2, 1, 1 ]) === 2
+       findUniqNumber([ 0, 0, 0.55, 0, 0 ]) === 0.55    
+       findUniqNumber([ 1, 3, 1, 2, 3, 1 ]) === 2
 
 
 ### Projet : paint canvas
@@ -40,10 +40,17 @@ Exemple :
 * **Bonus : ** est-ce que votre Paint fonctionne sur mobile? Pouvez-vous enregistrer ce que vous avez fait?
 
 ## Mercredi
+### Paint canvas : les fonctionnalités
+* Rapide tour de table pour liste l'ensemble des fonctionnalités auxquelles chacun a pensé, histoire d'être sûr de n'avoir rien oublié.  
+
 ### Révisions
 
 ## Jeudi
-### Randori
+### Randori : String unique
+Grâce à une fonction findUniqString(), trouvez le string unique qui n'est pas composé des mêmes caractères que les autres strings de la liste.
+findUniqString([ 'Aa', 'aaa', 'aaaaa', 'BbBb', 'Aaaa', 'AaAaAa', 'a' ]) === 'BbBb'
+findUniqString([ 'abc', 'acb', 'bac', 'foo', 'bca', 'cab', 'cba' ]) === 'foo'   
+
 ### Point d'avancement sur Paint Canvas
 
 ## Vendredi
