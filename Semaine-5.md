@@ -35,8 +35,10 @@ Exemple :
 ### Projet : paint canvas
 * Par groupes de 3 ou 4, avec la méthodo Scrum, développez votre version du logiciel Paint en HTML/CSS/Js grâce à Canvas. Projet à rendre pour dimanche 15/01.
 * Découpez le projet en étapes : quelles fonctionnalités? A quoi ressemble l'IHM? -> un seul wireframe
+* Regardez du côté de ce genre d'outils pour voir ce que vous pouvez faire.
 * Déduisez-en les tâches à effectuer et répartissez-les dans le groupe.
 * Et si vous utilisiez HyperDev pour bosser ensemble en direct?
+* Lundi prochain on compare ce qu'ont fait les différents groupes!
 * **Bonus : ** est-ce que votre Paint fonctionne sur mobile? Pouvez-vous enregistrer ce que vous avez fait?
 
 ## Mercredi
