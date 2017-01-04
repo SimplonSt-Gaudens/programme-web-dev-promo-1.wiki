@@ -88,7 +88,7 @@ Hootsuite
 
 #### Debug
 ![Bug](http://www.mongodbspain.com/wp-content/uploads/2014/02/2585-dbe24bb5_680_400.jpg)
-* [Le mode d'emploi] (https://developers.google.com/web/tools/chrome-devtools/javascript/add-breakpoints)
+* [Le debugger de ChromeDevTools] (https://developers.google.com/web/tools/chrome-devtools/javascript/add-breakpoints)
 
 #### Exercices à rendre dimanche 08/01
 * [J'aime les pandas] (https://github.com/SimplonSt-Gaudens/love-pandas)
