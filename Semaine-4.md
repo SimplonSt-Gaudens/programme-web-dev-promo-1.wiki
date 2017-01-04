@@ -78,6 +78,7 @@ Hootsuite
 
 #### Plein de liens!
 * [Présentation] (http://boulogne.simplon.co/wp-content/uploads/2016/01/Tutoriel-Javascript-JQuery-Consolidation.pdf)
+* [En bref] (http://putaindecode.io/fr/articles/js/de-jquery-a-vanillajs/)
 * [Codecademy] (https://www.codecademy.com/learn/jquery)
 * [Site de référence] (http://learn.jquery.com/about-jquery/how-jquery-works/)  
 * [Tutoriels pour jQuery] (https://www.grafikart.fr/tutoriels/jquery)
