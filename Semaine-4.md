@@ -116,7 +116,7 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 
 ### UX? UI?
 ![UX UI](http://blog.lunaweb.fr/wp-content/uploads/2013/02/UX-UI-Infographie.png)
-* [http://blogdummi.fr/infographie/ux-design-comprendre-design-experience-10-images/] (Comprendre la différence en quelques images)
+* [Comprendre la différence en quelques images] (http://blogdummi.fr/infographie/ux-design-comprendre-design-experience-10-images/)
 
 #### Exercices à rendre dimanche 08/01
 * [Colors] (https://github.com/SimplonSt-Gaudens/jq-colors)
