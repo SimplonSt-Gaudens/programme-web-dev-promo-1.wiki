@@ -149,6 +149,7 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 * prendre une courte pause (5 minutes) ;
 * tous les quatre pomodori prendre une pause un peu plus longue (15-20 minutes).
 * Bonus : utilisez la méthode Pomodoro pour travailler sur ce projet. 
+![Mind blown](https://media.giphy.com/media/EldfH1VJdbrwY/giphy.gif)
 
 #### L'ultime bonus!
 * [Envie de réaliser une carte de voeux pour l'Ecole du Numérique?] (https://www.grandeecolenumerique.fr/2016/12/cartedevoeux201/) C'est l'occasion de mettre en avant votre formation alors n'hésitez pas!
