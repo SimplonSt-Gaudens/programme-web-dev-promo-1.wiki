@@ -131,12 +131,28 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 
 ### jQuery Mobile
 ![ET phone home](http://orig11.deviantart.net/83c7/f/2013/134/5/f/et_phone_home_by_brandtk-d65asj0.jpg)
-* [Le site qui va bien] (http://demos.jquerymobile.com/1.0.1/)
+* [Le site qui va bien] (http://demos.jquerymobile.com/1.0.1/)http://youmightnotneedjquery.com/ 
 
-### Bonus
-* Vous avez déjà largement de quoi vous occuper mais pourquoi ne pas essayer de développer une version mobile pour l'un de vos projets?
-* Bonus du bonus : comment faire pour détecter automatiquement s'il faut utiliser la version mobile ou la version standard?
-* [Envie de réaliser une carte de voeux pour l'Ecole du Numérique?] (http://putaindecode.io/fr/articles/js/de-jquery-a-vanillajs) C'est l'occasion de mettre en avant votre formation alors n'hésitez pas!
+### Un peu de jQuery pour finir la semaine
+* [Et si vous n'aviez pas besoin de jQuery?] (http://youmightnotneedjquery.com/)
+
+### Pour se faciliter la vie
+* [L'auto-complétion dans votre terminal!] (http://www.howtogeek.com/195207/use-tab-completion-to-type-commands-faster-on-any-operating-system/)
+* [Marre de saisir vos login/mdp pour github?] (https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
+
+### Bonus   
+#### Développez une appli pour gérer votre Pomodoro. 
+* décider de la tâche à effectuer ;
+* démarrer le minuteur (25 minutes) ;
+* travailler sur la tâche jusqu'à ce que le minuteur sonne et la noter comme faite ;
+* prendre une courte pause (5 minutes) ;
+* tous les quatre pomodori prendre une pause un peu plus longue (15-20 minutes).
+* Bonus : utilisez la méthode Pomodoro pour travailler sur ce projet.
+![Inception](http://i1.kym-cdn.com/entries/icons/original/000/012/886/wntgd.jpg) 
+
+#### L'ultime bonus!
+* [Envie de réaliser une carte de voeux pour l'Ecole du Numérique?] (https://www.grandeecolenumerique.fr/2016/12/cartedevoeux201/) C'est l'occasion de mettre en avant votre formation alors n'hésitez pas!
+* [Pour ça, vous aurez besoin de la page facebook de la promo] (https://www.facebook.com/simplon.stgo/)
 
 
 
