@@ -14,14 +14,14 @@
 ![POO](http://t1.gstatic.com/images?q=tbn:ANd9GcTIA_mgUb46gZvViMuIZFJYbOUgFQctUk3MSJAD9_sWj0hieRCLLp4-PjA)
 #### Classes
 * Une classe est un type d'entité avec des attributs et des méthodes. En javascript, on utilise une fonction.
-* Exemple : 
-      var Voiture = function(poids, vitesse) {   // le constructeur
-       this.poids = poids; // son poids
-       this.vitesse = vitesse; // sa vitesse
-       this.avance = function() { // sa méthode pour avancer
-        console.log("vroum vroum");
-      }
-     }
+* Exemple :    
+      var Voiture = function(poids, vitesse) {   // le constructeur  
+       this.poids = poids; // son poids  
+       this.vitesse = vitesse; // sa vitesse  
+       this.avance = function() { // sa méthode pour avancer  
+        console.log("vroum vroum");  
+      }  
+     }  
 
 #### Le plein de liens
 * [Introduction sur MDN] (https://developer.mozilla.org/fr/docs/Web/JavaScript/Introduction_%C3%A0_JavaScript_orient%C3%A9_objet)
