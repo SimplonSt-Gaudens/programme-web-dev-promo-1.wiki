@@ -122,9 +122,10 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices Ã
 * [Colors] (https://github.com/SimplonSt-Gaudens/jq-colors)
 * [La revanche du quatre-quarts] (https://github.com/SimplonSt-Gaudens/jq-cookie-clicker)
 
-## Vendredi
-### La vie du codeur
-* [Cycle de vie du dev] (http://maitre-du-monde.fr/talks/master2student.html)
+## Vendredi  
+### La vie du codeur  
+* [Cycle de vie du dev] (http://maitre-du-monde.fr/talks/master2student.html)  
+
 ### Show & Tell  
 * Visual Studio Code par David
 * Licences logiciel par Thibault
