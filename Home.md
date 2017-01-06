@@ -6,7 +6,8 @@ ___
 
 * Lundi 02/01/2017 : questions (recherche doc)  
 * Mardi 03/01/2017 : exercice js pour vérif type identique.
-* Dimanche 08/01 : CV mis à jour, lien vers le blog avec au moins deux articles, J'aime les pandas, le bouton magique, Formulaire de bienvenue, Colors et la revanche du quatre-quarts.
+* Dimanche 08/01 : CV mis à jour, lien vers le blog avec au moins deux articles, J'aime les pandas, le bouton magique, Formulaire de bienvenue, Colors et la revanche du quatre-quarts. Bonus : Pomodoro. 
+* Dimanche 15/01 : carte de voeux.
 
 
 # Tools
