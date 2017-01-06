@@ -13,11 +13,13 @@
 ### Programmation Orientée Objet
 ![POO](http://t1.gstatic.com/images?q=tbn:ANd9GcTIA_mgUb46gZvViMuIZFJYbOUgFQctUk3MSJAD9_sWj0hieRCLLp4-PjA)
 #### Classes
-* Une classe est un type d'entité avec des attributs et des méthodes. En javascript, on utilise une fonction.
+* Petit rappel : jusque-là tout était simple. Les attributs (= variables) sont des objets. Les fonctions sont des actions. 
+* Une classe est un type d'entité avec des attributs et des méthodes. On utilise donc des variables pour représenter les attributs (poids, vitesse) et des fonctions pour modéliser les méthodes (avance). Pour modéliser une  classe en javascript, on utilise... une fonction.
+![I quit](https://cdn.meme.am/cache/instances/folder986/58150986.jpg)
 * Exemple :    
 
 
-        var Voiture = function(poids, vitesse) {   // le constructeur  
+        var Vehicule = function(poids, vitesse) {   // le constructeur  
          this.poids = poids; // son poids  
          this.vitesse = vitesse; // sa vitesse  
          this.avance = function() { // sa méthode pour avancer  
@@ -25,10 +27,18 @@
          }  
         }  
 
-        var titine = new Voiture("1000", "50");
+        var titine = new Vehicule("1000", "50");
         titine.poids; // affiche 1000
         titine.vitesse; // affiche 50
         titine.avance(); // affiche "vroum vroum"
+
+* Hé oui, dans javascript, on peut créer une fonction dans une autre fonction. Mieux que ça, on peut modifier une fonction à la volée. 
+* On continue l'exemple précédent :  
+        `Vehicule.prototype.klaxonne = function() { console.log("Pouet") }; // On ajoute une méthode  `
+         `titine.klaxonne(); // affiche "Pouet". Miracle!  `
+
+* Là-dessus, on va ajouter la notion d'héritage. Une classe hérite d'une autre classe. Autrement dit, elle peut utiliser les mêmes attributs et méthodes que la classe dont elle hérite. 
+* Exemple : la voiture est un type de véhicule. Elle a un poids, une vitesse et peut avancer. 
 
 #### Le plein de liens
 * [Introduction sur MDN] (https://developer.mozilla.org/fr/docs/Web/JavaScript/Introduction_%C3%A0_JavaScript_orient%C3%A9_objet)
