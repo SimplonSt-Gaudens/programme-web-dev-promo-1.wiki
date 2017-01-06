@@ -142,6 +142,7 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 * [Du javascript partout] (http://www.javascriptoo.com/)
 * [Encore plus de javascript] (https://alligator.io/)
 * [Et toujours des tutos!] (http://www.tutset.com/)
+* [Awesome!] (https://github.com/sindresorhus/awesome)
 
 ### Bonus   
 #### Développez une appli pour gérer votre Pomodoro. 
