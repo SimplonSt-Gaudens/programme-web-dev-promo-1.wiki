@@ -135,6 +135,8 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 ### Pour se faciliter la vie
 * [L'auto-complétion dans votre terminal!] (http://www.howtogeek.com/195207/use-tab-completion-to-type-commands-faster-on-any-operating-system/)
 * [Marre de saisir vos login/mdp pour github?] (https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
+* [Petit récap sur les fonctions javascript] (http://slides.com/rodolphe/javascript-basics-20-21-22-23-64#/)
+* [Du javascript partout] (http://www.javascriptoo.com/)
 
 ### Bonus   
 #### Développez une appli pour gérer votre Pomodoro. 
