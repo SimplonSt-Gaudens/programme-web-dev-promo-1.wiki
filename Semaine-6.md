@@ -16,9 +16,6 @@
 * [Le chapitre POO dans Eloquent Javascript] (http://fr.eloquentjavascript.net/chapter8.html)
 * [POO, prototype et Js] (http://sebastien-dupire.info/faire-de-la-poo-avec-javascript.html)
 
-### A LIRE ABSOLUMENT!!
-* [Profitons de tout ça pour apprendre à coder proprement] (https://github.com/ryanmcdermott/clean-code-javascript)
-
 ### Exercices
 #### Exemple 1   
 Créez une classe Chrono avec :
