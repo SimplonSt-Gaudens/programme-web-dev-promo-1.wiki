@@ -15,3 +15,35 @@
 * [Openclassrooms] (https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/les-objets-5)
 * [Le chapitre POO dans Eloquent Javascript] (http://fr.eloquentjavascript.net/chapter8.html)
 * [POO, prototype et Js] (http://sebastien-dupire.info/faire-de-la-poo-avec-javascript.html)
+
+### Exercices
+#### Exemple 1   
+Créez une classe Chrono avec :
+
+* une méthode start()
+* une méthode pause()
+* une méthode stop()
+* une propriété currentTime    
+
+#### Exemple 2
+Créez une classe Produit :
+* nom
+* prix  
+
+Créez une classe Panier avec :
+* une méthode ajoute( produit )
+* une méthode retire( produit )
+* une proprieté totalHT
+* une proprieté totalTTC  
+
+Utilisation : ajouter ce qu'il faut à ce code de base pour qu'il fonctionne.
+
+var baguette = new Produit( 'Baguette', 0.85); // prix HT
+var croissant = new Produit( 'Croissant', 0.80);
+
+var panier = new Panier();
+panier.ajoute(baguette);
+panier.ajoute(croissant);
+
+console.log(panier.totalHT);
+console.log(panier.totalTTC);
