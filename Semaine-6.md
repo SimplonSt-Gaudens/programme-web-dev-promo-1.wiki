@@ -37,8 +37,25 @@
         `Vehicule.prototype.klaxonne = function() { console.log("Pouet") }; // On ajoute une méthode  `
          `titine.klaxonne(); // affiche "Pouet". Miracle!  `
 
+* Notion importante : le prototype. C'est là-dedans que sont stockées les propriétés "par défaut" d'une classe. Par exemple, si j'appelle une fonction d'un objet mais que javascript ne la trouve pas sur celui-ci, elle va regarder dans son prototype, qu'elle hérite de son constructeur.
+![WTF](http://www.stephanemanet.com/wp-content/uploads/wtf.jpg)  
+* Ca ira mieux avec un exemple. Promis. Reprenons titine où nous l'avions laissée.
+`var porsche = new Vehicule();`
+`porsche.avance = function() { console.log("vrouuuuuuum !") }; // une porsche qui avance fait plus de bruit qu'un véhicule standard`
+
+`titine.avance(); // Cette méthode n'a pas été redéfinie dans titine, on se base sur le prototype hérité de Vehicule. On affiche donc "vroum vroum"`
+`porsche.avance(); // Cette méthode a été redéfinie spécialement pour la porsche. On affiche "vrouuuuuuum !"`
+
 * Là-dessus, on va ajouter la notion d'héritage. Une classe hérite d'une autre classe. Autrement dit, elle peut utiliser les mêmes attributs et méthodes que la classe dont elle hérite. 
-* Exemple : la voiture est un type de véhicule. Elle a un poids, une vitesse et peut avancer. 
+* Exemple : la voiture est un type de véhicule. Elle a un poids, une vitesse et peut avancer et klaxonner. 
+`Voiture.prototype = new Vehicule();        // Here's where the inheritance occurs `
+`Voiture.prototype.constructor=Voiture;       // Otherwise instances of Cat would have a constructor of Mammal `
+`function Voiture(name){ `
+	`this.name=name;`
+`} `
+`Voiture.prototype.toString=function(){ `
+	`return '[Cat "'+this.name+'"]';`
+`} `
 
 #### Le plein de liens
 * [Introduction sur MDN] (https://developer.mozilla.org/fr/docs/Web/JavaScript/Introduction_%C3%A0_JavaScript_orient%C3%A9_objet)
