@@ -10,7 +10,7 @@
 ### Découvrir Canvas en douceur
 
 #### Qu'est-ce que Canvas ?
-Il s'agit d'un espace de pixels prédéfinit dans le html et initialement transparent. Cela fonctionne en symbiose avec du code JavaScript pour réaliser un bon nombre de fonctions graphiques directement dans notre page. Canvas permet donc la création de dessins 2D voir 3D (mais pour l'instant nous allons rester sur un tutoriel 2D) directement dans le navigateur, allant du simple tracé jusqu’à des animations.
+Il s'agit d'un espace de pixels prédéfini dans le html et initialement transparent. Cela fonctionne en symbiose avec du code JavaScript pour réaliser un bon nombre de fonctions graphiques directement dans notre page. Canvas permet donc la création de dessins 2D voir 3D (mais pour l'instant nous allons rester sur un tutoriel 2D) directement dans le navigateur, allant du simple tracé jusqu’à des animations.
 
 #### Présentation détaillée
 [Lien vers le diaporama de présentation] (http://boulogne.simplon.co/wp-content/uploads/2015/12/Tutoriel-HTML5JS-Canvas-partie-1.pdf)
@@ -51,8 +51,8 @@ Exemple :
 ## Jeudi
 ### Randori : String unique
 Grâce à une fonction findUniqString(), trouvez le string unique qui n'est pas composé des mêmes caractères que les autres strings de la liste.
-findUniqString([ 'Aa', 'aaa', 'aaaaa', 'BbBb', 'Aaaa', 'AaAaAa', 'a' ]) === 'BbBb'
-findUniqString([ 'abc', 'acb', 'bac', 'foo', 'bca', 'cab', 'cba' ]) === 'foo'   
+* findUniqString([ 'Aa', 'aaa', 'aaaaa', 'BbBb', 'Aaaa', 'AaAaAa', 'a' ]) === 'BbBb'
+* findUniqString([ 'abc', 'acb', 'bac', 'foo', 'bca', 'cab', 'cba' ]) === 'foo'   
 
 ### Point d'avancement sur Paint Canvas
 
