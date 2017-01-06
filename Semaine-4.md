@@ -123,6 +123,8 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices Ã
 * [La revanche du quatre-quarts] (https://github.com/SimplonSt-Gaudens/jq-cookie-clicker)
 
 ## Vendredi
+### La vie du codeur
+* [Cycle de vie du dev] (http://maitre-du-monde.fr/talks/master2student.html)
 ### Show & Tell  
 * Visual Studio Code par David
 * Licences logiciel par Thibault
