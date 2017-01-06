@@ -140,6 +140,7 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 * [Marre de saisir vos login/mdp pour github?] (https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
 * [Petit récap sur les fonctions javascript] (http://slides.com/rodolphe/javascript-basics-20-21-22-23-64#/)
 * [Du javascript partout] (http://www.javascriptoo.com/)
+* [Encore plus de javascript] (https://alligator.io/)
 
 ### Bonus   
 #### Développez une appli pour gérer votre Pomodoro. 
