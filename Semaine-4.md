@@ -129,10 +129,6 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 * OS par Aymeric
 * Canvas par Carole
 
-### jQuery Mobile
-![ET phone home](http://orig11.deviantart.net/83c7/f/2013/134/5/f/et_phone_home_by_brandtk-d65asj0.jpg)
-* [Le site qui va bien] (http://demos.jquerymobile.com/1.0.1/)http://youmightnotneedjquery.com/ 
-
 ### Un peu de jQuery pour finir la semaine
 * [Et si vous n'aviez pas besoin de jQuery?] (http://youmightnotneedjquery.com/)
 
@@ -142,7 +138,7 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 
 ### Bonus   
 #### Développez une appli pour gérer votre Pomodoro. 
-![Screecap](https://camo.githubusercontent.com/c95df0dc2e865b83bc11ff68c99b1eb6cf032337/68747470733a2f2f7777772e657665726e6f74652e636f6d2f6c2f41414534657048486234564f3636514a75682d656b684e43647155722d7065454a6f4d422f696d6167652e706e67)
+![Screencap](https://camo.githubusercontent.com/c95df0dc2e865b83bc11ff68c99b1eb6cf032337/68747470733a2f2f7777772e657665726e6f74652e636f6d2f6c2f41414534657048486234564f3636514a75682d656b684e43647155722d7065454a6f4d422f696d6167652e706e67)
 * décider de la tâche à effectuer ;
 * démarrer le minuteur (25 minutes) ;
 * travailler sur la tâche jusqu'à ce que le minuteur sonne et la noter comme faite ;
