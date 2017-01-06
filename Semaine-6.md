@@ -7,6 +7,9 @@
 ## Lundi
 ### Correction des exercices rendus
 
+### Les bases de Js
+* [Au cas où, on reprend du début.] (http://jstherightway.org/)
+
 ### Programmation Orientée Objet
 ![POO](http://t1.gstatic.com/images?q=tbn:ANd9GcTIA_mgUb46gZvViMuIZFJYbOUgFQctUk3MSJAD9_sWj0hieRCLLp4-PjA)
 * [Introduction sur MDN] (https://developer.mozilla.org/fr/docs/Web/JavaScript/Introduction_%C3%A0_JavaScript_orient%C3%A9_objet)
