@@ -12,6 +12,7 @@ Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 
 ## David
 * https://github.com/ddiez31
+* https://sites.google.com/site/blogdaviddiez/
 
 ## Gena
 * https://sites.google.com/view/gena99/
