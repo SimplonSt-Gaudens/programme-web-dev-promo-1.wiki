@@ -2,6 +2,7 @@
 ## Objectifs 
 * Encore et toujours du javascript
 * Découvrir Canvas  
+* Entretiens individuels
 
 ## Lundi
 ### Correction des exercices
