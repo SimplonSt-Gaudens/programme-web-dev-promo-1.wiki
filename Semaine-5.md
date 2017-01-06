@@ -19,7 +19,8 @@ Il s'agit d'un espace de pixels prédéfini dans le html et initialement transpa
 #### Liens
 * [Un exemple simple] (https://gomix.com/#!/project/crabby-border)
 * [Un tuto rapide] (https://openclassrooms.com/courses/la-balise-canvas-avec-javascript)
-* [API] (https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
+* [API] (https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)  
+* [Un autre tuto] (http://sebastien-dupire.info/javascript-jouer-avec-canvas-episode-1.html)  
 
 #### Entraînement
 * Dessinez le logo de Simplon Occitanie avec canvas.
