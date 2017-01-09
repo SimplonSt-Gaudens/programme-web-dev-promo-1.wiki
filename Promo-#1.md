@@ -41,6 +41,7 @@ Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 
 ## Patrick
 * https://github.com/Patrick31000
+* https://sites.google.com/view/patricksimplon
 
 ## Quentin
 * https://github.com/qgouaze
