@@ -46,6 +46,7 @@ Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 
 ## Quentin
 * https://github.com/qgouaze
+* http://q-gouaze.blogspot.fr/
 
 ## Raphaël
 * https://sites.google.com/site/blographaelmoudens/
