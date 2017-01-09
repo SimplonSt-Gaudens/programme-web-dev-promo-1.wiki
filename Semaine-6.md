@@ -248,9 +248,9 @@ var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
 ## Vendredi
 ### Ergonomie & accessibilité
 
-[8 universal web design principles](http://conversionxl.com/8-universal-web-design-principles-you-should-to-know/)
-[Loi de Hick](http://uxdesign.smashingmagazine.com/2012/02/23/redefining-hicks-law/)
-[Loi de Fitts](http://glossaire.infowebmaster.fr/loi-de-fitts/)
+* [8 universal web design principles](http://conversionxl.com/8-universal-web-design-principles-you-should-to-know/)
+* [Loi de Hick](http://uxdesign.smashingmagazine.com/2012/02/23/redefining-hicks-law/)
+* [Loi de Fitts](http://glossaire.infowebmaster.fr/loi-de-fitts/)
 
 [:memo: Design principles](http://www.sylvantech.com/~talin/projects/ui_design.html)
 
@@ -261,15 +261,11 @@ var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
 - [20 ans de webdesign](http://blog.hubspot.com/marketing/look-back-20-years-website-design)
 - [2004-2015](http://www.templatemonster.com/infographics/web-design-trends-years-2004-2014.php)
 - [2010](http://www.smashingmagazine.com/2010/05/web-design-trends-2010/)
-- 2016 : [Prédiction1](http://www.creativebloq.com/web-design/trends-2016-111517914)
+- 2017 : [Prédiction](http://www.creativebloq.com/features/10-top-ui-trends-for-2017)
 
 ##### UI Design Guidelines
 
 - [Apple Design guidelines](https://developer.apple.com/design/)
-  - [Apple iOS Human Interface Guidelines](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/)
-  - [Apple OSX Human Interface Guidelines](https://developer.apple.com/library/mac/documentation/UserExperience/Conceptual/OSXHIGuidelines/)
-  - [Apple watchOS Human Interface Guidelines](https://developer.apple.com/watch/human-interface-guidelines/)
-  - [Apple tvOS Human Interface Guidelines](https://developer.apple.com/tvos/human-interface-guidelines/)
 
 - [Google Material Design](https://www.google.com/design/spec/material-design/introduction.html)
 	- [Google Design](https://design.google.com)
