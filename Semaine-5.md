@@ -26,6 +26,7 @@ Il s'agit d'un espace de pixels prédéfini dans le html et initialement transpa
 
 #### Entraînement
 * Dessinez le logo de Simplon Occitanie avec canvas. => à rendre pour ce soir minuit!
+![Simplon Occitanie](https://avatars1.githubusercontent.com/u/24412877?v=3&s=200)
 
 ## Mardi
 ### Kata : nombre unique
