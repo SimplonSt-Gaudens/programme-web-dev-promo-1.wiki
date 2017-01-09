@@ -128,3 +128,18 @@ Créez une classe Panier avec :
     console.log(panier.totalTTC);   
 
 **Bonus :** reprendre cet exemple en ajoutant une classe Viennoiserie qui hérite de la classe Produit en lui ajoutant l'attribut booléen _frais_. 
+
+## Mardi
+### Kata
+* Rédigez une fonction expandedForm qui écrive un nombre sous sa forme développée.
+* **Exemple **: 
+
+        expandedForm(12); // Should return '10 + 2*1'
+        expandedForm(42); // Should return '4*10 + 2*1'
+        expandedForm(70304); // Should return '7*10000 + 3*100 + 4*1'   
+
+
+
+### Quelques vidéos pour se changer les idées
+* [Les gardiens du nouveau monde] (https://www.youtube.com/watch?v=t5tBsVX5g0g)
+* [Aaron Schwartz] (https://www.youtube.com/watch?v=gpvcc9C8SbM)
