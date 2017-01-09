@@ -24,6 +24,7 @@ Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 ## Jérôme
 * https://jeromeguiraudweb.wordpress.com/
 * https://github.com/JGuiraud
+* http://jeromeguiraud-simplon.toile-libre.org/
 
 ## Julien
 * https://github.com/julien31210
