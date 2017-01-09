@@ -22,7 +22,7 @@ ___
 [Programme semaine par semaine](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Programme)
 
 Chaque semaine : 
-* Lundi : correction des exercices
+* Lundi : correction des exercices, définir les restitutions de la semaine
 * Mardi : kata
 * Mercredi : révisions en livecoding
 * Jeudi : randori
