@@ -20,6 +20,7 @@ Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 
 ## Jean-François
 * https://github.com/jefb31
+* http://jefb31.over-blog.com/
 
 ## Jérôme
 * https://jeromeguiraudweb.wordpress.com/
