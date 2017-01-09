@@ -86,6 +86,7 @@
          trotinette.avancer(); //affiche "vroum vroum"
          trotinette.allume_autoradio(); // undefined!
 
+* Vous faites la même chose avec la classe Camion?
 
 
 #### Le plein de liens
