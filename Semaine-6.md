@@ -51,14 +51,40 @@
 * Là-dessus, on va ajouter la notion d'héritage. Une classe hérite d'une autre classe. Autrement dit, elle peut utiliser les mêmes attributs et méthodes que la classe dont elle hérite. 
 * Exemple : la voiture est un type de véhicule. Elle a un poids, une vitesse et peut avancer et klaxonner.
  
-          _Voiture.prototype = new Vehicule();        // Here's where the inheritance occurs _
-          _Voiture.prototype.constructor=Voiture;       // Otherwise instances of Cat would have a constructor of Mammal _
-          _function Voiture(name){ _
-          _this.name=name;_
-          _} _
-          _Voiture.prototype.toString=function(){ _
-          _return '[Cat "'+this.name+'"]';_
-          _} _
+          Voiture.prototype = new Vehicule();        
+          Voiture.prototype.constructor=Voiture;       
+          function Voiture(poids, vitesse, nombre_passagers){ 
+          this.nombre_passagers=nombre_passagers;
+          this.allume_autoradio = function() { // méthode pour allumer l'auto-radio  
+          console.log("lalala");  
+         }  
+          } 
+* Et on peut même modifier les méthodes héritées!
+ 
+         Voiture.prototype.freiner = function(){
+             console.log("gniiii");
+         }
+
+* Ou les surcharger (= redéfinir).
+
+         Voiture.prototype.avancer = function(){
+              console.log("vroum");
+         }
+
+* Au final, on a donc : 
+
+         var coccinelle = new Voiture(500, 50, 4);
+         coccinelle.avancer(); // affiche "vroum"
+         coccinelle.allume_autoradio(); // affiche "lalala"
+         coccinelle.freiner(); // affiche "gniii"
+
+* Mais attention!
+
+         var trotinette = new Vehicule(5, 20);
+         trotinette.avancer(); //affiche "vroum vroum"
+         trotinette.allume_autoradio(); // undefined!
+
+
 
 #### Le plein de liens
 * [Introduction sur MDN] (https://developer.mozilla.org/fr/docs/Web/JavaScript/Introduction_%C3%A0_JavaScript_orient%C3%A9_objet)
