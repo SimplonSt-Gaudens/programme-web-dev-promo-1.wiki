@@ -153,3 +153,7 @@ Créez une classe Panier avec :
 * prendre une courte pause (5 minutes) ;
 * tous les quatre pomodori prendre une pause un peu plus longue (15-20 minutes).
 * Bonus : utilisez la méthode Pomodoro pour travailler sur ce projet. 
+
+
+## Mercredi
+### Révisions
