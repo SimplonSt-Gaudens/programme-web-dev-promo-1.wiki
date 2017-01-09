@@ -52,6 +52,50 @@ Exemple :
 * Rapide tour de table pour liste l'ensemble des fonctionnalités auxquelles chacun a pensé, histoire d'être sûr de n'avoir rien oublié.  
 
 ### Révisions
+#### Le scope en javascript
+Le Scope en Js
+[MDN : Scope](https://developer.mozilla.org/en-US/docs/Glossary/Scope)
+[MDN : Variable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var)
+[MDN : Memory Management](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management)
+
+##### Exercice live
+
+
+     # scope1.js
+     var x = "hello";
+
+     function l(){
+         console.log(x);
+     }
+     l();
+
+     # Que donne "node scope1.js"?
+
+     # scope2.js
+     var x = "hello";
+
+     function l(){
+         x = "bye";
+         console.log(x);
+     }
+
+     l();
+
+     # Que donne "node scope2.js"?
+
+     # scope3.js
+     var x = "hello";
+
+     function l(){
+         x = "bye";
+     }
+
+     console.log(x);
+     l();
+     console.log(x);
+
+     # Que donne "node scope3.js"?
+
 
 ## Jeudi
 ### Randori : String unique
