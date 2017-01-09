@@ -7,3 +7,4 @@ ___
 * [Semaine 4](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine 4)
 * [Semaine 5](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine 5)
 * [Semaine 6](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine 6)
+* [Semaine 7](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-7)
