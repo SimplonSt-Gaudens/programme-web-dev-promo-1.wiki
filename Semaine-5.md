@@ -25,7 +25,7 @@ Il s'agit d'un espace de pixels prédéfini dans le html et initialement transpa
 * [Un autre tuto] (http://sebastien-dupire.info/javascript-jouer-avec-canvas-episode-1.html)  
 
 #### Entraînement
-* Dessinez le logo de Simplon Occitanie avec canvas.
+* Dessinez le logo de Simplon Occitanie avec canvas. => à rendre pour ce soir minuit!
 
 ## Mardi
 ### Kata : nombre unique
