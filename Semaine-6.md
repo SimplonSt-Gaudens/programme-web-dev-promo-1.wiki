@@ -232,3 +232,15 @@ t.pause();
 t2.pause();
 ```
 
+### Mise en application
+**Diaporama sans POO**
+
+Dans un fichier texte (JSON), décrivez une liste de photos ( titre et url), puis chargez le,
+et utilisez le pour faire défiler automatiquement les photos dans une img.
+
+**Diaporama en POO**
+
+même chose mais en créant des objets Diaporama
+```javascript
+var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
+```
