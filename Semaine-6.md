@@ -7,6 +7,8 @@
 ## Lundi
 ### Correction des exercices rendus
 
+### Restitution de la semaine : Qui? Quoi?
+
 ### Les bases de Js
 * [Au cas où, on reprend du début.] (http://jstherightway.org/)
 
