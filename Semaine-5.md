@@ -7,6 +7,8 @@
 ## Lundi
 ### Correction des exercices
 
+### Restitution de la semaine : Qui? Quoi?
+
 ### Découvrir Canvas en douceur
 
 #### Qu'est-ce que Canvas ?
