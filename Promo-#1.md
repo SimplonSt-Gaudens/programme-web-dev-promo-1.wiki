@@ -15,7 +15,7 @@ Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 * https://sites.google.com/site/blogdaviddiez/
 
 ## Gena
-* https://sites.google.com/view/gena99/
+* https://sites.google.com/view/gena99
 * https://github.com/Gena99
 
 ## Jean-François
