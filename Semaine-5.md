@@ -52,6 +52,7 @@ Exemple :
 * Rapide tour de table pour liste l'ensemble des fonctionnalités auxquelles chacun a pensé, histoire d'être sûr de n'avoir rien oublié.  
 
 ### Révisions
+#### [Un outil pour vérifier son code : JsHint.](https://github.com/jshint/jshint)
 #### Le scope en javascript
 Le Scope en Js
 [MDN : Scope](https://developer.mozilla.org/en-US/docs/Glossary/Scope)
