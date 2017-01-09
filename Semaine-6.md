@@ -126,3 +126,5 @@ Créez une classe Panier avec :
 
     console.log(panier.totalHT);
     console.log(panier.totalTTC);   
+
+** Bonus : ** reprendre cet exemple en ajoutant une classe Viennoiserie qui hérite de la classe Produit en lui ajoutant l'attribut booléen frais. 
