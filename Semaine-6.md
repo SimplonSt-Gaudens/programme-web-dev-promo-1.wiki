@@ -133,7 +133,7 @@ Créez une classe Panier avec :
 **Bonus :** reprendre cet exemple en ajoutant une classe Viennoiserie qui hérite de la classe Produit en lui ajoutant l'attribut booléen _frais_. 
 
 ## Mardi
-### Kata
+### Kata : développer un nombre
 * Rédigez une fonction expandedForm qui écrive un nombre sous sa forme développée.
 * **Exemple **: 
 
@@ -162,6 +162,14 @@ Créez une classe Panier avec :
 ### Révisions
 
 ## Jeudi
+### Randori : décomposition en produit de facteurs premiers
+* Rédigez une fonction expandedFirstForm qui développe un nombre en un produit de facteurs premiers.
+* **Exemple **: 
+
+        expandedFirstForm(12); // Should return '2*2*3'
+        expandedFirstForm(42); // Should return '2*3*7'
+        expandedFirstForm(240); // Should return '2*2*2*2*3*5'   
+
 ### Programmation Orientée Objet
 
 Nous avons vu comment les Objects permettent de définir des "structures" de données,
@@ -246,6 +254,7 @@ var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
 ```
 
 ## Vendredi
+### Show & tell
 ### Ergonomie & accessibilité
 
 * [8 universal web design principles](http://conversionxl.com/8-universal-web-design-principles-you-should-to-know/)
