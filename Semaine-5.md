@@ -96,6 +96,9 @@ Le Scope en Js
 
      # Que donne "node scope3.js"?
 
+#### Révisions chez Simplon Toulouse
+* [Part 1](https://www.livecoding.tv/simplon_toulouse/videos/QqxEa-simplon-toulouse-revision-js-2016-10-05)
+* [Part 2](https://www.livecoding.tv/simplon_toulouse/videos/yYOGM-simplon-toulouse-revision-js-2016-10-05-2)
 
 ## Jeudi
 ### Randori : String unique
