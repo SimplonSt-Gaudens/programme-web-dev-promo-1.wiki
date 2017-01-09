@@ -2,7 +2,7 @@ Welcome to the programme-web-dev wiki!
 
 # Rendu
 ___
-**N'oubliez pas pour chaque rendu de bien mettre [simplon_stgau_formateurs@framalistes.org](simplon_stgau_formateurs@framalistes.org) en copie et de déposer le tout sur votre github!**
+**N'oubliez pas pour chaque rendu de bien mettre [simplon_stgau_formateurs@framalistes.org](simplon_stgau_formateurs@framalistes.org) en copie et de déposer le tout sur votre github! Dans votre mail, indiquez bien l'adresse de CHAQUE repository! **
 
 * Lundi 02/01/2017 : questions (recherche doc)  
 * Mardi 03/01/2017 : exercice js pour vérif type identique.
