@@ -62,6 +62,10 @@ Grâce à une fonction findUniqString(), trouvez le string unique qui n'est pas 
 
 ## Vendredi
 ### Show & tell
+* Odile : les métiers du numérique
+* Jef : le numérique par secteur d'activité
+* Lesly : SEO
+* Kevin : cycle de vie d'un projet
 
 
 
