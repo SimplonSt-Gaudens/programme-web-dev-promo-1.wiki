@@ -97,6 +97,10 @@ Le Scope en Js
 
      # Que donne "node scope3.js"?
 
+#### jQuery et événements
+* [Les événements](https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/jquery-et-les-evenements)
+* [Délégation d'événements](https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/jquery-et-les-evenements#/id/r-1571909)
+
 #### Révisions chez Simplon Toulouse
 * [Part 1](https://www.livecoding.tv/simplon_toulouse/videos/QqxEa-simplon-toulouse-revision-js-2016-10-05)
 * [Part 2](https://www.livecoding.tv/simplon_toulouse/videos/yYOGM-simplon-toulouse-revision-js-2016-10-05-2)
