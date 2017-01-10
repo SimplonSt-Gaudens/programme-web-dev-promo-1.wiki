@@ -47,6 +47,13 @@ Exemple :
 * Lundi prochain on compare ce qu'ont fait les différents groupes!
 * **Bonus : ** est-ce que votre Paint fonctionne sur mobile? Pouvez-vous enregistrer ce que vous avez fait?
 
+### Groupes Paint canvas
+* Groupe 1 : Jérôme, Jef, Julien.
+* Groupe 2 : David, Aymeric, Lesly.
+* Groupe 3 : Thibault, Raphaël, Odile.
+* Groupe 4 : Cyril, Carole, Quentin.
+* Groupe 5 : Patrick, Gena, Kevin.
+
 ## Mercredi
 ### Paint canvas : les fonctionnalités
 * Rapide tour de table pour liste l'ensemble des fonctionnalités auxquelles chacun a pensé, histoire d'être sûr de n'avoir rien oublié.  
