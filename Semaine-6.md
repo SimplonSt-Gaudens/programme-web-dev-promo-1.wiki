@@ -10,10 +10,10 @@
 ### Débriefing
 * Travailler en équipe, c'est une vraie compétence :
 
-   *savoir écouter, prendre sur soi,
-   *reconnaître ses erreurs,
-   *gérer les désaccords et les conflits
-   *on ne choisit pas ses collègues
+   * Savoir écouter, prendre sur soi,
+   * Reconnaître ses erreurs,
+   * Gérer les désaccords et les conflits
+   * On ne choisit pas ses collègues
  
 * Les méthodes de travail sont là pour trouver un point d'entente
 
