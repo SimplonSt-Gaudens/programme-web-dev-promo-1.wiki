@@ -36,6 +36,7 @@ Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 
 ## Kevin
 * https://github.com/Kevinp31800
+* https://sites.google.com/site/blogdekeke/home
 
 ## Odile
 * http://odile-cadiou.blogspot.fr/
