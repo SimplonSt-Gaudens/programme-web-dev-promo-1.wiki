@@ -52,8 +52,14 @@ Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale 
 ### Programmation Orientée Objet
 ![POO](http://t1.gstatic.com/images?q=tbn:ANd9GcTIA_mgUb46gZvViMuIZFJYbOUgFQctUk3MSJAD9_sWj0hieRCLLp4-PjA)
 #### Classes
-* Petit rappel : jusque-là tout était simple. Les attributs (= variables) sont des objets. Les fonctions sont des actions. 
-* Une classe est un type d'entité avec des attributs et des méthodes. On utilise donc des variables pour représenter les attributs (poids, vitesse) et des fonctions pour modéliser les méthodes (avance). Pour modéliser une  classe en javascript, on utilise... une fonction.
+* Petit rappel : jusque-là tout était simple. Les variables sont des objets. Les fonctions sont des actions. Ex : si je veux un ballon, je définis une variable. Pour taper dedans, je définis une fonction.
+
+          var ballon;
+          function taper(ballon) {
+            console.log("bim");
+          }
+
+* Découvrons maintenant les classes (au sens POO = Programmation Orientée Objet). Une classe est un objet qui a des attributs et des méthodes. On utilise des variables pour représenter ses attributs (poids, vitesse) et des fonctions pour modéliser les méthodes (avance()). Pour modéliser une  classe en javascript (et donc caler tout ça), on utilise... une fonction.
 ![I quit](https://cdn.meme.am/cache/instances/folder986/58150986.jpg)
 * Exemple :    
 
