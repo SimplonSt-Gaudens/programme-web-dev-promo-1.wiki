@@ -85,7 +85,7 @@ Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale 
           Vehicule.prototype.klaxonne = function() { console.log("Pouet") }; // On ajoute une méthode  
            titine.klaxonne(); // affiche "Pouet". Miracle!  
 
-* Notion importante : le prototype. C'est là-dedans que sont stockées les propriétés "par défaut" d'une classe. Par exemple, si j'appelle une fonction d'un objet mais que javascript ne la trouve pas sur celui-ci, elle va regarder dans son prototype, qu'elle hérite de son constructeur.
+* Ce qui nous amène à une notion importante : le prototype. C'est là-dedans que sont stockées les propriétés "par défaut" d'une classe. Par exemple, si j'appelle une fonction d'un objet mais que javascript ne la trouve pas sur celui-ci, elle va regarder dans son prototype, qu'elle hérite de son constructeur.
 ![WTF](http://www.stephanemanet.com/wp-content/uploads/wtf.jpg)  
 * Ca ira mieux avec un exemple. Promis. Reprenons titine où nous l'avions laissée.  
 
@@ -95,24 +95,24 @@ Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale 
         titine.avance(); // Cette méthode n'a pas été redéfinie dans titine, on se base sur le prototype hérité de Vehicule. On affiche donc "vroum vroum"
         porsche.avance(); // Cette méthode a été redéfinie spécialement pour la porsche. On affiche "vrouuuuuuum !"
 
-* Là-dessus, on va ajouter la notion d'héritage. Une classe hérite d'une autre classe. Autrement dit, elle peut utiliser les mêmes attributs et méthodes que la classe dont elle hérite. 
+* Là-dessus, on va ajouter la notion d'héritage. Une classe peut hériter d'une autre classe. Autrement dit, elle peut utiliser les mêmes attributs et méthodes que la classe dont elle hérite. 
 * Exemple : la voiture est un type de véhicule. Elle a un poids, une vitesse et peut avancer et klaxonner.
  
-          Voiture.prototype = new Vehicule();        
-          Voiture.prototype.constructor=Voiture;       
+          Voiture.prototype = new Vehicule();  // Heritage      
+          Voiture.prototype.constructor=Voiture;  // Tres important : on definit le constructeur pour pouvoir le modifier
           function Voiture(poids, vitesse, nombre_passagers){ 
-          this.nombre_passagers=nombre_passagers;
-          this.allume_autoradio = function() { // méthode pour allumer l'auto-radio  
-          console.log("lalala");  
-         }  
-          } 
-* Et on peut même modifier les méthodes héritées!
+           this.nombre_passagers=nombre_passagers;
+           this.allume_autoradio = function() { // méthode pour allumer l'auto-radio  
+           console.log("lalala");  
+          }  
+         } 
+* Et on peut même ajouter encore des méthodes à la volée!
  
          Voiture.prototype.freiner = function(){
              console.log("gniiii");
          }
 
-* Ou les surcharger (= redéfinir).
+* Ou redéfinir les méthodes héritées (on parle de "surcharger" une méthode) : 
 
          Voiture.prototype.avancer = function(){
               console.log("vroum");
@@ -121,6 +121,9 @@ Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale 
 * Au final, on a donc : 
 
          var coccinelle = new Voiture(500, 50, 4);
+         coccinelle.poids; // 500
+         coccinelle.vitesse; //50
+         coccinelle.nombre_passagers; //4
          coccinelle.avancer(); // affiche "vroum"
          coccinelle.allume_autoradio(); // affiche "lalala"
          coccinelle.freiner(); // affiche "gniii"
@@ -151,6 +154,11 @@ Créez une classe Chrono avec :
 * une méthode pause()
 * une méthode stop()
 * une propriété currentTime    
+
+* Indices : 
+    * [setTimeout](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setTimeout)
+    * [setInterval](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setInterval)
+* Bonus : Mesurer le temps que met le chrono pour écouler 5 min. Même chose pour 10 min. Comment réduire l'écart entre le temps affiché et le temps réel?
 
 #### Exemple 2
 Créez une classe Produit :
@@ -217,8 +225,8 @@ Créez une classe Panier avec :
 
 ### Programmation Orientée Objet
 
-Nous avons vu comment les Objects permettent de définir des "structures" de données,
-constituées d'un ensemble de *propriétés*, des variables appartenant à l'objet lui même'.
+Nous avons vu comment les classes permettent de définir des "structures" de données,
+constituées d'un ensemble de *propriétés* (ou attributs) et de *méthodes* (ou fonctions).
 
 ```javascript
 var article = {
