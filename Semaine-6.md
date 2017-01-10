@@ -75,8 +75,8 @@ Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale 
         }  
 
         var titine = new Vehicule("1000", "50");
-        titine.poids; // affiche 1000
-        titine.vitesse; // affiche 50
+        titine.poids; // 1000
+        titine.vitesse; // 50
         titine.avance(); // affiche "vroum vroum"
 
 * Hé oui, dans javascript, on peut créer une fonction dans une autre fonction. Mieux que ça, on peut modifier une fonction à la volée. 
