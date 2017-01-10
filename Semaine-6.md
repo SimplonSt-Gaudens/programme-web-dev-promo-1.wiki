@@ -20,9 +20,8 @@
     * Méthode impartiale, pas basée sur les "intuitions" de l'un et de l'autre
 sur lesquelles on peut se replier quand on est perdu : des repères
 avec de bonnes méthodes et une bonne organisation, on peut travailler avec n'importe qui
-ne pas rejeter la faute sur les autres
-   * Remettre en question sa propre organisation : si une erreur a été commise,c'est qu'elle a eu l'opportunité de se produire. La méthode n'a pas limité suffisamment le périmètre.
-   * Ex : le dév junior qui casse la prod
+   * Ne pas rejeter la faute sur les autres
+   * Remettre en question sa propre organisation : si une erreur a été commise,c'est qu'elle a eu l'opportunité de se produire. La méthode n'a pas limité suffisamment le périmètre. Ex : le dév junior qui casse la prod.
 
 * Une communication claire et régulière mitige ces effets :
     * On sait on où va
