@@ -127,7 +127,7 @@ Grâce à une fonction findUniqString(), trouvez le string unique qui n'est pas 
 * Lesly : SEO
 * Kevin : cycle de vie d'un projet
 
-### Présentation Paint par les groupes.
+### Présentation Paint par les groupes
 * Faire, refaire, améliorer.
 * Projet à rendre dimanche minuit pour présentation lundi matin.
 
