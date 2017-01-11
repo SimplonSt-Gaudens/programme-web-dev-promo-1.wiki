@@ -31,4 +31,4 @@ Chaque semaine :
 # Nos apprenants ont un incroyable talent (voire plusieurs)
 ___
 * [Liens utiles pour chacun] (https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Promo-%231)
-* [La page facebook de la promo] (https://www.facebook.com/simplon.stgo/)
+* [La page facebook de la promo] (https://www.facebook.com/simplon.occitanie)
