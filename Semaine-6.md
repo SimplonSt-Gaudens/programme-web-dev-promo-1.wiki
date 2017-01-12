@@ -297,17 +297,17 @@ t2.pause();
 ### JSON, comment ça marche?
 ![Jason?](http://static1.comicvine.com/uploads/original/13/135089/5440740-9779688409-39705.jpg)
 Non, pas lui.
-* JSON est une syntaxe pour sérialiser des données. En français, ça permet de stocker des données dans un fichier qui ressemble à du texte. Ainsi, fini de caler vos données en dur dans le Js (youpi!). Exemple : 
+* JSON est une syntaxe pour sérialiser des données. En français, ça permet de stocker des données dans un fichier qui ressemble à du texte. Ainsi, fini de caler vos données en dur dans le Js (youpi!). L'indentation est facultative mais c'est mieux quand c'est lisible. Exemple : 
 
-    {
-        "name": "test",
-        "description": "Ici, on teste JSON",
-        "keywords": ["JSON", "test"],
-        "memo": {
+        {
+          "name": "test",
+          "description": "Ici, on teste JSON",
+          "keywords": ["JSON", "test"],
+          "memo": {
             "day": "23012017",
-            "lieu": "salle de formation"
+              "lieu": "salle de formation"
+          }
         }
-    }
 
 * Dans javascript, on a même un objet spécialement pour ça : JSON (hé oui). Dans celui-ci, deux méthodes principalement vont nous intéresser : 
 
@@ -316,9 +316,9 @@ Non, pas lui.
 
 * Et pour l'instant, c'est tout.
 
-#### Quelques liens pour la forme
-[MDN](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/JSON)
-[Avec un exemple, c'est plus simple](https://www.mkyong.com/javascript/how-to-access-json-object-in-javascript/)
+#### Quelques liens pour la forme 
+* [MDN](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/JSON)
+* [Avec un exemple, c'est plus simple](https://www.mkyong.com/javascript/how-to-access-json-object-in-javascript/)
 
 ### Mise en application
 **Diaporama sans POO**
