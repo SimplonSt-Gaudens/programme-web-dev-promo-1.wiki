@@ -24,15 +24,15 @@
       `</contact-info>`
 
 #### OK mais je fais comment pour gérer les traitements côté serveur? 
-[Avec jQuery, bien sûr!](http://www.alsacreations.com/article/lire/1161-json-ajax-jquery-jsonp-getjson.html)
+* [Avec jQuery, bien sûr!](http://www.alsacreations.com/article/lire/1161-json-ajax-jquery-jsonp-getjson.html)
 
 #### Des liens pour mieux comprendre
-[La page wikipedia](https://fr.wikipedia.org/wiki/Ajax_(informatique))
-[XML sur Openclassroom](https://openclassrooms.com/courses/structurez-vos-donnees-avec-xml/qu-est-ce-que-le-xml)
-[XML en détail](https://www.w3.org/XML/)
-[Présentation avec des bouts de PHP à ignorer poliment](http://boulogne.simplon.co/wp-content/uploads/2016/03/WEB-DATA-SERVER.pdf)
-[Une autre présentation avec du PHP](http://boulogne.simplon.co/wp-content/uploads/2016/02/ajax-with-jquery.pdf)
-[Une petite présentation d'Ajax](http://boulogne.simplon.co/wp-content/uploads/2016/02/Tutoriel-JQuery-Ajax-Introduction.pdf)
+* [La page wikipedia](https://fr.wikipedia.org/wiki/Ajax_(informatique))
+* [XML sur Openclassroom](https://openclassrooms.com/courses/structurez-vos-donnees-avec-xml/qu-est-ce-que-le-xml)
+* [XML en détail](https://www.w3.org/XML/)
+* [Présentation avec des bouts de PHP à ignorer poliment](http://boulogne.simplon.co/wp-content/uploads/2016/03/WEB-DATA-SERVER.pdf)
+* [Une autre présentation avec du PHP](http://boulogne.simplon.co/wp-content/uploads/2016/02/ajax-with-jquery.pdf)
+* [Une petite présentation d'Ajax](http://boulogne.simplon.co/wp-content/uploads/2016/02/Tutoriel-JQuery-Ajax-Introduction.pdf)
 
 #### Exercices
 ##### Le formulaire client
