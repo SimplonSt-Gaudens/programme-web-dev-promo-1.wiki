@@ -1,1 +1,8 @@
-https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/JSON
+# Semaine 7
+## Objectifs 
+* Continuer sur Javascript
+* Consolider les acquis
+
+## Lundi
+### Correction des exercices rendus
+
