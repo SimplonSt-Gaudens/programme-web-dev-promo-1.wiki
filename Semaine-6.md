@@ -214,6 +214,7 @@ Créez une classe Panier avec :
 ## Mercredi
 ### Révisions
 #### [Un outil pour vérifier son code : JsHint.](https://github.com/jshint/jshint)
+#### [jQuery](http://babylon-design.com/apprendre-et-comprendre-jquery-1-3/)
 #### Le scope en javascript
 
 * [MDN : Scope](https://developer.mozilla.org/en-US/docs/Glossary/Scope)
