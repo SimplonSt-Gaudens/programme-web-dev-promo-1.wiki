@@ -40,8 +40,9 @@
 ##### Le formulaire client
 Vous voyez la petite présentation d'Ajax juste au-dessus? Tentez le challenge à la fin de celle-ci.
 
-#### Ajax et API
+##### Ajax et API
 * [Avant de commencer : ExpressJs](http://expressjs.com/fr/)
 * [Avant de commencer : ExpressJS sur OC](https://openclassrooms.com/courses/des-applications-ultra-rapides-avec-node-js/le-framework-express-js)
 * [Pour récupérer les sources de l'exercice](https://github.com/SimplonSt-Gaudens/Ajax-et-API.git)
 
+##### Blog
