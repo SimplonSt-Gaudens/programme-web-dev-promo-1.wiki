@@ -59,14 +59,11 @@ Développez la fonction getMiddle(input_text) :
 
 **Exemples:**
 
-getMiddle("test") renvoie "es"
+* getMiddle("test") renvoie "es"
+* getMiddle("testing") renvoie "t"
+* getMiddle("middle") renvoie "dd"
+* getMiddle("A") renvoie "A"
 
-getMiddle("testing") renvoie "t"
-
-getMiddle("middle") renvoie "dd"
-
-getMiddle("A") renvoie "A"
-```
 
 
 ### On reprend Ajax calmement
