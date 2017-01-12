@@ -261,7 +261,7 @@ Créez une classe Panier avec :
 ## Jeudi
 ### Randori : décomposition en produit de facteurs premiers
 * Rédigez une fonction expandedFirstForm qui développe un nombre en un produit de facteurs premiers.
-* **Exemple **: 
+* **Exemple :** 
 
         expandedFirstForm(12); // Should return '2*2*3'
         expandedFirstForm(42); // Should return '2*3*7'
