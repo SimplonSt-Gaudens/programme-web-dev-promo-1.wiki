@@ -308,6 +308,8 @@ var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
 
 ## Vendredi
 ### Show & tell
+* Jérôme : Js Coding Challengers, p5.js
+
 ### Ergonomie & accessibilité
 
 * [8 universal web design principles](http://conversionxl.com/8-universal-web-design-principles-you-should-to-know/)
