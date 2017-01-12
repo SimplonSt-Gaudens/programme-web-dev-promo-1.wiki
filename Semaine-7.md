@@ -16,12 +16,12 @@
 #### XML ?!
 * XML reprend le même objectif que celui qu'on a vu pour JSON : stocker des données dans un fichier. Sauf qu'il utilise pour cela une syntaxe bien précise, avec notamment des balises (comme HTML). Ca donne quelque chose comme ça : 
 
-      <?xml version="1.0"?>
-       <contact-info>
-       <name>Tanmay Patil</name>
-       <company>TutorialsPoint</company>
-       <phone>(011) 123-4567</phone>
-      </contact-info>
+      `<?xml version="1.0"?>`
+       `<contact-info>`
+       `<name>Tanmay Patil</name>`
+       `<company>TutorialsPoint</company>`
+       `<phone>(011) 123-4567</phone>`
+      `</contact-info>`
 
 #### Des liens pour mieux comprendre
 [La page wikipedia](https://fr.wikipedia.org/wiki/Ajax_(informatique))
