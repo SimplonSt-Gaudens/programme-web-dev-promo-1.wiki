@@ -213,6 +213,50 @@ Créez une classe Panier avec :
 
 ## Mercredi
 ### Révisions
+#### [Un outil pour vérifier son code : JsHint.](https://github.com/jshint/jshint)
+#### Le scope en javascript
+
+* [MDN : Scope](https://developer.mozilla.org/en-US/docs/Glossary/Scope)
+* [MDN : Variable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var)
+* [MDN : Memory Management](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management)
+
+##### Exercice live
+
+
+     # scope1.js
+     var x = "hello";
+
+     function l(){
+         console.log(x);
+     }
+     l();
+
+     # Que donne "node scope1.js"?
+
+     # scope2.js
+     var x = "hello";
+
+     function l(){
+         x = "bye";
+         console.log(x);
+     }
+
+     l();
+
+     # Que donne "node scope2.js"?
+
+     # scope3.js
+     var x = "hello";
+
+     function l(){
+         x = "bye";
+     }
+
+     console.log(x);
+     l();
+     console.log(x);
+
+     # Que donne "node scope3.js"?
 
 ## Jeudi
 ### Randori : décomposition en produit de facteurs premiers
