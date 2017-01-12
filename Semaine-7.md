@@ -29,6 +29,7 @@
 
 #### Des liens pour mieux comprendre
 * [La page wikipedia](https://fr.wikipedia.org/wiki/Ajax_(informatique))
+* [Soudain, tout devient plus clair](https://developer.mozilla.org/fr/docs/AJAX/Premiers_pas)
 * [XML sur Openclassroom](https://openclassrooms.com/courses/structurez-vos-donnees-avec-xml/qu-est-ce-que-le-xml)
 * [XML en détail](https://www.w3.org/XML/)
 * [Présentation avec des bouts de PHP à ignorer poliment](http://boulogne.simplon.co/wp-content/uploads/2016/03/WEB-DATA-SERVER.pdf)
@@ -38,3 +39,9 @@
 #### Exercices
 ##### Le formulaire client
 Vous voyez la petite présentation d'Ajax juste au-dessus? Tentez le challenge à la fin de celle-ci.
+
+#### Ajax et API
+* [Avant de commencer : ExpressJs](http://expressjs.com/fr/)
+* [Avant de commencer : ExpressJS sur OC](https://openclassrooms.com/courses/des-applications-ultra-rapides-avec-node-js/le-framework-express-js)
+* [Pour récupérer les sources de l'exercice](https://github.com/SimplonSt-Gaudens/Ajax-et-API.git)
+
