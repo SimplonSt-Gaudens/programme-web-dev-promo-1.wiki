@@ -6,6 +6,8 @@
 ## Lundi
 ### Correction des exercices rendus
 
+### Restitution de la semaine : Qui? Quoi?
+
 ### Ajax
 ![C'est du propre](http://scrat.hellocoton.fr/img/classic/avis-ajax-5000-je-nettoie-tout-distribues-gratuitement-13137164.jpg)
 * [https://fr.wikipedia.org/wiki/Client-serveur](D'habitude, sur une page web, le fonctionnement est asynchrone :) l'utilisateur clique, les infos sont envoyées par le navigateur puis traitées par le serveur web. Des infos sont renvoyées par le serveur web et affichées par le navigateur.
