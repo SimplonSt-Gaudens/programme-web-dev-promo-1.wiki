@@ -177,3 +177,12 @@ requete.addEventListener('readystatechange', onLoadingState );
 requete.open("get", "users.txt", true);
 requete.send();
 ```
+
+## Mercredi
+### Révisions
+
+## Jeudi
+### Randori : 
+
+## Vendredi
+### Show & tell
