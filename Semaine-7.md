@@ -48,3 +48,4 @@ Vous voyez la petite présentation d'Ajax juste au-dessus? Tentez le challenge �
 * [Pour récupérer les sources de l'exercice](https://github.com/SimplonSt-Gaudens/Ajax-et-API.git)
 
 ##### Blog
+* [Sources de l'exercice](https://github.com/SimplonSt-Gaudens/AjaxBlog)
