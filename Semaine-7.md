@@ -59,18 +59,17 @@ Développez la fonction getMiddle(input_text) :
 
 **Exemples:**
 
-```getMiddle("test") should return "es"
+getMiddle("test") renvoie "es"
 
-getMiddle("testing") should return "t"
+getMiddle("testing") renvoie "t"
 
-getMiddle("middle") should return "dd"
+getMiddle("middle") renvoie "dd"
 
-getMiddle("A") should return "A"
+getMiddle("A") renvoie "A"
 ```
 
 
 ### On reprend Ajax calmement
-javascript
 function traiteResultat(){
 	console.log("resultat", this.responseText);
 	var data = JSON.parse(this.responseText);
@@ -113,8 +112,7 @@ En fait, écrit de cette manière, traiteResultat s'éxecute dans le contexte ( 
  dans le contexte  "global" du script.
 
   En effet, si on essaye de logger `this` dans la fonction, on s'aperçoit que `this` renvoie en fait
-  à l'objet XMLHttpRequest. :sad:
-
+  à l'objet XMLHttpRequest...
 
 ```javascript
 function traiteResultat(){
