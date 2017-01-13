@@ -27,6 +27,9 @@ Chaque semaine :
 * Vendredi : show & tell   
 
 
+# Recherches documentaires
+___
+
 
 # Nos apprenants ont un incroyable talent (voire plusieurs)
 ___
