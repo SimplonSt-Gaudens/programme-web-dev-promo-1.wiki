@@ -185,6 +185,10 @@ requete.send();
 
 ## Jeudi
 ### Randori : 
+### Mini-CRM Le retour !
+
+Créer un [Mini-CRM](https://github.com/SimplonSt-Gaudens/Mini-CRM-1) qui va stocker les informations (nom, prénom, sociéter, téléphone, description...) d'un client.
+
 
 ## Vendredi
 ### Show & tell
