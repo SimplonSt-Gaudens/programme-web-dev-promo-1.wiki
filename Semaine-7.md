@@ -80,7 +80,7 @@ requete.open("get", "users.txt", true);
 requete.send();
 ```
 
-```javascript
+``` javascript
 {
 	"participants":[
 		{
