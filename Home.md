@@ -29,6 +29,7 @@ Chaque semaine :
 
 # Recherches documentaires
 ___
+[Liste des présentations par semaine](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Recherches-documentaires)
 
 
 # Nos apprenants ont un incroyable talent (voire plusieurs)
