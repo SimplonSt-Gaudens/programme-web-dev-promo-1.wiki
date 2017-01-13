@@ -87,6 +87,7 @@ Grâce à une fonction findUniqString(), trouvez le string unique qui n'est pas 
 ### Présentation Paint par les groupes
 * Faire, refaire, améliorer.
 * Projet à rendre dimanche minuit pour présentation lundi matin.
+* [La version "propre" pour ceux qui voudraient repartir de zéro](https://github.com/SimplonSt-Gaudens/paint)
 
 
 
