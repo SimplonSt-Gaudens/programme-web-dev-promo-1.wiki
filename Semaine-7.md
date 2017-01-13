@@ -185,9 +185,9 @@ requete.send();
 
 ## Jeudi
 ### Randori : Presque Minuit!
-Ecrivez une fonction minutesTillMidnight(heure), où heure est sous la forme "HH:MM".
-Cette fonction renvoie le nombre de minutes qui séparent l'heure en entrée de minuit. 
-Bonus : rédigez ce code sous la forme la plus concise possible.
+* Ecrivez une fonction minutesTillMidnight(heure), où heure est sous la forme "HH:MM".
+* Cette fonction renvoie le nombre de minutes qui séparent l'heure en entrée de minuit. 
+* Bonus : rédigez ce code sous la forme la plus concise possible.
 
 ### [Mini-CRM](https://github.com/SimplonSt-Gaudens/Mini-CRM-1) Le retour !
 
