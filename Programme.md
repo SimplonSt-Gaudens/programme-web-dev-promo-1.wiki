@@ -7,6 +7,9 @@ ___
 * [Semaine 4 : jQuery](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine 4)
 * [Semaine 5 : Canvas](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine 5)
 * [Semaine 6 : POO et JSON](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine 6)
-* [Semaine 7 : AJAX & NodeJs](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-7)
+* [Semaine 7 : AJAX](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-7)
 * [Semaine 8 : ReactJs, Flux]
+
+
+
 * [Semaine XX : ES6](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-7)
