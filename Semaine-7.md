@@ -67,6 +67,8 @@ Développez la fonction getMiddle(input_text) :
 
 
 ### On reprend Ajax calmement
+
+``` javascript
 function traiteResultat(){
 	console.log("resultat", this.responseText);
 	var data = JSON.parse(this.responseText);
@@ -78,9 +80,8 @@ requete.onload = traiteResultat;
 
 requete.open("get", "users.txt", true);
 requete.send();
-```
 
-``` javascript
+
 {
 	"participants":[
 		{
@@ -100,6 +101,7 @@ requete.send();
 		}
 	]
 }
+
 ```
 
 :warning: Une étrangeté est à noter dans ce 1er exemple très basique : la référence à `this.responseText``
