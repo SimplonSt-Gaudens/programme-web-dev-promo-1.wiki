@@ -15,3 +15,6 @@
 #### Des liens pour bien commencer
 * [Un tutoriel pour bien commencer](http://reactfordesigners.com/labs/reactjs-introduction-for-people-who-know-just-enough-jquery-to-get-by/)
 * [ReactJs for Stupid People](http://blog.andrewray.me/reactjs-for-stupid-people/)
+
+#### Exercices
+* ToDo List : le retour!
