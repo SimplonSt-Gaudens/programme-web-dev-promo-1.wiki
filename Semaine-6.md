@@ -114,7 +114,7 @@ Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale 
 
 * Ou redéfinir les méthodes héritées (on parle de "surcharger" une méthode) : 
 
-         Voiture.prototype.avancer = function(){
+         Voiture.prototype.avance = function(){
               console.log("vroum");
          }
 
@@ -124,14 +124,14 @@ Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale 
          coccinelle.poids; // 500
          coccinelle.vitesse; //50
          coccinelle.nombre_passagers; //4
-         coccinelle.avancer(); // affiche "vroum"
+         coccinelle.avance(); // affiche "vroum"
          coccinelle.allume_autoradio(); // affiche "lalala"
          coccinelle.freiner(); // affiche "gniii"
 
 * Mais attention!
 
          var trotinette = new Vehicule(5, 20);
-         trotinette.avancer(); //affiche "vroum vroum"
+         trotinette.avance(); //affiche "vroum vroum"
          trotinette.allume_autoradio(); // undefined!
 
 * Vous faites la même chose avec la classe Camion?
