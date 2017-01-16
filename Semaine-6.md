@@ -430,3 +430,7 @@ var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
 ### Deux petits outils pour coder proprement
 * [Jasmine](https://jasmine.github.io/)
 * [JsHint :](http://jshint.com/) est disponible en ligne, à télécharger et même sous la forme de plugin pour vos éditeurs de texte préférés.
+
+### Et quelques liens en bonus
+* [S'améliorer avec Js](http://developer.telerik.com/featured/leveling-up-your-javascript/)
+* [Un peu de veille](http://www.scoop.it/u/thao-phan-dinh)
