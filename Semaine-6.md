@@ -426,3 +426,7 @@ var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
 [Accessibilité checklist 1](https://checklists.opquast.com/fr/accessibility-first-step/)
 
 [Accessibilité checklist 2](https://checklists.opquast.com/fr/accessibility-second-step/)
+
+### Deux petits outils pour coder proprement
+[Jasmine](https://jasmine.github.io/)
+[JsHint](http://jshint.com/)
