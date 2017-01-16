@@ -1,0 +1,17 @@
+# Semaine 8
+## Objectifs 
+* Se familiariser avec React
+* Comparer avec AJAX et jQuery
+
+## Lundi
+### Correction des exercices rendus
+
+### Restitution de la semaine : Qui? Quoi?
+
+### React
+* La magie de React en image : 
+![Magie!](http://reactfordesigners.com/images/labs/react-style-2.png)
+
+#### Des liens pour bien commencer
+* [Un tutoriel pour bien commencer](http://reactfordesigners.com/labs/reactjs-introduction-for-people-who-know-just-enough-jquery-to-get-by/)
+* [ReactJs for Stupid People](http://blog.andrewray.me/reactjs-for-stupid-people/)
