@@ -10,7 +10,7 @@ Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 
 ## Cyril
 * https://github.com/CyrilDenoyelle
-* https://www.blogger.com/blogger.g?blogID=4871787942892400124#allposts
+* http://cyril-denoyelle.blogspot.fr/
 
 ## David
 * https://github.com/ddiez31
