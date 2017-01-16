@@ -1,11 +1,12 @@
 Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 
 ## Aymeric
-* https://sites.google.com/site/aymeric31000/home
 * https://github.com/Aymeric31
+* https://sites.google.com/site/aymeric31000/home
 
 ## Carole
 * https://github.com/carole1975
+* https://www.blogger.com/blogger.g?blogID=4700095762950799257#allposts
 
 ## Cyril
 * https://github.com/CyrilDenoyelle
@@ -16,16 +17,16 @@ Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 * https://sites.google.com/site/blogdaviddiez/
 
 ## Gena
-* https://sites.google.com/view/gena99
 * https://github.com/Gena99
+* https://sites.google.com/view/gena99
 
 ## Jean-François
 * https://github.com/jefb31
 * http://jefb31.over-blog.com/
 
 ## Jérôme
-* https://jeromeguiraudweb.wordpress.com/
 * https://github.com/JGuiraud
+* https://jeromeguiraudweb.wordpress.com/
 * http://jeromeguiraud-simplon.toile-libre.org/
 
 ## Julien
@@ -40,8 +41,8 @@ Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 * https://sites.google.com/site/blogdekeke/home
 
 ## Odile
-* http://odile-cadiou.blogspot.fr/
 * https://github.com/Dilou89
+* http://odile-cadiou.blogspot.fr/
 
 ## Patrick
 * https://github.com/Patrick31000
@@ -52,9 +53,9 @@ Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 * http://q-gouaze.blogspot.fr/
 
 ## Raphaël
-* https://sites.google.com/site/blographaelmoudens/
 * https://github.com/raphael1979
+* https://sites.google.com/site/blographaelmoudens/
 
 ## Thibault
-* https://maformationsimplon.wordpress.com/
 * https://github.com/ThibaultDBVLL
+* https://maformationsimplon.wordpress.com/
