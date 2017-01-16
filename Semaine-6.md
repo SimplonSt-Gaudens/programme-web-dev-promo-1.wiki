@@ -428,5 +428,5 @@ var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
 [Accessibilité checklist 2](https://checklists.opquast.com/fr/accessibility-second-step/)
 
 ### Deux petits outils pour coder proprement
-[Jasmine](https://jasmine.github.io/)
-[JsHint](http://jshint.com/)
+* [Jasmine](https://jasmine.github.io/)
+* [JsHint :](http://jshint.com/) est disponible en ligne, à télécharger et même sous la forme de plugin pour vos éditeurs de texte préférés.
