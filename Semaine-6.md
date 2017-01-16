@@ -147,7 +147,7 @@ Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale 
 * [Prototypage et héritage] (http://blog.xebia.fr/2013/06/10/javascript-retour-aux-bases-constructeur-prototype-et-heritage/)
 
 ### Exercices
-#### Exemple 1   
+#### Exercice 1   
 Créez une classe Chrono avec :
 
 * une méthode start()
@@ -160,7 +160,7 @@ Créez une classe Chrono avec :
     * [setInterval](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setInterval)
 * Bonus : Mesurer le temps que met le chrono pour écouler 5 min. Même chose pour 10 min. Comment réduire l'écart entre le temps affiché et le temps réel?
 
-#### Exemple 2
+#### Exercice 2
 Créez une classe Produit :
 * nom
 * prix  
