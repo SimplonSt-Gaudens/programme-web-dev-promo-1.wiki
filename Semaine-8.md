@@ -17,4 +17,6 @@
 * [ReactJs for Stupid People](http://blog.andrewray.me/reactjs-for-stupid-people/)
 
 #### Exercices
-* ToDo List : le retour!
+* **ToDo List : le retour!**
+Réaliser un outil pour renseigner une liste de tâches à effectuer.
+L'utilisateur peut modifier le libellé d'une tâche, la marquer pour terminée et la supprimer. 
