@@ -16,6 +16,7 @@
 * [Un tutoriel pour bien commencer](http://reactfordesigners.com/labs/reactjs-introduction-for-people-who-know-just-enough-jquery-to-get-by/)
 * [ReactJs for Stupid People](http://blog.andrewray.me/reactjs-for-stupid-people/)
 * [Un autre tutoriel](http://www.jackcallister.com/2015/01/05/the-react-quick-start-guide.html)
+* [Le tuto chez Facebook - pas forcément le mieux pour commencer](https://facebook.github.io/react)
 
 #### Exercices
 * **ToDo List : le retour!**
