@@ -158,7 +158,7 @@ Créez une classe Chrono avec :
 * Indices : 
     * [setTimeout](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setTimeout)
     * [setInterval](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setInterval)
-* Bonus : Mesurer le temps que met le chrono pour écouler 5 min. Même chose pour 10 min. Comment réduire l'écart entre le temps affiché et le temps réel?
+* Bonus : Mesurer le temps que met le chrono pour écouler 5 min. Même chose pour 10 min. Comment réduire l'écart entre le temps affiché et le temps réel? 
 
 #### Exercice 2
 Créez une classe Produit :
