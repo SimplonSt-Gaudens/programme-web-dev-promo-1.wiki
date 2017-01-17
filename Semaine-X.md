@@ -1,4 +1,4 @@
-# Semaine 8
+# Semaine X
 ## Objectifs 
 * Se familiariser avec React
 * Comparer avec AJAX et jQuery
