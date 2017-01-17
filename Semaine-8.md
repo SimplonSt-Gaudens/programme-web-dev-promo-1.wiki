@@ -10,3 +10,6 @@
 ### Restitution de la semaine : Qui? Quoi?
 
 ### Flex
+
+#### Quelques liens
+[Comment ça marche?](http://flex.simplon-lyon.fr/)
