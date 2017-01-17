@@ -19,11 +19,13 @@
 * [Le tuto chez Facebook - pas forcément le mieux pour commencer](https://facebook.github.io/react)
 
 #### Exercices
-* **ToDo List : le retour!**
+* **ToDo List : le retour!**  
+
 Réaliser un outil pour renseigner une liste de tâches à effectuer.
 L'utilisateur peut modifier le libellé d'une tâche, la marquer pour terminée et la supprimer. 
 
-* **Puissance 4**
+* **Puissance 4**  
+
 Créez un jeu de Puissance 4. Pour cela : 
 * partez d'un tableau 6 x 6,
 * le jeu se joue à deux,
