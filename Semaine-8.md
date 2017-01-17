@@ -13,3 +13,4 @@
 
 #### Quelques liens
 [Comment ça marche?](http://flex.simplon-lyon.fr/)
+[Cheat sheet](http://www.alsacreations.com/xmedia/tools/flexbox-cheatsheet.pdf)
