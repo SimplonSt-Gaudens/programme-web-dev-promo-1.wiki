@@ -23,6 +23,9 @@ En groupes de trois personnes, préparez le meilleur support possible pour faire
 * [Des liens, beaucoup de liens](https://github.com/afonsopacifer/awesome-flexbox)
 * [Les patterns](http://www.flexboxpatterns.com/gallery)
 * [Un autre bon moyen de commencer](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+* [Un dernier guide](http://codepen.io/enxaneta/full/adLPwv/)
 
 #### Apprendre par la pratique
 * [Quelques exercices](http://cyrilvernier.net/teaching/draft/exercices-flexbox.html)
+* [Froggy](http://flexboxfroggy.com/)
+* [Flexbox Defense](http://www.flexboxdefense.com/)
