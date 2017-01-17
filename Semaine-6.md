@@ -433,6 +433,7 @@ var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
 ### Et quelques liens en bonus
 * [S'améliorer avec Js](http://developer.telerik.com/featured/leveling-up-your-javascript/)
 * [Un peu de veille](http://www.scoop.it/u/thao-phan-dinh)
+* [Ce qu'il vous faut pour gérer les dates](https://momentjs.com)
 
 ### Heure de code
 Très bientot, vous allez animer des heures de code dans des écoles. [Pour cela, voici déjà un petit lien pour vous familiariser avec ce genre d'atelier.](https://hourofcode.com/fr/how-to) Lisez, essayez et prévoyez le déroulement de votre heure de code.
