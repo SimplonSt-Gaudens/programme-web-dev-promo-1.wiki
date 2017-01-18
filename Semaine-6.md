@@ -259,8 +259,9 @@ Créez une classe Panier avec :
      # Que donne "node scope3.js"?
 
 ## Jeudi
-### Randori 
-* Rédigez une fonction isPrime(num) qui renvoie un booléen (true si le nombre est premier, false sinon). 
+### Randori : Presque Minuit!
+* Ecrivez une fonction minutesTillMidnight(heure), où heure est sous la forme "HH:MM".
+* Cette fonction renvoie le nombre de minutes qui séparent l'heure en entrée de minuit.
 
 ### Interlude : JSON
 ### JSON, comment ça marche?
