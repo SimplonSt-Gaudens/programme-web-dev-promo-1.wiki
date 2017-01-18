@@ -259,13 +259,7 @@ Créez une classe Panier avec :
      # Que donne "node scope3.js"?
 
 ## Jeudi
-### Randori : décomposition en produit de facteurs premiers
-* Rédigez une fonction expandedFirstForm qui développe un nombre en un produit de facteurs premiers.
-* **Exemple :** 
-
-        expandedFirstForm(12); // Should return '2*2*3'
-        expandedFirstForm(42); // Should return '2*3*7'
-        expandedFirstForm(240); // Should return '2*2*2*2*3*5'   
+### Randori : Rédigez une fonction isPrime(num) qui renvoie un booléen (true si le nombre est premier, false sinon). 
 
 ### Programmation Orientée Objet
 
