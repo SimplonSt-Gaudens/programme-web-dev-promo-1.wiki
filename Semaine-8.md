@@ -30,3 +30,15 @@ En groupes de trois personnes, préparez le meilleur support possible pour faire
 * [Froggy](http://flexboxfroggy.com/)
 * [Flexbox Defense](http://www.flexboxdefense.com/)
 * [Un dernier jeu pour la route](https://www.flexboxgame.com/)
+
+## Mardi
+### Kata
+
+## Mercredi
+### Révisions pour ceux qui veulent
+
+## Jeudi
+### Randori
+
+## Vendredi
+#### Restitutions
