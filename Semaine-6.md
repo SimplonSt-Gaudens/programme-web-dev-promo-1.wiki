@@ -259,77 +259,8 @@ Créez une classe Panier avec :
      # Que donne "node scope3.js"?
 
 ## Jeudi
-### Randori : Rédigez une fonction isPrime(num) qui renvoie un booléen (true si le nombre est premier, false sinon). 
-
-### Programmation Orientée Objet
-
-Nous avons vu comment les classes permettent de définir des "structures" de données,
-constituées d'un ensemble de *propriétés* (ou attributs) et de *méthodes* (ou fonctions).
-
-```javascript
-var article = {
-	id:1249,
-	titre:"Insolite : il décrit un article de blog en javascript",
-	categorie:"Web",
-	tags:["Javascript","Orienté Objet"],
-	contenu:"Quentin Galamond s'est aperçu un jour que le contenu d'une page HTML, ses tags, pouvait être représenté sous forme d'objet javascript...",
-	dataPublication:"2015-12-05",
-	dataModification:"2015-12-09",
-	auteur:{
-		id:4,
-		nom:"Diaz",
-		prenom:"Joe",
-		mail:"jdiaz@me.com"
-	},
-	commentaires:[]
-};
-```
-Nous avons vu que ces propriétés pouvaient contenir toutes sortes de valeurs : chaines des caractères, des nombres, des tableaux, des objets,...
-et **même des fonctions**.
-
-En Javascript, les fonctions sont des objets comme les autres.
-
-```javascript
-
-var chrono = {
-	currentTime: 0,
-	start:function(){
-		console.log('start...');
-	},
-	pause:function(){
-		console.log('pause...');
-	},
-	stop:function(){
-		console.log('stop...');
-	}
-}
-chrono.start();
-```
-
-```javascript
-
-var Timer = function(){
-  this.currentTime = 0;
-	this.start = function(){
-		console.log('T.start...');
-	};
-};
-
-var t = new Timer();
-t.start();
-
-var t2 = new Timer();
-t2.currentTime++;
-console.log('t', t.currentTime, 't2', t2.currentTime);
-
-// Timer.prototype permet de rajouter
-Timer.prototype.pause = function(){
-  console.log('pause');
-};
-
-t.pause();
-t2.pause();
-```
+### Randori 
+* Rédigez une fonction isPrime(num) qui renvoie un booléen (true si le nombre est premier, false sinon). 
 
 ### Interlude : JSON
 ### JSON, comment ça marche?
@@ -366,7 +297,7 @@ et utilisez le pour faire défiler automatiquement les photos dans une img.
 
 **Diaporama en POO**
 
-même chose mais en créant des objets Diaporama
+Même chose mais en créant des objets Diaporama
 ```javascript
 var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
 ```
@@ -421,7 +352,7 @@ var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
 
 [Accessibilité checklist 2](https://checklists.opquast.com/fr/accessibility-second-step/)
 
-### Deux petits outils pour coder proprement
+### Hop, deux petits outils pour coder proprement
 * [Jasmine](https://jasmine.github.io/)
 * [JsHint :](http://jshint.com/) est disponible en ligne, à télécharger et même sous la forme de plugin pour vos éditeurs de texte préférés.
 
