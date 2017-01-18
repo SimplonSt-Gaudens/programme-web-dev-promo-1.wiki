@@ -32,7 +32,13 @@ En groupes de trois personnes, préparez le meilleur support possible pour faire
 * [Un dernier jeu pour la route](https://www.flexboxgame.com/)
 
 ## Mardi
-### Kata
+### Kata : décomposition en produit de facteurs premiers
+* Rédigez une fonction expandedFirstForm qui développe un nombre en un produit de facteurs premiers.
+* **Exemple :** 
+
+        expandedFirstForm(12); // Should return '2*2*3'
+        expandedFirstForm(42); // Should return '2*3*7'
+        expandedFirstForm(240); // Should return '2*2*2*2*3*5'  
 
 ## Mercredi
 ### Révisions pour ceux qui veulent
