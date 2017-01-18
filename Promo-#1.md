@@ -6,7 +6,7 @@ Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 
 ## Carole
 * https://github.com/carole1975
-* https://www.blogger.com/blogger.g?blogID=4700095762950799257#allposts
+* https://adressedemonblog08.blogspot.fr/
 
 ## Cyril
 * https://github.com/CyrilDenoyelle
