@@ -184,9 +184,8 @@ requete.send();
 ### Révisions
 
 ## Jeudi
-### Randori : Presque Minuit!
-* Ecrivez une fonction minutesTillMidnight(heure), où heure est sous la forme "HH:MM".
-* Cette fonction renvoie le nombre de minutes qui séparent l'heure en entrée de minuit.
+### Randori : Nombres premiers
+* Rédigez une fonction isPrime(num) qui renvoie un booléen (true si le nombre est premier, false sinon). 
 
 ### [Mini-CRM](https://github.com/SimplonSt-Gaudens/Mini-CRM-1) Le retour !
 
