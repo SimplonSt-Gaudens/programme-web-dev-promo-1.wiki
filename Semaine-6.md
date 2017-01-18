@@ -284,7 +284,7 @@ Non, pas lui.
     * JSON.parse() : transforme du JSON en éléments lisibles par javascript.
     * JSON.stringify() : convertit depuis javascript en JSON. 
 
-* Et pour l'instant, c'est tout.
+* Et pour l'instant, c'est tout ce dont vous aurez besoin.  
 
 #### Quelques liens pour la forme 
 * [MDN](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/JSON)
