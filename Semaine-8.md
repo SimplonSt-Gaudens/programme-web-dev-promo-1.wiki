@@ -29,3 +29,4 @@ En groupes de trois personnes, préparez le meilleur support possible pour faire
 * [Quelques exercices](http://cyrilvernier.net/teaching/draft/exercices-flexbox.html)
 * [Froggy](http://flexboxfroggy.com/)
 * [Flexbox Defense](http://www.flexboxdefense.com/)
+* [Un dernier jeu pour la route](https://www.flexboxgame.com/)
