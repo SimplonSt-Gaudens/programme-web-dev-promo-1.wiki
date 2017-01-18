@@ -382,7 +382,8 @@ var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
 * Jérôme : Js Coding Challengers, p5.js
 * Patrick : Angular
 * Julien : TDD
-* Quentin : strict mode en Js.
+* Quentin : strict mode en Js
+* Thibault [Guest star] : cloud computing.
 
 ### Ergonomie & accessibilité
 
