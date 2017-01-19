@@ -260,8 +260,8 @@ Créez une classe Panier avec :
 
 ## Jeudi
 ### Randori : Presque Minuit!
-* Ecrivez une fonction minutesTillMidnight(heure), où heure est sous la forme "HH:MM".
-* Cette fonction renvoie le nombre de minutes qui séparent l'heure en entrée de minuit.
+* Ecrivez une fonction minutesTillMidnight(heure), où _heure_ est sous la forme "HH:MM".
+* Cette fonction renvoie le nombre de minutes qui séparent _heure_ de minuit.
 
 ### Interlude : JSON
 ### JSON, comment ça marche?
