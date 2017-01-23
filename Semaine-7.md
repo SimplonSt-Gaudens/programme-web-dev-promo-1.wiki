@@ -191,3 +191,7 @@ requete.send();
 
 ## Vendredi
 ### Show & tell
+* Quentin : Cloud Computing
+* Raphaël : React
+* Jef : cycle en V
+* Cyril : modèle MVC.
