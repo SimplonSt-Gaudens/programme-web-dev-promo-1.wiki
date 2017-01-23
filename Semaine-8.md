@@ -24,6 +24,7 @@ En groupes de trois personnes, préparez le meilleur support possible pour faire
 * [Les patterns](http://www.flexboxpatterns.com/gallery)
 * [Un autre bon moyen de commencer](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 * [Un nouveau départ](https://medium.freecodecamp.com/understanding-flexbox-everything-you-need-to-know-b4013d4dc9af#.nn3qrv5i1)
+* [Encore un tuto](https://la-cascade.io/flexbox-guide-complet/)
 * [Un dernier guide](http://codepen.io/enxaneta/full/adLPwv/)
 
 #### Apprendre par la pratique
