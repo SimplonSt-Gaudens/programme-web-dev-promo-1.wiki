@@ -59,3 +59,6 @@ Your goal in this kata is to implement an difference function, which subtracts o
 
 ## Vendredi
 ### Restitutions
+
+### Un petit lien pour la route
+* [MindMapping](https://framindmap.org/c/login)
