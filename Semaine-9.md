@@ -32,6 +32,14 @@ Exos :
 * [Avanced html css](http://learn.shayhowe.com/advanced-html-css/)
 * RGB
 
+[bind](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind)
+[apply](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply)
+[call](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call)
+
+
+
 Exo : Créer un génrateur de couleur avec des inputs range avec une valeur minimum de 0 et maximum de 255 qui changera la couleur de fond en fonction des valeurs choisis.
 
 
+
+[Couleurs en CSS](http://www.quackit.com/css/css_color_codes.cfm)
