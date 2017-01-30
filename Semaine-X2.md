@@ -15,6 +15,7 @@ Exos :
 * [call](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call)
 
 * [Commencer par comprendre "this"](http://javascriptissexy.com/understand-javascripts-this-with-clarity-and-master-it)
+* [Rappel sur les objets](http://javascriptissexy.com/javascript-objects-in-detail/)
 
 
 ## Bref retour sur HTML/CSS
