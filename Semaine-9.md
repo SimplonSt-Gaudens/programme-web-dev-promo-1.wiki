@@ -40,4 +40,28 @@ Exo : Créer un génrateur de couleur avec des inputs range avec une valeur mini
 ## NodeJs
 [exo](https://github.com/SimplonTlse02/what-a-day)
 
-## DRY
+## DRY : Don't Repeat Yourself
+####Création d'un "template" / *boilerplate* de dossier pour nouveau projet web####
+
+L'idée est de mettre en pratique le principe du **DRY**. Il est nécessaire d'essayer de **repensez et d'améliorez continuellement ses méthodes, outils, organisation...** (  sans non plus y passer tout son temps... :) )
+
+Le développement d'un projet web comporte un certain nombre de tâches répétitives.
+Il existe de nombreux outils, gratuits et opensource, ou pas, qui peuvent nous aider à gagner du temps.
+Toutefois, même si l'intégration dans son workflow, d'outils standards/référence, "prêt à l'emploi", est progressivement nécessaire,
+ il peut être utile d'apprendre à se créer ses propres "outils".
+
++ création d'un dossier avec fichiers de base:
+	+ style-base.css : définition des régles de styles *systèmatiques* cf [CSSReset]
+	+ scripts-base.js : avec des fonctions raccourcis "à la jQuery" ( ex : des fonctions byId(), byTag()... )
+	+ index.html intégrant les le fichier css et js
+
++ [initialisation git du dossier, et dépôt sur github](https://github.com/Simplon-lyon/dev-web/wiki/Git)
+
++ pour utiliser le template :
+	- cloner le projet depuis github `git clone http://github.com/VOUS/PROJET.git`
+	- supprimez le .git `rm -rf dossier_template/.git`
+	- renommez le dossier chargé `mv dossier_template/ nouveauProjet/`
+	- initialisez git dans le nouveau dossier `cd nouveauProjet/ ; git init`
+
+L'utilisation de ce template pourra être simplifiée en créant par exemple un alias pour lancer toutes ces instructions en une commande.
+Cela constitue également un petit préambule à l'utilisation des outils d'automatisation front-end modernes ( NPM, Webpack, Grunt, Gulp, ... ).
