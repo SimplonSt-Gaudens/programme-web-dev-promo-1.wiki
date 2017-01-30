@@ -14,10 +14,10 @@
 Introduit avec CSS3, Flex est un outil qui permet enfin de disposer vos éléments comme vous le souhaitez. C'est beau, responsif et pratique. Ne vous étonnez donc pas de trouver des tonnes de documentation, tutoriels et autres sites de référence.   
 
 En groupes de trois à quatre personnes, préparez le meilleur support possible pour faire découvrir Flex. 
-Groupe 1 : Carole, Lesly, Gena et Jef.
-Groupe 2 : Thibault, Cyril, Julien et David.
-Groupe 3 : Jérôme, Aylmeric et Odile.
-Groupe 4 : Raphaël, Patrick, Quentin et Kevin. 
+* Groupe 1 : Carole, Lesly, Gena et Jef.
+* Groupe 2 : Thibault, Cyril, Julien et David.
+* Groupe 3 : Jérôme, Aylmeric et Odile.
+* Groupe 4 : Raphaël, Patrick, Quentin et Kevin. 
 
 **Présentation prévue vendredi après-midi.**
 
