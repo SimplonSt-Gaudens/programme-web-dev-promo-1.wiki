@@ -1,44 +1,29 @@
-## Recap du fonctionnement d'un formulaire
-action
-input :
-range
-color
-hidden
-time
-datetime
-number
-search
-tel
-url
-name
-labels
-event.preventDefault()
+# Semaine 9
+## Objectifs 
+* Retour sur javascript mais aussi HTML/CSS
+* Voir les formulaires
+* Le retour d'Ajax
 
+## Lundi
+### Correction des exercices rendus
 
-Si besoin, utiliser AJAX.
+### Restitution de la semaine : Qui? Quoi?
 
-Exos : 
-* https://github.com/SimplonTlse02/fake-profile
-* Créer une interface d'inscription (login, mdp, mail, etc) et une autre de connexion (login, vérif mot de passe). --> inscription sur plusieurs pages, validation en live dès qu'on quitte un champ. L'utilisateur doit toujours savoir où il en est de la saisie.
-
-
-
-## DRY : Don't Repeat Yourself
+### DRY : Don't Repeat Yourself
 ####Création d'un "template" / *boilerplate* de dossier pour nouveau projet web####
 
-L'idée est de mettre en pratique le principe du **DRY**. Il est nécessaire d'essayer de **repensez et d'améliorez continuellement ses méthodes, outils, organisation...** (  sans non plus y passer tout son temps... :) )
+L'idée est de mettre en pratique le principe du **DRY**. Il est nécessaire d'essayer de **repenser et d'améliorer continuellement ses méthodes, outils, organisation...** (  sans non plus y passer tout son temps... :) )
 
 Le développement d'un projet web comporte un certain nombre de tâches répétitives.
-Il existe de nombreux outils, gratuits et opensource, ou pas, qui peuvent nous aider à gagner du temps.
-Toutefois, même si l'intégration dans son workflow, d'outils standards/référence, "prêt à l'emploi", est progressivement nécessaire,
- il peut être utile d'apprendre à se créer ses propres "outils".
+Il existe de nombreux outils, gratuits et opensource (ou pas) qui peuvent nous aider à gagner du temps.
+Toutefois, même si l'intégration dans son workflow, d'outils standards/référence, "prêt à l'emploi", est progressivement nécessaire, il peut être utile d'apprendre à se créer ses propres "outils".
 
 + création d'un dossier avec fichiers de base:
 	+ style-base.css : définition des régles de styles *systèmatiques* cf [CSSReset]
-	+ scripts-base.js : avec des fonctions raccourcis "à la jQuery" ( ex : des fonctions byId(), byTag()... )
-	+ index.html intégrant les le fichier css et js
+	+ scripts-base.js : avec des fonctions raccourcies ou utilitaires "à la jQuery" ( ex : des fonctions byId(), byTag()... )
+	+ index.html intégrant les fichiers css et js
 
-+ [initialisation git du dossier, et dépôt sur github](https://github.com/Simplon-lyon/dev-web/wiki/Git)
++ initialisation git du dossier, et dépôt sur github
 
 + pour utiliser le template :
 	- cloner le projet depuis github `git clone http://github.com/VOUS/PROJET.git`
@@ -48,3 +33,25 @@ Toutefois, même si l'intégration dans son workflow, d'outils standards/référ
 
 L'utilisation de ce template pourra être simplifiée en créant par exemple un alias pour lancer toutes ces instructions en une commande.
 Cela constitue également un petit préambule à l'utilisation des outils d'automatisation front-end modernes ( NPM, Webpack, Grunt, Gulp, ... ).
+
+### Les formulaires
+On va trouver plein de types de champs : 
+* range
+* color
+* hidden
+* time
+* datetime
+* number
+* search
+* tel
+* url
+
+#### Quelques liens
+* [Tuto](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/My_first_HTML_form)
+* [Types de champs](https://www.tutorialspoint.com/html/html_forms.htm)
+* [Validation de formulaire](https://developer.mozilla.org/fr/docs/Web/Guide/HTML/Formulaires/Validation_donnees_formulaire)
+
+### Exercice  
+* Créez un formulaire d'inscription. Dans celui-ci l'utilisateur est invité à saisir : nom, prénom, login (ne doit pas déjà être utilisé), sexe (bouton radio), mot de passe (au moins huit caractères dont au moins une majuscule, un caractère spécial et un chiffre), date de naissance, ville, mail (valide), url de son site (valide), ses hobbys (max 200 caractères), son numéro de téléphone (XX.XX.XX.XX.XX) ainsi que sa couleur préférée. Bonus : implémenter l'autocomplétion pour la ville. Bonus 2: pas besoin de soumettre le formulaire pour valider les champs.  
+* Stocker les données récupérées (dans un JSON, par exemple). Ce peut être l'occasion de jeter un oeil au localStorage introduit par HTML5.
+* Créez un formulaire de connexion. L'utilisation saisit un login et un mdp. Si les deux correspondent, on l'autorise à se connecter et on l'accueille avec un message du type : "Bienvenue <prénom> <nom>".
