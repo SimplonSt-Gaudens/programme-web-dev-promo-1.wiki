@@ -13,7 +13,7 @@ ___
 
 
 
-* [Semaine X2 : Js avancé, DRY]
+* [Semaine X2 : Js avancé, DRY](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-X2)
 
 
 
