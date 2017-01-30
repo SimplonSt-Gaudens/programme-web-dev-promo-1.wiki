@@ -58,10 +58,10 @@ On va trouver plein de types de champs :
 
 ## Mardi
 ### Kata 
-Créez une fonction diffBig2() telle que : 
+* Créez une fonction diffBig2() telle que : 
 diffBig2([10, 5, 2]) = 10-5 = 5
-La fonction, en partant d'une liste de nombres, renvoie la différence entre les deux plus grands.
-**Faites-le sans utiliser sort().**
+* La fonction, en partant d'une liste de nombres, renvoie la différence entre les deux plus grands.
+* **Faites-le sans utiliser sort().**
 
 ### Exercice
 * [Retour au blog](https://github.com/SimplonSt-Gaudens/AjaxBlog) : développez un mini-moteur de blog permettant de créer et de modifier des articles. La liste des billets et de leurs liens doit être stockées dans un fichier JSON. 
