@@ -65,3 +65,5 @@ Toutefois, même si l'intégration dans son workflow, d'outils standards/référ
 
 L'utilisation de ce template pourra être simplifiée en créant par exemple un alias pour lancer toutes ces instructions en une commande.
 Cela constitue également un petit préambule à l'utilisation des outils d'automatisation front-end modernes ( NPM, Webpack, Grunt, Gulp, ... ).
+
+https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-07-Projets-Js-avances
