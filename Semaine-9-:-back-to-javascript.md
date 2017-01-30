@@ -70,8 +70,6 @@ diffBig2([10, 5, 2]) = 10-5 = 5
 ## Mercredi
 ### Révisions pour ceux qui veulent
 
-### [Mini-CRM](https://github.com/SimplonSt-Gaudens/Mini-CRM-1) : cette fois, c'est la bonne!
-
 ## Jeudi
 ### Randori : Mastermind
 Ecrivez une fonction (mastermind).
