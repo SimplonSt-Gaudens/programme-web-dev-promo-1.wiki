@@ -9,6 +9,7 @@ ___
 * [Semaine 6 : POO et JSON](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine 6)
 * [Semaine 7 : AJAX](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-7)
 * [Semaine 8 : Flex](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-8)
+* [Semaine 9 : Formulaires](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-9-:-back-to-javascript)
 
 * [Semaine X2 : Js avancé, DRY]
 
