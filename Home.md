@@ -13,7 +13,7 @@ Et préparez votre Heure de Code!!!
 ___
 
 * [Ressources](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Ressources)
-* [Apprendre à parler dev web](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Apprendre-%C3%A0-parler-dev-web)
+* [Lexique : apprendre à parler dev web](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Apprendre-%C3%A0-parler-dev-web)
 
 
 # Programme
