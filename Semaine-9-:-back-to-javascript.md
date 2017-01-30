@@ -58,6 +58,10 @@ On va trouver plein de types de champs :
 
 ## Mardi
 ### Kata 
+Créez une fonction diffBig2() telle que : 
+diffBig2([10, 5, 2]) = 10-5 = 5
+La fonction, en partant d'une liste de nombres, renvoie la différence entre les deux plus grands.
+**Faites-le sans utiliser sort().**
 
 ### Exercice
 * [Retour au blog](https://github.com/SimplonSt-Gaudens/AjaxBlog) : développez un mini-moteur de blog permettant de créer et de modifier des articles. La liste des billets et de leurs liens doit être stockées dans un fichier JSON. 
@@ -69,7 +73,19 @@ On va trouver plein de types de champs :
 ### [Mini-CRM](https://github.com/SimplonSt-Gaudens/Mini-CRM-1) : cette fois, c'est la bonne!
 
 ## Jeudi
-### Randori
+### Randori : Mastermind
+Ecrivez une fonction (mastermind).
+L'utilisateur va devoir deviner une chaîne de trois lettres générée aléatoirement. Chacune de ces lettres est A, B, C, D ou E.
+L'utilisateur a droit à trois tentatives.
+A chaque tentative, on lui renvoie soit : 
+- ok (l'utilisateur a bien deviné).
+- ko avec le détail pour chaque lettres (Non si la lettre n'est pas dans la chaîne à trouver, presque si elle y est mais pas à l'emplacement indiqué, oui si la lettre indiquée est la bonne).
+
+**Exemple**
+L'utilisateur doit deviner la chaîne ABD.
+Premier essai : EAD renvoie [Non, presque, oui]
+Deuxième essai : ACD renvoie [oui, non, oui]
+Troisième essai : AAD renvoie [oui, presque, oui] et "perdu" (trois tentatives effectuées). Si l'utilisateur avait saisi ABD, il aurait eu comme message "gagné!".
 
 ## Vendredi
 ### Restitutions
