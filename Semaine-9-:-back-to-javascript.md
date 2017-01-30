@@ -83,9 +83,9 @@ A chaque tentative, on lui renvoie soit :
 
 **Exemple**
 L'utilisateur doit deviner la chaîne ABD.
-Premier essai : EAD renvoie [Non, presque, oui]
-Deuxième essai : ACD renvoie [oui, non, oui]
-Troisième essai : AAD renvoie [oui, presque, oui] et "perdu" (trois tentatives effectuées). Si l'utilisateur avait saisi ABD, il aurait eu comme message "gagné!".
+* Premier essai : EAD renvoie [Non, presque, oui]
+* Deuxième essai : ACD renvoie [oui, non, oui]
+* Troisième essai : AAD renvoie [oui, presque, oui] et "perdu" (trois tentatives effectuées). Si l'utilisateur avait saisi ABD, il aurait eu comme message "gagné!".
 
 ## Vendredi
 ### Restitutions
