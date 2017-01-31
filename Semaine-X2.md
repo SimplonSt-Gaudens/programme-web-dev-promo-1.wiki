@@ -17,6 +17,8 @@ Exos :
 * [Commencer par comprendre "this"](http://javascriptissexy.com/understand-javascripts-this-with-clarity-and-master-it)
 * [Rappel sur les objets](http://javascriptissexy.com/javascript-objects-in-detail/)
 * [C'est quoi déjà, un prototype?](http://javascriptissexy.com/javascript-prototype-in-plain-detailed-language/)
+* [Ce qu'il faut savoir sur les fonctions dans des fonctions](http://javascriptissexy.com/understand-javascript-closures-with-ease/)
+* [Bref, lisez tout ce qu'il y a sur Javascript.isSexy](http://javascriptissexy.com/)
 
 
 ## Bref retour sur HTML/CSS
