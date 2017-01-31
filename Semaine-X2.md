@@ -3,11 +3,16 @@ Exos :
 * https://github.com/SimplonTlse02/fake-profile
 
 
-## Js avancé
-* événements
-* Reset css
-* C'est quoi un reset ?
+* C'est quoi un reset CSS?
 
+
+## Quelques révisions sur Js
+* [Commencer par comprendre "this"](http://javascriptissexy.com/understand-javascripts-this-with-clarity-and-master-it)
+* [Rappel sur les objets](http://javascriptissexy.com/javascript-objects-in-detail/)
+* [C'est quoi déjà, un prototype?](http://javascriptissexy.com/javascript-prototype-in-plain-detailed-language/)
+* [Retour sur le scope](http://javascriptissexy.com/javascript-variable-scope-and-hoisting-explained/)
+* [Ce qu'il faut savoir sur les fonctions dans des fonctions](http://javascriptissexy.com/understand-javascript-closures-with-ease/)
+* [Bref, lisez tout ce qu'il y a sur Javascript.isSexy](http://javascriptissexy.com/)
 
 ## Javascript avancé
 * [bind](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind)
@@ -17,12 +22,6 @@ Exos :
 * [Mais si, voyons](https://alexperry.io/personal/2016/04/03/How-to-use-apply-bind-and-call.html)
 * [En bref](https://codeplanet.io/javascript-apply-vs-call-vs-bind/)
 
-* [Commencer par comprendre "this"](http://javascriptissexy.com/understand-javascripts-this-with-clarity-and-master-it)
-* [Rappel sur les objets](http://javascriptissexy.com/javascript-objects-in-detail/)
-* [C'est quoi déjà, un prototype?](http://javascriptissexy.com/javascript-prototype-in-plain-detailed-language/)
-* [Retour sur le scope](http://javascriptissexy.com/javascript-variable-scope-and-hoisting-explained/)
-* [Ce qu'il faut savoir sur les fonctions dans des fonctions](http://javascriptissexy.com/understand-javascript-closures-with-ease/)
-* [Bref, lisez tout ce qu'il y a sur Javascript.isSexy](http://javascriptissexy.com/)
 
 
 ## Bref retour sur HTML/CSS
