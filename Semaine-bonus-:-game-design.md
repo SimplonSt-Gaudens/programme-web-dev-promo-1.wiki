@@ -109,7 +109,7 @@ Bonus : ajoutez des ennemis, un moyen de les éliminer et des obstacles.
 
 ## Mercredi
 ### Les serious games
-![joker](http://giphy.com/gifs/why-so-serious-happy-smile-pSfgW8lEG839C)
+![joker](http://gifrific.com/wp-content/uploads/2012/04/why-so-serious-dark-knight.gif)
 * Avec des jeux, on peut apprendre en s'amusant
 * On peut aussi [recruter des gens](http://dspace.unive.it/bitstream/handle/10579/7886/833362-1191686.pdf?sequence=2)
 * Et même [apprendre à coder](https://hourofcode.com/fr)  
