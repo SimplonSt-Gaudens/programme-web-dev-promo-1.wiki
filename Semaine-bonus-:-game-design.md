@@ -68,8 +68,6 @@ Deux outils pour accrocher le joueur :
 
 
 
-
-
 ## Mardi
 ### Kata
 ### Discussion : comment rendre un jeu fun/addictif?    
@@ -89,6 +87,10 @@ Quelques pistes :
 * [Phaser](https://phaser.io/)
 * [Par où commencer?](http://www.gamefromscratch.com/page/Getting-Started.aspx)
 * [De la lecture](https://drive.google.com/drive/folders/0B6CJWIrIDMZPMkZfVGFTYmE0X1E?usp=sharing)
+
+## Coder en s'amusant
+* [CodeCombat](https://codecombat.com/)
+* [CodinGame](https://www.codingame.com/home)
 
 ## Suite
 * [Storytelling](http://www.whatgamesare.com/2011/02/video-game-writing-and-the-sense-of-story-writing.html)
