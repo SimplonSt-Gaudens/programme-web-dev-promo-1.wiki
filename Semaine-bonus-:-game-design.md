@@ -19,7 +19,6 @@
 * des feedbacks : des points, des niveaux, une barre de progression, etc. Montrent aux joueurs que l'objectif est atteignable et entretient leur motivation.
 * la participation volontaire : si les joueurs ne participent pas de leur plein gré, ce n'est pas un jeu. Garantit que l'expérience est partagée entre les joueurs, fournit un cadre et engendre du plaisir. 
 
-
 ### Quatre trucs incroyables pour être heureux
 Le corps humain engendre des substances chimiques qui nous rendent heureux.
 Pour cela, nous avons besoin de quatre choses : 
@@ -101,12 +100,27 @@ Quelques pistes :
 * [Toujours plus de vidéos](https://www.youtube.com/channel/UC0JUkXAVVA4qWH1BQRs5N3A?app=desktop)
 
 ### Exercice
-#### 
+#### Adventure!
+* Avec l'outil de votre choix, en pair programming, développez un premier jeu du type de votre choix. 
+* Le jeu se compose d'un seul niveau où le personnage principal doit traverser un champ.
+* Le personnage principal doit au moins avoir une animation pour se déplacer.
+* Pour les sprites, vous trouverez sûrement votre bonheur sur internet.
+Bonus : ajoutez des ennemis, un moyen de les éliminer et des obstacles.
 
 ## Mercredi
 ### Les serious games
 ![joker](http://giphy.com/gifs/why-so-serious-happy-smile-pSfgW8lEG839C)
-* Avec des jeux, on peut apprendre en s'amusant. 
+* Avec des jeux, on peut apprendre en s'amusant
+* On peut aussi [recruter des gens](http://dspace.unive.it/bitstream/handle/10579/7886/833362-1191686.pdf?sequence=2)
+* Et même [apprendre à coder](https://hourofcode.com/fr)  
+* [Des exemples](https://www.edutopia.org/made-with-play-game-based-learning-resources)
+
+En résumé, un serious game, c'est un jeu avec une finalité sérieuse (apprendre quelque chose, sensibiliser sur une thématique donnée, etc).
+
+### Gamification
+* Derrière ce terme barbare se cache le fait d'inclure des éléments ludiques dans autre chose qu'un jeu. [Pour l'inclusion, par exemple](http://playgen.com/gamification-inclusion-empowerment/).
+* C'est le cas de [Quest to learn](http://www.q2l.org/), par exemple. Au fil de la navigation, on débloque des succès, ce qui donne envie d'explorer d'avantage.
+* Dans la pratique, ça crée parfois un amalgame avec la notion de serious game. Avec un exemple, on peut dire que CodeCombat, c'est un serious game. Codecademy, c'est plutôt de gamification (ajout de badges sur des tutos classiques).
 
 ### Liens
 * [Pour bien commencer](https://www.google.fr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=21&cad=rja&uact=8&ved=0ahUKEwjnvf2Ur7rRAhVL2oMKHTfCAPk4FBAWCBkwAA&url=http%3A%2F%2Fwww.univ-tlse3.fr%2Fservlet%2Fcom.univ.collaboratif.utils.LectureFichiergw%3FID_FICHIER%3D1427974914858%26ID_FICHE%3D212185%26INLINE%3DFALSE&usg=AFQjCNG4Wx8QqaBBmLnneQsNK71SogpH0Q&bvm=bv.143423383,d.d24)
@@ -115,8 +129,11 @@ Quelques pistes :
 * [Education](http://media.futurelab.org.uk//resources/documents/lit_reviews/Serious-Games_Review.pdf)
 * [Concevoir un serious game](http://thesesups.ups-tlse.fr/1458/1/2011TOU30229.pdf)
 
+### Exercice
+#### Supports flexbox
+* Chaque groupe reprend son support flexbox de la semaine dernière. Le but est de déterminer des pistes de gamification afin de les rendre plus ludiques. 
+* Présentation prévue pour jeudi matin. Oui, c'est demain.
+* **Bonus :** mettre en oeuvre ces pistes. 
 
 ## Les jeux avec un impact
-## Gamification
-## Serious games
 ## Créer un jeu en une heure
