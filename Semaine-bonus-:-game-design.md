@@ -135,5 +135,22 @@ En résumé, un serious game, c'est un jeu avec une finalité sérieuse (apprend
 * Présentation prévue pour jeudi matin. Oui, c'est demain.
 * **Bonus :** mettre en oeuvre ces pistes. 
 
-## Les jeux avec un impact
+## Jeudi
+### Les jeux avec un impact  
+* On a vu qu'on pouvait s'amuser avec les jeux (ok, vous le saviez déjà)
+* On a vu qu'on pouvait apprendre avec les jeux (ok, ça aussi, vous le saviez)
+* Maintenant, on va s'intéresser à l'impact que peut avoir un jeu (sur nous, sur notre société).
+* [L'inclusion sociale par le jeu vidéo, ça vous parle?](http://www.socialinclusionoutofthebox.org/videogame)
+* Comment ça se passe pour immigrer aux USA? [Immigration Nation](https://www.icivics.org/games/immigration-nation)
+* Comment anticiper une catastrope naturelle? [Disaster Detector](https://ssec.si.edu/disaster-detector)
+* Envie de connaître les conséquences des modifications du climat? [Cicania](http://www.gamesforchange.org/play/ciclania/)
+* Envie de voir des tonnes de jeux avec un impact? [Games for change](http://www.gamesforchange.org/)
+
+### Liens 
+* [Jeux et accessibilité](http://www.includification.com/)
+* [Le futur des femmes dans le jeu vidéo](http://www.criticalpathproject.com/video/girls-level-up/)
+* [Super important : Girls make games](http://girlsmakegames.com/about.html)
+* [Games and impact](https://gamesandimpact.org/)
+* [Papers, please](http://papersplea.se/)
+
 ## Créer un jeu en une heure
