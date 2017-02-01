@@ -152,6 +152,7 @@ En résumé, un serious game, c'est un jeu avec une finalité sérieuse (apprend
 * [Super important : Girls make games](http://girlsmakegames.com/about.html)
 * [Games and impact](https://gamesandimpact.org/)
 * [Papers, please](http://papersplea.se/)
+* [Changer le monde](http://www.urgentevoke.com/)
 
 ### Exercice
 #### Traiter une problématique
