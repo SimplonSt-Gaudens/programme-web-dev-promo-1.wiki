@@ -83,7 +83,7 @@ Quelques pistes :
 
 ### Quelques outils pour créer des jeux
 * [Par où commencer?](http://www.gamefromscratch.com/page/Getting-Started.aspx)
-* [Superpowers](http://superpowers-html5.com/index.fr.html)
+* [Superpowers](http://superpowers-html5.com/index.fr.html) et [le tuto qui va bien](http://www.gamefromscratch.com/post/2016/02/01/Superpowers-Tutorial-Series-Part-One-Getting-Started.aspx).
 * [PixiJs](http://www.pixijs.com/)
 * [Turbulenz](http://biz.turbulenz.com/)
 * [Phaser](https://phaser.io/)
