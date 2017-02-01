@@ -153,4 +153,16 @@ En résumé, un serious game, c'est un jeu avec une finalité sérieuse (apprend
 * [Games and impact](https://gamesandimpact.org/)
 * [Papers, please](http://papersplea.se/)
 
-## Créer un jeu en une heure
+### Exercice
+#### Traiter une problématique
+* Chacun tire au hasard une problématique.
+* Imaginer comment aborder celle-ci au travers d'un jeu.
+
+## Vendredi
+### Créer un jeu en une heure
+ppt
+
+### Traiter une problématique (suite)
+* Répondre aux quatre questions.
+* Définir les 10 points.
+* Produire les wireframes.
