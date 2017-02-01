@@ -1,9 +1,10 @@
 ## Préambule
 Les jeux ne servent pas à fuir la réalité, ils l'améliorent. 
 
-## Qu'est-ce-qu'un jeu?
-![Saw](http://data.whicdn.com/images/12626082/large.gif)
-Un jeu contient quatre composants : 
+## Qu'est-ce-qu'un jeu?  
+
+![Saw](http://data.whicdn.com/images/12626082/large.gif)   
+ Un jeu contient quatre composants : 
 * un objectif : concentre l'attention et oriente la participation. 
 * des règles : pose des contraintes et limites pour pousser les joueurs à explorer les possibilités. Libère la créativité et encourage la mise en place d'une stratégie.
 * des feedbacks : des points, des niveaux, une barre de progression, etc. Montrent aux joueurs que l'objectif est atteignable et entretient leur motivation.
@@ -22,10 +23,14 @@ C'est pour cela que nous allons voir comment intégrer du jeu dans ce que nous f
 
 ## Un jeu, comment ça marche?   
 Deux outils pour accrocher le joueur : 
-* le flow
-![flow](https://68.media.tumblr.com/f73296a9c4c27c8442518648d2fbb9ca/tumblr_o4jasdBVL51vosyggo1_500.gif)
-* le fiero
-![wouhou](http://www.lamaisondejustine.fr/wp-content/uploads/2016/09/751788HomerYouhou.jpg)
+* le flow   
+
+![flow](https://68.media.tumblr.com/f73296a9c4c27c8442518648d2fbb9ca/tumblr_o4jasdBVL51vosyggo1_500.gif)   
+
+* le fiero   
+
+![wouhou](http://www.lamaisondejustine.fr/wp-content/uploads/2016/09/751788HomerYouhou.jpg)  
+
 
 
 
