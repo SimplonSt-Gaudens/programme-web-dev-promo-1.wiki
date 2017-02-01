@@ -33,7 +33,7 @@ Deux outils pour accrocher le joueur :
 
 ### Quelques liens 
 * [Un exemple de flow](http://www.xgenstudios.com/game.php?keyword=flow)
-* [Une thèse sur le flow et comment l'implémenter]([flow](http://www.jenovachen.com/flowingames/thesis.htm))
+* [Une thèse sur le flow et comment l'implémenter](http://www.jenovachen.com/flowingames/thesis.htm)
 * [Comment rendre ludique un quiz de maths?](http://www.jenovachen.com/flowingames/implementations/math/index.htm)
 * [Un autre exemple que vous connaissez déjà : Z-Type](http://zty.pe/)
 
