@@ -44,6 +44,15 @@ Deux outils pour accrocher le joueur :
 * [Emotions et jeux vidéo](http://onlyagame.typepad.com/only_a_game/2008/04/top-ten-videoga.html)
 
 
+## Exercice
+### Blast from the past : le nombre mystère
+![A long time ago](http://i.imgur.com/Co23d.gif)   
+
+
+* Il faut deviner le nombre choisi par l'ordinateur choisir un nombre entre 0 et 9
+* Le programme dit si le nombre mystère est plus ou moins après 3 tentatives, la partie est perdue
+
+* Maintenant, il s'agit de rendre l'interface sexy et le jeu fun.
 
 
 
