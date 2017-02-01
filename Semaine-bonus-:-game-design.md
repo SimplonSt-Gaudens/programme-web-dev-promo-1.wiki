@@ -79,6 +79,7 @@ Quelques pistes :
 * Système de points / high-score -> progression jalonnée
 * Montée en puissance (bonus, niveaux, pouvoirs, etc)
 * composante sociale (multijoueur)
+* Achievements : Bronze/Silver/Gold (=accident/flow/fiero)
 * Autres?
 
 ### Quelques outils pour créer des jeux
@@ -92,7 +93,6 @@ Quelques pistes :
 ## Suite
 * [Storytelling](http://www.whatgamesare.com/2011/02/video-game-writing-and-the-sense-of-story-writing.html)
 * [Sprites](https://www.spriters-resource.com/)
-* Bronze/Silver/Gold (=accident/flow/fiero)
 
 
 
