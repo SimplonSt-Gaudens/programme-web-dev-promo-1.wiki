@@ -98,6 +98,7 @@ Quelques pistes :
 * [Des outils gratuits](https://www.indiemag.fr/articles/13-logiciels-libres-creer-debourser-sou)
 * [Des vidéos](https://www.youtube.com/channel/UCxboW7x0jZqFdvMdCFKTMsQ?app=desktop)
 * [Toujours plus de vidéos](https://www.youtube.com/channel/UC0JUkXAVVA4qWH1BQRs5N3A?app=desktop)
+* [Un réseau social de game designers](http://gameful.org/)
 
 ### Exercice
 #### Adventure!
