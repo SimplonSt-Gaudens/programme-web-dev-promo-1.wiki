@@ -4,9 +4,7 @@ Welcome to the programme-web-dev wiki!
 ___
 > N'oubliez pas pour chaque rendu de bien mettre [simplon_stgau_formateurs@framalistes.org](simplon_stgau_formateurs@framalistes.org) en copie et de déposer le tout sur votre github! Dans votre mail, indiquez bien l'adresse de CHAQUE repository!  
 
-* Lundi 02/01/2017 : questions (recherche doc)  
-* Dimanche 22/01 : chrono, produit, Pomodoro, diaporama sans POO, diaporama avec POO.
-Et préparez votre Heure de Code!!!
+* Dimanche 05/02 : support Flex, lien vers profil linkedin.
 
 
 # Tools
