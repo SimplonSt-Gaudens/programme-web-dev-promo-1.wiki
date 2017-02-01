@@ -82,6 +82,7 @@ Quelques pistes :
 * Autres?
 
 ### Quelques outils pour créer des jeux
+* [Par où commencer?](http://www.gamefromscratch.com/page/Getting-Started.aspx)
 * [Superpowers](http://superpowers-html5.com/index.fr.html)
 * [PixiJs](http://www.pixijs.com/)
 * [Turbulenz](http://biz.turbulenz.com/)
