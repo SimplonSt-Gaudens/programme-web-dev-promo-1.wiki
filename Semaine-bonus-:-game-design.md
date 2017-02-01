@@ -1,5 +1,5 @@
 ## Préambule
-Les jeux ne servent pas à fuir la réalité, ils l'améliorent. 
+**Les jeux ne servent pas à fuir la réalité, ils l'améliorent.** 
 
 ## Qu'est-ce-qu'un jeu?  
 
@@ -33,9 +33,21 @@ Deux outils pour accrocher le joueur :
 
 ### Quelques liens 
 * [Un exemple de flow](http://www.xgenstudios.com/game.php?keyword=flow)
+* [Flow vs Fiero](http://blog.perblue.com/2012/02/gamer-psychology-101-flow-vs-fiero.html)
 * [Une thèse sur le flow et comment l'implémenter](http://www.jenovachen.com/flowingames/thesis.htm)
+* [Encore du flow](http://www.gamasutra.com/view/feature/166972/cognitive_flow_the_psychology_of_.php)
+* [Le fiero](http://findingfiero.blogspot.fr/)
 * [Comment rendre ludique un quiz de maths?](http://www.jenovachen.com/flowingames/implementations/math/index.htm)
 * [Un autre exemple que vous connaissez déjà : Z-Type](http://zty.pe/)
+* [Des vidéos](https://www.youtube.com/user/Camronas/videos)
+* [Le fun, c'est quoi?](http://www.whatgamesare.com/2011/09/fun-simple-to-explain-hard-to-accept.html)
+* [Emotions et jeux vidéo](http://onlyagame.typepad.com/only_a_game/2008/04/top-ten-videoga.html)
+
+
+
+
+
+* [Storytelling](http://www.whatgamesare.com/2011/02/video-game-writing-and-the-sense-of-story-writing.html)
 
 
 
