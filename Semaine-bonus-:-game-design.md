@@ -92,7 +92,7 @@ Quelques pistes :
 * [CodinGame](https://www.codingame.com/home)
 * [CodeWars](https://www.codewars.com)
 
-## Suite
+## Des sprites, du storytelling et autres
 * [Storytelling](http://www.whatgamesare.com/2011/02/video-game-writing-and-the-sense-of-story-writing.html)
 * [Sprites](https://www.spriters-resource.com/)
 
