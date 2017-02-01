@@ -27,7 +27,7 @@ Deux outils pour accrocher le joueur :
 
 ![flow](https://68.media.tumblr.com/f73296a9c4c27c8442518648d2fbb9ca/tumblr_o4jasdBVL51vosyggo1_500.gif)   
 
-* le fiero (aussi appelé : "réussir à faire décoller un avion dans les premiers Flight Simulator")
+* le fiero (aussi appelé : "j'ai réussi à faire décoller un avion dans le premier Flight Simulator")
 
 ![wouhou](http://www.lamaisondejustine.fr/wp-content/uploads/2016/09/751788HomerYouhou.jpg)  
 
