@@ -91,6 +91,8 @@ Quelques pistes :
 
 ## Suite
 * [Storytelling](http://www.whatgamesare.com/2011/02/video-game-writing-and-the-sense-of-story-writing.html)
+* [Sprites](https://www.spriters-resource.com/)
+* Bronze/Silver/Gold (=accident/flow/fiero)
 
 
 
