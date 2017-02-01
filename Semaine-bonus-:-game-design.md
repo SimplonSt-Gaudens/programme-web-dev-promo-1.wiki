@@ -128,6 +128,7 @@ En résumé, un serious game, c'est un jeu avec une finalité sérieuse (apprend
 * [Finalité](https://www.naefrontiers.org/File.aspx?id=36049)
 * [Education](http://media.futurelab.org.uk//resources/documents/lit_reviews/Serious-Games_Review.pdf)
 * [Concevoir un serious game](http://thesesups.ups-tlse.fr/1458/1/2011TOU30229.pdf)
+* [Soldats inconnus](http://valianthearts.ubi.com/game/fr-ca/valiant-hearts/index.aspx) et [du contenu autour du jeu](http://valianthearts.ubi.com/game/fr-CA/rearguard/index.aspx)
 
 ### Exercice
 #### Supports flexbox
