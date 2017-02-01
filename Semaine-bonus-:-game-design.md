@@ -90,6 +90,7 @@ Quelques pistes :
 * [CodeCombat](https://codecombat.com/)
 * [CodinGame](https://www.codingame.com/home)
 * [CodeWars](https://www.codewars.com)
+* Et les heures de code, bien entendu!
 
 ## Plein de liens en vrac
 * [Storytelling](http://www.whatgamesare.com/2011/02/video-game-writing-and-the-sense-of-story-writing.html)
@@ -99,6 +100,20 @@ Quelques pistes :
 * [Des vidéos](https://www.youtube.com/channel/UCxboW7x0jZqFdvMdCFKTMsQ?app=desktop)
 * [Toujours plus de vidéos](https://www.youtube.com/channel/UC0JUkXAVVA4qWH1BQRs5N3A?app=desktop)
 
+### Exercice
+#### 
+
+## Mercredi
+### Les serious games
+![joker](http://giphy.com/gifs/why-so-serious-happy-smile-pSfgW8lEG839C)
+* Avec des jeux, on peut apprendre en s'amusant. 
+
+### Liens
+* [Pour bien commencer](https://www.google.fr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=21&cad=rja&uact=8&ved=0ahUKEwjnvf2Ur7rRAhVL2oMKHTfCAPk4FBAWCBkwAA&url=http%3A%2F%2Fwww.univ-tlse3.fr%2Fservlet%2Fcom.univ.collaboratif.utils.LectureFichiergw%3FID_FICHIER%3D1427974914858%26ID_FICHE%3D212185%26INLINE%3DFALSE&usg=AFQjCNG4Wx8QqaBBmLnneQsNK71SogpH0Q&bvm=bv.143423383,d.d24)
+* [Serious games and inclusion](http://sennet.eun.org/wiki?p_p_id=36&p_p_lifecycle=1&p_p_state=exclusive&p_p_mode=view&p_p_col_id=column-1&p_p_col_pos=1&p_p_col_count=2&_36_struts_action=%2Fwiki%2Fget_page_attachment&p_r_p_185834411_nodeId=65129&p_r_p_185834411_title=FrontPage&p_r_p_185834411_title=FrontPage&_36_fileName=D2+5+Annual+report+on+innovation+2013+11+04.pdf)
+* [Finalité](https://www.naefrontiers.org/File.aspx?id=36049)
+* [Education](http://media.futurelab.org.uk//resources/documents/lit_reviews/Serious-Games_Review.pdf)
+* [Concevoir un serious game](http://thesesups.ups-tlse.fr/1458/1/2011TOU30229.pdf)
 
 
 ## Les jeux avec un impact
