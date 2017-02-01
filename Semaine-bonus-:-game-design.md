@@ -23,7 +23,7 @@ C'est pour cela que nous allons voir comment intégrer du jeu dans ce que nous f
 
 ## Un jeu, comment ça marche?   
 Deux outils pour accrocher le joueur : 
-* le flow   
+* le flow  
 
 ![flow](https://68.media.tumblr.com/f73296a9c4c27c8442518648d2fbb9ca/tumblr_o4jasdBVL51vosyggo1_500.gif)   
 
@@ -31,6 +31,11 @@ Deux outils pour accrocher le joueur :
 
 ![wouhou](http://www.lamaisondejustine.fr/wp-content/uploads/2016/09/751788HomerYouhou.jpg)  
 
+### Quelques liens 
+* [Un exemple de flow](http://www.xgenstudios.com/game.php?keyword=flow)
+* [Une thèse sur le flow et comment l'implémenter]([flow](http://www.jenovachen.com/flowingames/thesis.htm))
+* [Comment rendre ludique un quiz de maths?](http://www.jenovachen.com/flowingames/implementations/math/index.htm)
+* [Un autre exemple que vous connaissez déjà : Z-Type](http://zty.pe/)
 
 
 
