@@ -1,7 +1,16 @@
+# Semaine bonus
 ## Préambule
 **Les jeux ne servent pas à fuir la réalité, ils l'améliorent.** 
 
-## Qu'est-ce-qu'un jeu?  
+## Objectifs de la semaine
+* Comprendre le game design
+* Maîtriser des outils de création de jeux
+* Appliquer tout cela
+
+## Lundi
+### Correction des exercices rendus
+
+### Qu'est-ce-qu'un jeu?  
 
 ![Saw](http://data.whicdn.com/images/12626082/large.gif)   
  Un jeu contient quatre composants : 
@@ -11,7 +20,7 @@
 * la participation volontaire : si les joueurs ne participent pas de leur plein gré, ce n'est pas un jeu. Garantit que l'expérience est partagée entre les joueurs, fournit un cadre et engendre du plaisir. 
 
 
-## Quatre trucs incroyables pour être heureux
+### Quatre trucs incroyables pour être heureux
 Le corps humain engendre des substances chimiques qui nous rendent heureux.
 Pour cela, nous avons besoin de quatre choses : 
 * un travail/effort satisfaisant
@@ -21,7 +30,7 @@ Pour cela, nous avons besoin de quatre choses :
 
 C'est pour cela que nous allons voir comment intégrer du jeu dans ce que nous faisons.
 
-## Un jeu, comment ça marche?   
+### Un jeu, comment ça marche?   
 Deux outils pour accrocher le joueur : 
 * le flow  (aussi appelé : "ha merde, il est déjà 4h du mat?!")
 
@@ -31,7 +40,7 @@ Deux outils pour accrocher le joueur :
 
 ![wouhou](http://www.lamaisondejustine.fr/wp-content/uploads/2016/09/751788HomerYouhou.jpg)  
 
-### Quelques liens 
+### "Quelques" liens 
 * [Un exemple de flow](http://www.xgenstudios.com/game.php?keyword=flow)
 * [Flow vs Fiero](http://blog.perblue.com/2012/02/gamer-psychology-101-flow-vs-fiero.html)
 * [Une thèse sur le flow et comment l'implémenter](http://www.jenovachen.com/flowingames/thesis.htm)
@@ -44,8 +53,8 @@ Deux outils pour accrocher le joueur :
 * [Emotions et jeux vidéo](http://onlyagame.typepad.com/only_a_game/2008/04/top-ten-videoga.html)
 
 
-## Exercice
-### Blast from the past : le nombre mystère
+### Exercice
+#### Blast from the past : le nombre mystère
 ![A long time ago](http://i.imgur.com/Co23d.gif)   
 
 
@@ -53,6 +62,7 @@ Deux outils pour accrocher le joueur :
 * Le programme dit si le nombre mystère est plus ou moins après 3 tentatives, la partie est perdue
 
 * Maintenant, il s'agit de rendre l'interface sexy et le jeu fun.
+* **Exercice à rendre avant ce soir minuit**
 
 
 
