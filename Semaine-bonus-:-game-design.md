@@ -8,9 +8,7 @@
 * Appliquer tout cela
 
 ## Lundi
-### Correction des exercices rendus
-
-### Restitution de la semaine : Qui? Quoi?
+### Restitutions Flexbox
 
 ### Qu'est-ce-qu'un jeu?  
 
@@ -81,9 +79,10 @@ Quelques pistes :
 
 ### Quelques outils pour créer des jeux
 * [Superpowers](http://superpowers-html5.com/index.fr.html) et [le tuto qui va bien](http://www.gamefromscratch.com/post/2016/02/01/Superpowers-Tutorial-Series-Part-One-Getting-Started.aspx).
+* [Phaser](https://phaser.io/) et [un exemple](https://leanpub.com/html5shootemupinanafternoon/read)
 * [PixiJs](http://www.pixijs.com/)
 * [Turbulenz](http://biz.turbulenz.com/)
-* [Phaser](https://phaser.io/) et [un exemple](https://leanpub.com/html5shootemupinanafternoon/read)
+* [GameQuery](https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/programmez-vos-jeux-avec-gamequery)
 * [Par où commencer?](http://www.gamefromscratch.com/page/Getting-Started.aspx)
 * [De la lecture](https://drive.google.com/drive/folders/0B6CJWIrIDMZPMkZfVGFTYmE0X1E?usp=sharing)
 
@@ -92,9 +91,13 @@ Quelques pistes :
 * [CodinGame](https://www.codingame.com/home)
 * [CodeWars](https://www.codewars.com)
 
-## Des sprites, du storytelling et autres
+## Plein de liens en vrac
 * [Storytelling](http://www.whatgamesare.com/2011/02/video-game-writing-and-the-sense-of-story-writing.html)
 * [Sprites](https://www.spriters-resource.com/)
+* [Création de jeux](https://www.indiemag.fr/creation-jeu)
+* [Des outils gratuits](https://www.indiemag.fr/articles/13-logiciels-libres-creer-debourser-sou)
+* [Des vidéos](https://www.youtube.com/channel/UCxboW7x0jZqFdvMdCFKTMsQ?app=desktop)
+* [Toujours plus de vidéos](https://www.youtube.com/channel/UC0JUkXAVVA4qWH1BQRs5N3A?app=desktop)
 
 
 
