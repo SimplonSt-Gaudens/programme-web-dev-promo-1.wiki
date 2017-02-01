@@ -10,6 +10,8 @@
 ## Lundi
 ### Correction des exercices rendus
 
+### Restitution de la semaine : Qui? Quoi?
+
 ### Qu'est-ce-qu'un jeu?  
 
 ![Saw](http://data.whicdn.com/images/12626082/large.gif)   
@@ -66,6 +68,25 @@ Deux outils pour accrocher le joueur :
 
 
 
+
+
+## Mardi
+### Kata
+### Discussion : comment rendre un jeu fun/addictif?    
+
+Quelques pistes : 
+* Temps limité
+* Système de points / high-score -> progression jalonnée
+* Montée en puissance (bonus, niveaux, pouvoirs, etc)
+* composante sociale (multijoueur)
+* Autres?
+
+### Quelques outils pour créer des jeux
+* [Superpowers](http://superpowers-html5.com/index.fr.html)
+* [PixiJs](http://www.pixijs.com/)
+* [Turbulenz](http://biz.turbulenz.com/)
+* [Phaser](https://phaser.io/)
+* [De la lecture](https://drive.google.com/drive/folders/0B6CJWIrIDMZPMkZfVGFTYmE0X1E?usp=sharing)
 
 ## Suite
 * [Storytelling](http://www.whatgamesare.com/2011/02/video-game-writing-and-the-sense-of-story-writing.html)
