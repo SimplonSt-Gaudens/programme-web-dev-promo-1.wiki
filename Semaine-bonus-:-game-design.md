@@ -69,7 +69,6 @@ Deux outils pour accrocher le joueur :
 
 
 ## Mardi
-### Kata
 ### Discussion : comment rendre un jeu fun/addictif?    
 
 Quelques pistes : 
@@ -84,13 +83,14 @@ Quelques pistes :
 * [Superpowers](http://superpowers-html5.com/index.fr.html) et [le tuto qui va bien](http://www.gamefromscratch.com/post/2016/02/01/Superpowers-Tutorial-Series-Part-One-Getting-Started.aspx).
 * [PixiJs](http://www.pixijs.com/)
 * [Turbulenz](http://biz.turbulenz.com/)
-* [Phaser](https://phaser.io/)
+* [Phaser](https://phaser.io/) et [un exemple](https://leanpub.com/html5shootemupinanafternoon/read)
 * [Par où commencer?](http://www.gamefromscratch.com/page/Getting-Started.aspx)
 * [De la lecture](https://drive.google.com/drive/folders/0B6CJWIrIDMZPMkZfVGFTYmE0X1E?usp=sharing)
 
 ## Coder en s'amusant
 * [CodeCombat](https://codecombat.com/)
 * [CodinGame](https://www.codingame.com/home)
+* [CodeWars](https://www.codewars.com)
 
 ## Suite
 * [Storytelling](http://www.whatgamesare.com/2011/02/video-game-writing-and-the-sense-of-story-writing.html)
