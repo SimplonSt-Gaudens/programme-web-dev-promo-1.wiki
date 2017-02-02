@@ -174,8 +174,22 @@ En résumé, un serious game, c'est un jeu avec une finalité sérieuse (apprend
 +  [Titre] est un [genre] où les joueurs incarnent des [Type de perso] qui, après [élément déclencheur], 	veulent  [objectif] en [moyen]. Mais, [complications].
 + [Titre] est un [genre] où les joueurs incarnent des [Type de perso] qui doivent [objectif], faute de quoi [trucs pas bien]. 
 
-#### Choisir le type de jeu (5min)
+#### Choisir le type de jeu (5 min)
 * A quel jeu ou type de jeu connu ressemble ce qu'on veut faire?
+* Ceux qui proposent un jeu doivent justifier leur choix et résumer brièvement le principe pour ceux qui ne le connaissent pas.
++ Le fait que le jeu soit connu est plus important qu'une éventuelle adéquation. Si difficulté à choisir, se baser uniquement sur ce critère.
+
+### Définir les grandes lignes du jeu  (20 min)
++ Règle fondamentale du brainstorming : on peut rebondir l'autre, mais pas dire le contraire.
++ Rappel : concevoir un jeu, c'est trouver une façon de jouer qui soit intéressante
++ Les participants expliquent en langage naturel ce qu'ils trouveraient intéressant dans le jeu pitché. Donner un exemple si nécessaire ("Ce serait cool si..."). Par défaut, tout se gère comme dans le jeu de référence.
++ Formuler les idées sous une forme logique, proche d'un algorithme ("si...alors", etc.). Donner un exemple si nécessaire. Rester vraiment au plus proche du langage naturel.
++ Clarifier quand deux règles sont en conflit (même condition, ou effets non compatibles, etc.)
+
+#### Conclusion (10 min)
++ Récapituler ce qui a été décidé
++ Il reste pas mal de choses à faire mais on est désormais en mesure de le faire (ou presque)
++ Il ne reste plus qu'à trouver un titre.
 
 ### Méthodes
 #### Les 4 questions
