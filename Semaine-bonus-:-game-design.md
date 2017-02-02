@@ -158,7 +158,7 @@ En résumé, un serious game, c'est un jeu avec une finalité sérieuse (apprend
 
 ### Exercice
 #### Traiter une problématique
-* Chacun tire au hasard une problématique (racisme, sexisme, islamophobie, élections présidentielles, handicap, vérifier des informations fournis par les médias, addictions).
+* Chacun tire au hasard une problématique (racisme, sexisme, islamophobie, élections présidentielles, handicap, vérifier des informations fournies par les médias, addictions).
 * Imaginer comment aborder celle-ci au travers d'un jeu.
 
 ## Vendredi
