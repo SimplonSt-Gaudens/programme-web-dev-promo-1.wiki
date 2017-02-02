@@ -184,5 +184,5 @@ ppt
 * Répondre aux quatre questions.
 * Définir les 10 points.
 * Produire les wireframes.
-* => rédiger un cahier des charges à rendre avant dimanche minuit.
-* => présenter le résultat de votre travail lundi matin.
+* => **rédiger un cahier des charges à rendre avant dimanche minuit**.
+* => **présenter le résultat de votre travail lundi matin**.
