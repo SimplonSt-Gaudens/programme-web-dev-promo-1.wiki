@@ -66,7 +66,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [Getting started ](https://docs.webplatform.org/wiki/guides/getting_started_with_css)
 * [CSS tutorials](https://docs.webplatform.org/wiki/css/tutorials)
 * [Générateur de box-shadow](https://developer.mozilla.org/fr/docs/Web/CSS/Mod%C3%A8le_de_bo%C3%AEte_CSS/G%C3%A9n%C3%A9rateur_box-shadow)
-
+* [Table CSS](http://mdo.github.io/table-grid/)
 * [CSS Dinner](http://flukeout.github.io/)
 * [Learn layout](http://learnlayout.com)
 * [Maintainable CSS](http://maintainablecss.com/)
@@ -86,7 +86,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [SemanticUI](http://semantic-ui.com/)
 * [Zurb Foundation](http://foundation.zurb.com/)
 * [Twitter Bootstarp](http://getbootstrap.com/)
-
+* [Solved By Flexbox](https://philipwalton.github.io/solved-by-flexbox/)
 
 # Javascript
 * [OC : Apprendez à coder avec Js](https://openclassrooms.com/courses/apprenez-a-coder-avec-javascript)
@@ -96,8 +96,8 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [Eloquent Javascript](http://fr.eloquentjavascript.net/)
 * [Codecademy](https://www.codecademy.com/fr/learn/javascript)
 * [Code Combat (Js et Python)](https://codecombat.com/)
-
 * [Cartes cliquables](http://www.daveweb.fr/blog/vos-cartes-de-france-cliquables-avec-jquery-vector-maps-et-jvector-map.html)
+* [Javascript CrockFord](http://javascript.crockford.com/)
 
 
 # Php
@@ -120,11 +120,16 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 
 # NodeJs
 * [Learn NodeJs - beginner course](https://hyperdev.com/help/learn-node-js-free-beginner-course/)
+* [Writting js](https://writingjavascript.org/)
+* [Work Env](https://writingjavascript.org/development-environments/)
 
 # NPM
 * [NPM](https://www.npmjs.com/)
 * [Browser-Sync](https://www.browsersync.io/)
 * [Ungit](https://github.com/FredrikNoren/ungit)
+* [Comprendre & Maitriser NPM](http://maxlab.fr/javascript/comprendre-et-maitriser-npm-introduction/)
+* [Comprendre NPM astuce & config](http://maxlab.fr/javascript/comprendre-npm-astuces-et-configuration/)
+* [NPM Beginner guide for Front-end dev](https://www.impressivewebs.com/npm-for-beginners-a-guide-for-front-end-developers)
 
 # React
 * http://www.reactjsprogram.com/#courses
@@ -164,6 +169,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [W : RestFul](https://fr.wikipedia.org/wiki/Representational_State_Transfer)
 * [:tv: RestFul API Design by Apigee](https://www.youtube.com/watch?v=QpAhXa12xvU)
 * [Insomnia framework](https://insomnia.rest)
+* [RapidAPI](https://rapidapi.com/)
 
 
 # Performances
