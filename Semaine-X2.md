@@ -2,6 +2,7 @@
 Exos : 
 * https://github.com/SimplonTlse02/fake-profile
 
+Gulp et SASS
 
 * C'est quoi un reset CSS?
 
