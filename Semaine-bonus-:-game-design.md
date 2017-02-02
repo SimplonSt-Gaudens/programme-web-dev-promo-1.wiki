@@ -66,6 +66,9 @@ Deux outils pour accrocher le joueur :
 
 
 ## Mardi
+### Définition   
+Le game design consiste à faire des choix en vue de mettre en place des façons intéressantes de jouer.
+
 ### Discussion : comment rendre un jeu fun/addictif?    
 
 Quelques pistes : 
@@ -163,7 +166,13 @@ En résumé, un serious game, c'est un jeu avec une finalité sérieuse (apprend
 
 ## Vendredi
 ### Créer un jeu en une heure
-ppt
+#### But initial
+* Se débloquer lors de la conception d'un jeu. 
+* Sinon, concevoir les bases d'un jeu.
+
+#### Choisir le pitch
++  [Titre] est un [genre] où les joueurs incarnent des [PJ] qui, après [élément déclencheur], 	veulent  [objectif] en [moyen]. Mais, [complications].
++ [Titre] est un [genre] où les joueurs incarnent des [PJ] qui doivent [objectif], faute de quoi [trucs pas bien]. 
 
 ### Méthodes
 #### Les 4 questions
