@@ -165,6 +165,20 @@ En résumé, un serious game, c'est un jeu avec une finalité sérieuse (apprend
 ### Créer un jeu en une heure
 ppt
 
+### Méthodes
+#### Les 4 questions
+#####Les trois questions de Sorensen :
+* De quoi parle ton jeu?
+* Comment ça en parle?
+* Quel comportement doit-il favoriser chez les joueurs?
+
+* La quatrième (ajoutée par Wick) : En quoi c’est fun?
+
+#### Les 10 points
+* Lister 10 points incontournables pour le jeu, ce qu'on veut absolument voir dedans et qu'on trouvera dedans quoi qu'il arrive.
+* Il peut s'agir de points techniques, aussi bien que cosmétiques ou narratifs. 
+* Ils peuvent être présentés sous la forme de user stories (mais ce n'est pas une obligation).
+
 ### Exercice
 #### Traiter une problématique (suite)
 * Répondre aux quatre questions.
