@@ -170,9 +170,12 @@ En résumé, un serious game, c'est un jeu avec une finalité sérieuse (apprend
 * Se débloquer lors de la conception d'un jeu. 
 * Sinon, concevoir les bases d'un jeu.
 
-#### Choisir le pitch
-+  [Titre] est un [genre] où les joueurs incarnent des [PJ] qui, après [élément déclencheur], 	veulent  [objectif] en [moyen]. Mais, [complications].
-+ [Titre] est un [genre] où les joueurs incarnent des [PJ] qui doivent [objectif], faute de quoi [trucs pas bien]. 
+#### Choisir le pitch (10 min)
++  [Titre] est un [genre] où les joueurs incarnent des [Type de perso] qui, après [élément déclencheur], 	veulent  [objectif] en [moyen]. Mais, [complications].
++ [Titre] est un [genre] où les joueurs incarnent des [Type de perso] qui doivent [objectif], faute de quoi [trucs pas bien]. 
+
+#### Choisir le type de jeu (5min)
+* A quel jeu ou type de jeu connu ressemble ce qu'on veut faire?
 
 ### Méthodes
 #### Les 4 questions
