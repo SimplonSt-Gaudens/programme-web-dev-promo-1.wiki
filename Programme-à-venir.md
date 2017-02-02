@@ -13,3 +13,5 @@
 
 
 * [Semaine XX : ES6](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-7)
+
+* [Semaine bonus : game design](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-bonus-:-game-design)
