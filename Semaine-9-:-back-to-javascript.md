@@ -70,8 +70,8 @@ diffBig2([10, 5, 2]) = 10-5 = 5
 * Implémentez les pages d'inscription et de connexion développées lundi. N'importe qui peut lire les billets mais seul un utilisateur connecté peut créer un nouveau billet. 
 
 ## Mercredi
-### Révisions pour ceux qui veulent
-
+![Switch](http://www.ludigaume.be/Jeux/U/Uno/Uno_Inverse.jpg)
+[TodoSwitch](https://github.com/SimplonSt-Gaudens/Todo-Switch)
 ## Jeudi
 ### Randori : Mastermind
 Ecrivez une fonction (mastermind).
