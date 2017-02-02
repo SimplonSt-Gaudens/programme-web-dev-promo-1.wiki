@@ -158,14 +158,17 @@ En résumé, un serious game, c'est un jeu avec une finalité sérieuse (apprend
 
 ### Exercice
 #### Traiter une problématique
-* Chacun tire au hasard une problématique.
+* Chacun tire au hasard une problématique (racisme, sexisme, islamophobie, élections présidentielles, handicap, vérifier des informations fournis par les médias, addictions).
 * Imaginer comment aborder celle-ci au travers d'un jeu.
 
 ## Vendredi
 ### Créer un jeu en une heure
 ppt
 
-### Traiter une problématique (suite)
+### Exercice
+#### Traiter une problématique (suite)
 * Répondre aux quatre questions.
 * Définir les 10 points.
 * Produire les wireframes.
+* => rédiger un cahier des charges à rendre avant dimanche minuit.
+* => présenter le résultat de votre travail lundi matin.
