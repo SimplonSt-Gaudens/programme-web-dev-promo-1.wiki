@@ -90,3 +90,5 @@ L'utilisateur doit deviner la chaîne ABD.
 
 ## Vendredi
 ### Restitutions
+* Gena : les salons de l'emploi en Haute-Garonne
+* Carole : backbone.js
