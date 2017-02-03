@@ -4,3 +4,4 @@
 * [Angular par Patrick](https://github.com/SimplonSt-Gaudens/Presentations/blob/master/Angular%20JS.pptx)
 * [React par Raphaël](https://github.com/SimplonSt-Gaudens/Presentations/blob/master/React.odp)
 * [Le cloud computing par Thibault](https://prezi.com/zfi0n32pqxdw/le-cloud-computing)
+* [Veille technologique par David](http://prezi.com/o9levnhkl3ds/)
