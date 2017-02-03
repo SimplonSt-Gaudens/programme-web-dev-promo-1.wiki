@@ -64,8 +64,6 @@ Your goal in this kata is to implement an difference function, which subtracts o
 ## Vendredi
 ### Restitutions
 * David : les ressources pour la veille technologique
-* Gena : les salons de l'emploi en Haute-Garonne
-* Carole : backbone.js
 * Jérôme : l'économie sociale et solidaire
 
 
