@@ -94,3 +94,25 @@ L'utilisateur doit deviner la chaîne ABD.
 ### Restitutions
 * Gena : les salons de l'emploi en Haute-Garonne
 * Carole : backbone.js
+
+### Les liens de la semaine
+* http://frontendbabel.info/articles/webpage-rendering-101/
+* hhttp://www.20thingsilearned.com/en-US/home
+* ttps://egghead.io/
+* https://www.codeschool.com/
+* https://www.eventedmind.com/
+* https://frontendmasters.com/
+* https://www.khanacademy.org/computing/computer-programming
+* https://laracasts.com/
+* https://teamtreehouse.com/
+* https://tutsplus.com/courses
+* https://www.springboard.com/learning-paths/beginners-guide-front-end-programming/
+* https://medium.com/@giorgialupi/data-humanism-the-revolution-will-be-visualized-31486a30dbfb#.yzz8mfbz9
+* https://blog.prototypr.io/an-abridged-history-of-ui-7a1d6ce4a324#.r4ja35lwb
+* https://medium.com/pixelpoint/handoffs-guide-for-pixel-perfect-design-part-i-8bbd95d8ffcd#.ii2rcem09
+* https://cmd-t.webydo.com/from-simple-to-unusual-a-look-at-navigation-in-web-design-1057d0baef7b#.n1ss5t9wj
+* http://davidshariff.com/quiz/
+* http://davidshariff.com/js-quiz/
+* https://medium.freecodecamp.com/we-asked-15-000-people-who-they-are-and-how-theyre-learning-to-code-4104e29b2781#.afomqf2ir
+* https://www.gitbook.com/book/frontendmasters/front-end-handbook-2017/details
+* https://www.superhi.com/blog/how-to-start-a-startup-without-ruining-your-life
