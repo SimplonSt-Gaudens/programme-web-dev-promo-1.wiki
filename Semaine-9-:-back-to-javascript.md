@@ -121,3 +121,5 @@ L'utilisateur doit deviner la chaîne ABD.
 * http://learn.jquery.com/performance/optimize-selectors/
 * https://howdns.works/ep1/
 * https://openweb.eu.org/articles/le-fichier-htaccess
+* http://www.webhostingsecretrevealed.net/web-hosting-beginner-guide/
+* http://www.whoishostingthis.com/resources/web-hosting/
