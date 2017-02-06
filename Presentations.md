@@ -9,5 +9,5 @@
 # Présentations Flex
 * [Lesly, Carole, Gena et Jef](https://carole1975.github.io/ProjetFlex/)
 * [Odile, Jérôme et Aymeric](https://dilou89.github.io/Flexbox/)
-* [Raphaël, Patrick, Kevin et Quentin](https://github.com/Patrick31000/Pr-sentation-Flexbox/tree/master)
+* [Raphaël, Patrick, Kevin et Quentin](https://patrick31000.github.io/Pr-sentation-Flexbox/)
 * [Julien, Cyril, Thibault et David](https://julien31210.github.io/Site-Flex/)
