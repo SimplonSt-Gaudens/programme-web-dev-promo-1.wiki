@@ -4,7 +4,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 
 # Sommaire
 ## Basics
-[Web](#web) - [Linux](#linux) - [CLI](#cli) - [Git](#git) - [Html](#html) - [Css](#css) - [Php](#php) - [SQL](#sql)-  [Laravel](#laravel) - [Word Press](#word-press) - [NodeJs](#nodejs) - [NPM](#npm) - [React](#react) - [Server](#server)
+[Web](#web) - [Linux](#linux) - [CLI](#cli) - [Git](#git) - [Html](#html) - [Css](#css) - [WebDesign & design](#webdesign--design) - [Php](#php) - [SQL](#sql)-  [Laravel](#laravel) - [Word Press](#word-press) - [NodeJs](#nodejs) - [NPM](#npm) - [React](#react) - [Server](#server)
 
 ## Others
 [Placeholder & Lorem](#placeholder-lorem) - [Markdown](#markdown) - [Mailing](#mailing) - [MVC](#mvc) - [Api](#api) - [Performances](#performances) - [Méthodologie](#méthodologie) - [Misc & WTF](#misc--wtf) - [Password Management](#password-management)
@@ -87,6 +87,12 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [Zurb Foundation](http://foundation.zurb.com/)
 * [Twitter Bootstarp](http://getbootstrap.com/)
 * [Solved By Flexbox](https://philipwalton.github.io/solved-by-flexbox/)
+
+# WebDesign & Design
+* [Navigation in web design](https://cmd-t.webydo.com/from-simple-to-unusual-a-look-at-navigation-in-web-design-1057d0baef7b#.n1ss5t9wj)
+* [Guide for pixel perfect](https://medium.com/pixelpoint/handoffs-guide-for-pixel-perfect-design-part-i-8bbd95d8ffcd#.ii2rcem09)
+* [History of UI](https://blog.prototypr.io/an-abridged-history-of-ui-7a1d6ce4a324#.r4ja35lwb)
+* [Beginners guide front end programming](https://www.springboard.com/learning-paths/beginners-guide-front-end-programming/)
 
 # Javascript
 * [OC : Apprendez à coder avec Js](https://openclassrooms.com/courses/apprenez-a-coder-avec-javascript)
@@ -191,6 +197,8 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [Learn to hack, learn to protect ypourself](https://www.hacksplaining.com/exercises)
 * [In case of fire](https://github.com/louim/in-case-of-fire)
 * [Typing zty.pe](http://zty.pe/)
+* [Data Humanism](https://medium.com/@giorgialupi/data-humanism-the-revolution-will-be-visualized-31486a30dbfb#.yzz8mfbz9)
+
 
 # Password management
 * [Gestionnaire de mots de passe](https://fr.wikipedia.org/wiki/Gestionnaire_de_mots_de_passe)
