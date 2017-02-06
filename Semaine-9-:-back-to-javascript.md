@@ -120,3 +120,4 @@ L'utilisateur doit deviner la chaîne ABD.
 * https://www.superhi.com/blog/how-to-start-a-startup-without-ruining-your-life
 * http://learn.jquery.com/performance/optimize-selectors/
 * https://howdns.works/ep1/
+* https://openweb.eu.org/articles/le-fichier-htaccess
