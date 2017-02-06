@@ -97,8 +97,8 @@ L'utilisateur doit deviner la chaîne ABD.
 
 ### Les liens de la semaine
 * http://frontendbabel.info/articles/webpage-rendering-101/
-* hhttp://www.20thingsilearned.com/en-US/home
-* ttps://egghead.io/
+* http://www.20thingsilearned.com/en-US/home
+* https://egghead.io/
 * https://www.codeschool.com/
 * https://www.eventedmind.com/
 * https://frontendmasters.com/
