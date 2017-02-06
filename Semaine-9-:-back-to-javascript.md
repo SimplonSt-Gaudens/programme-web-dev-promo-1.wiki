@@ -117,3 +117,4 @@ L'utilisateur doit deviner la chaîne ABD.
 * https://www.gitbook.com/book/frontendmasters/front-end-handbook-2017/details
 * https://www.superhi.com/blog/how-to-start-a-startup-without-ruining-your-life
 * http://learn.jquery.com/performance/optimize-selectors/
+* https://howdns.works/ep1/
