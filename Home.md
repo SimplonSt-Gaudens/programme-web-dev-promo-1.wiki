@@ -26,12 +26,6 @@ Chaque semaine :
 * Jeudi : randori
 * Vendredi : show & tell   
 
-
-# Recherches documentaires
-___
-[Liste des présentations par semaine](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Recherches-documentaires)
-
-
 # Nos apprenants ont un incroyable talent (voire plusieurs)
 ___
 * [Liens utiles pour chacun] (https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Promo-%231)
