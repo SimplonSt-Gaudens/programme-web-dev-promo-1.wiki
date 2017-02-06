@@ -114,7 +114,7 @@ L'utilisateur doit deviner la chaîne ABD.
 * http://davidshariff.com/quiz/
 * http://davidshariff.com/js-quiz/
 * https://medium.freecodecamp.com/we-asked-15-000-people-who-they-are-and-how-theyre-learning-to-code-4104e29b2781#.afomqf2ir
-* https://www.gitbook.com/book/frontendmasters/front-end-handbook-2017/details
+* **https://www.gitbook.com/book/frontendmasters/front-end-handbook-2017/details**
 * https://www.superhi.com/blog/how-to-start-a-startup-without-ruining-your-life
 * http://learn.jquery.com/performance/optimize-selectors/
 * https://howdns.works/ep1/
