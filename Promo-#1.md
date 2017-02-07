@@ -27,6 +27,7 @@ Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 ## Jean-François
 * https://github.com/jefb31
 * http://jefb31.over-blog.com/
+* https://www.linkedin.com/in/jef-brunet-84164a138/
 
 ## Jérôme
 * https://github.com/JGuiraud
