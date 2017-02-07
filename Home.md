@@ -4,7 +4,10 @@ Welcome to the programme-web-dev wiki!
 ___
 > N'oubliez pas pour chaque rendu de bien mettre [simplon_stgau_formateurs@framalistes.org](simplon_stgau_formateurs@framalistes.org) en copie et de déposer le tout sur votre github! Dans votre mail, indiquez bien l'adresse de CHAQUE repository! Si vous le pouvez, envoyez directement un lien vers votre travail en ligne via github pages.
 
-* Dimanche 05/02 : support Flex, lien vers profil linkedin.
+
+**Dimanche 12/02** 
+* formulaire, blog, ToDoSwitch.
+* [endorsement sur linkedin](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Promo-%231).
 
 
 # Tools
