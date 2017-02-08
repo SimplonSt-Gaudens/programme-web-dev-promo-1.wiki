@@ -6,6 +6,7 @@
 * [Le cloud computing par Thibault](https://prezi.com/zfi0n32pqxdw/le-cloud-computing)
 * [Veille technologique par David](http://prezi.com/o9levnhkl3ds/)
 * [ESS par Jérôme](https://github.com/SimplonSt-Gaudens/Presentations/blob/master/ESS_presentationJerome.odp)
+* [Cycle en V par Jef](https://github.com/SimplonSt-Gaudens/Presentations/blob/master/Le%20cycle%20de%20vie%20projet%20en%20V.pdf)
 
 # Présentations Flex
 * [Lesly, Carole, Gena et Jef](https://carole1975.github.io/ProjetFlex/)
