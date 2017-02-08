@@ -17,6 +17,7 @@ ___
 
 **Mercredi 08/03**
 * Mise en ligne du site Simplon Saint-Gaudens
+* Patrick et Jérôme envoyés au salon TAF à Auch
 
 
 # Tools
