@@ -123,3 +123,4 @@ L'utilisateur doit deviner la chaîne ABD.
 * https://openweb.eu.org/articles/le-fichier-htaccess
 * http://www.webhostingsecretrevealed.net/web-hosting-beginner-guide/
 * http://www.whoishostingthis.com/resources/web-hosting/
+* https://gluedocs.readthedocs.io/en/latest/
