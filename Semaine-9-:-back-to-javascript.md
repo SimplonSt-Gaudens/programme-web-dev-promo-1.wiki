@@ -124,3 +124,11 @@ L'utilisateur doit deviner la chaîne ABD.
 * http://www.webhostingsecretrevealed.net/web-hosting-beginner-guide/
 * http://www.whoishostingthis.com/resources/web-hosting/
 * https://gluedocs.readthedocs.io/en/latest/
+* https://www.smashingmagazine.com/2017/02/designing-html-apis
+* https://csswizardry.com/2017/02/code-smells-in-css-revisited
+* https://www.news47ell.com/articles/use-svg-css-instead-text-decoration-underline/
+* https://webkit.org/blog/7380/next-generation-3d-graphics-on-the-web
+* http://lea.verou.me/2017/02/duoload-simplest-website-load-comparison-tool-ever
+* https://css-tricks.com/really-makes-static-site-generator
+* https://www.sitepoint.com/css-pseudo-classes-styling-form-fields-based-on-their-input
+* https://hackernoon.com/appointment-web-forms-159caa276dcc#.6v202ukvp
