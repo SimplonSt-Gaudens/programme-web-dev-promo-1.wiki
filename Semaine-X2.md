@@ -4,7 +4,12 @@ Exos :
 
 Gulp et SASS
 
-* C'est quoi un reset CSS?
+## C'est quoi un reset CSS?
+* [Un article sur le sujet](https://www.alsacreations.com/astuce/lire/36-reset-css.html)
+* [Normalize.css](https://github.com/necolas/normalize.css)
+
+
+* SASS
 
 
 ## Quelques révisions sur Js
@@ -37,4 +42,3 @@ Exo : Créer un génrateur de couleur avec des inputs range avec une valeur mini
 https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-07-Projets-Js-avances
 
 
-* SASS
