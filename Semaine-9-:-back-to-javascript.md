@@ -132,6 +132,9 @@ L'utilisateur doit deviner la chaîne ABD.
 * https://css-tricks.com/really-makes-static-site-generator
 * https://www.sitepoint.com/css-pseudo-classes-styling-form-fields-based-on-their-input
 * https://hackernoon.com/appointment-web-forms-159caa276dcc#.6v202ukvp
+* http://exploringjs.com/
+* https://uxcellence.com/library
+* http://jsbooks.revolunet.com/
 
 #### Travailler à plusieurs avec git : 
 * http://stackoverflow.com/questions/25158893/how-can-two-developers-work-on-same-file-using-git
