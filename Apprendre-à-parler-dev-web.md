@@ -5,3 +5,5 @@
 * XML : Acronyme de eXtensible Markup Language , est un langage informatique qui sert à enregistrer des données textuelles. 
 
 * AJAX : Acronyme de "Asynchronous JavaScript and XML". Cette architecture permet de construire des applications Web et des sites web dynamiques interactifs sur le poste client. Ajax combine JavaScript, CSS, JSON, XML, DOM et XMLHttpRequest afin d'améliorer maniabilité et confort d'utilisation.
+
+* MD / MarkDown : 
