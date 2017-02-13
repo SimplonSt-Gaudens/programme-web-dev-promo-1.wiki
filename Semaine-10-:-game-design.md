@@ -50,6 +50,7 @@ Deux outils pour accrocher le joueur :
 * [Des vidéos](https://www.youtube.com/user/Camronas/videos)
 * [Le fun, c'est quoi?](http://www.whatgamesare.com/2011/09/fun-simple-to-explain-hard-to-accept.html)
 * [Emotions et jeux vidéo](http://onlyagame.typepad.com/only_a_game/2008/04/top-ten-videoga.html)
+* [Cookie clicker](http://orteil.dashnet.org/cookieclicker/)
 
 
 ### Exercice
