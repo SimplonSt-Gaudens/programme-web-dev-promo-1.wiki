@@ -100,6 +100,7 @@ Quelques pistes :
 ## Plein de liens en vrac
 * [Storytelling](http://www.whatgamesare.com/2011/02/video-game-writing-and-the-sense-of-story-writing.html)
 * [Sprites](https://www.spriters-resource.com/)
+* [Plus de sprites](http://www.widgetworx.com/projects/sl.html)
 * [Pixel art - DIY](http://makepixelart.com/artists/shagedelic/scary-monsters-and-nice-sprites)
 * [Création de jeux](https://www.indiemag.fr/creation-jeu)
 * [Des outils gratuits](https://www.indiemag.fr/articles/13-logiciels-libres-creer-debourser-sou)
