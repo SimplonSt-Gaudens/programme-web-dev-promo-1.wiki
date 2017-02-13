@@ -44,5 +44,7 @@ https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-07-Projets-Js-av
 ## Liens
 * [Bonnes pratiques](http://isobar-idev.github.io/code-standards/)
 * [Encore des bonnes pratiques](https://github.com/bendc/frontend-guidelines)
+* [Design principles](https://medium.muz.li/design-principles-behind-great-products-6ef13cd74ccf#.1akbcj74o)
+* [Interface pour recherche](https://tympanus.net/codrops/2017/02/08/inspiration-search-ui-effects/)
 
 
