@@ -13,7 +13,7 @@ Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 ## Cyril
 * https://github.com/CyrilDenoyelle
 * http://cyril-denoyelle.blogspot.fr/
-* 
+* https://www.linkedin.com/in/cyril-denoyelle-5802a5117
 
 ## David
 * https://github.com/ddiez31
@@ -37,7 +37,8 @@ Vous trouverez ici des liens utiles propres à chacun (blog, CV, etc).
 
 ## Julien
 * https://github.com/julien31210
-* 
+* http://avanceesdewebdevjulienlinder.blogspot.fr/
+* https://www.linkedin.com/in/julien-linder-b05643138
 
 ## Lesly
 * https://github.com/LeslyK
