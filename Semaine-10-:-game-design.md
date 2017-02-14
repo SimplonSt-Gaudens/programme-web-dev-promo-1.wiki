@@ -115,7 +115,7 @@ Quelques pistes :
 * Le personnage principal doit au moins avoir une animation pour se déplacer.
 * Pour les sprites, vous trouverez sûrement votre bonheur sur internet.
 * Evitez de reprendre tel quel le tuto de phaser, ça va se voir. 
-Bonus : ajoutez des ennemis, un moyen de les éliminer et des obstacles.
+* Bonus : ajoutez des ennemis, un moyen de les éliminer et des obstacles.
 
 ## Mercredi
 ### Les serious games
