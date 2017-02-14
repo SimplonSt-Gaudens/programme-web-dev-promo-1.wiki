@@ -110,10 +110,11 @@ Quelques pistes :
 
 ### Exercice
 #### Adventure!
-* Avec l'outil de votre choix, en pair programming, développez un premier jeu du type de votre choix. 
-* Le jeu se compose d'un seul niveau où le personnage principal doit traverser un champ.
+* Avec phaser.io, en pair programming, développez un premier jeu du type de votre choix. 
+* Le jeu se compose d'un seul niveau où le personnage principal doit traverser l'écran.
 * Le personnage principal doit au moins avoir une animation pour se déplacer.
 * Pour les sprites, vous trouverez sûrement votre bonheur sur internet.
+* Evitez de reprendre tel quel le tuto de phaser, ça va se voir. 
 Bonus : ajoutez des ennemis, un moyen de les éliminer et des obstacles.
 
 ## Mercredi
@@ -221,5 +222,6 @@ En résumé, un serious game, c'est un jeu avec une finalité sérieuse (apprend
 * Répondre aux quatre questions.
 * Définir les 10 points.
 * Produire les wireframes.
+* Le jeu sera réalisé avec phaser.io.
 * => **rédiger un cahier des charges à rendre avant dimanche minuit**.
 * => **présenter le résultat de votre travail lundi matin**.
