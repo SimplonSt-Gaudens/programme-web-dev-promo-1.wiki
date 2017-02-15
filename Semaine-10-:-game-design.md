@@ -140,12 +140,6 @@ En résumé, un serious game, c'est un jeu avec une finalité sérieuse (apprend
 * [Concevoir un serious game](http://thesesups.ups-tlse.fr/1458/1/2011TOU30229.pdf)
 * [Soldats inconnus](http://valianthearts.ubi.com/game/fr-ca/valiant-hearts/index.aspx) et [du contenu autour du jeu](http://valianthearts.ubi.com/game/fr-CA/rearguard/index.aspx)
 
-### Exercice
-#### Supports flexbox
-* Chaque groupe reprend son support flexbox de la semaine dernière. Le but est de déterminer des pistes de gamification afin de les rendre plus ludiques. 
-* Présentation prévue pour jeudi matin. Oui, c'est demain.
-* **Bonus :** mettre en oeuvre ces pistes. 
-
 ## Jeudi
 ### Les jeux avec un impact  
 * On a vu qu'on pouvait s'amuser avec les jeux (ok, vous le saviez déjà)
