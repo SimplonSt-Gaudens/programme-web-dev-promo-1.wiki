@@ -216,7 +216,7 @@ En résumé, un serious game, c'est un jeu avec une finalité sérieuse (apprend
 * Répondre aux quatre questions.
 * Définir les 10 points.
 * Produire les wireframes.
-* Le jeu sera réalisé avec phaser.io.
+* Le jeu sera réalisé avec phaser.io la semaine prochaine. **PAS AVANT**.
 * => **rédiger un cahier des charges à rendre avant dimanche minuit**.
 * => **présenter le résultat de votre travail lundi matin**.
 * [Un modèle de cahier des charges](https://drive.google.com/open?id=0B2XWOEdmVT6WY003MzNJZVNJcUFIa3ZWRkZCbWJBY3F1bVk4)
