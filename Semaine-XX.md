@@ -25,6 +25,7 @@ Pour le JS orienté objet mieux vaut se diriger vers l'EcmaScript 2015 (aka ES20
 
 ## Exercice
 * https://github.com/SimplonTlse02/programme-dev-web/tree/master/2016-12-19_semaine-16/hello-xmas
+* [Reprendre What a day en ES6](https://github.com/SimplonTlse02/what-a-day)
 
 
 ## Typescript
