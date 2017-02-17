@@ -2,7 +2,7 @@ Pour le JS orienté objet mieux vaut se diriger vers l'EcmaScript 2015 (aka ES20
 
 ## [Ecmascript 2015](http://es6-features.org)
 
-* ES2015 rajoute un certain nombre de fonctionnalités et de sucres syntaxiques
+* [https://github.com/SimplonSt-Gaudens/programme-web-dev/blob/master/es6.pdf](ES2015 rajoute un certain nombre de fonctionnalités et de sucres syntaxiques)
 
 * [Principales nouveautés de ES2015 :fr:](http://ronanlevesque.fr/articles/les-principales-nouveautes-de-es6/)
 
