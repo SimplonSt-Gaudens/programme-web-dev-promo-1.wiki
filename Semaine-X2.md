@@ -2,14 +2,14 @@
 Exos : 
 * https://github.com/SimplonTlse02/fake-profile
 
-Gulp et SASS
+## Gulp
 
 ## C'est quoi un reset CSS?
 * [Un article sur le sujet](https://www.alsacreations.com/astuce/lire/36-reset-css.html)
 * [Normalize.css](https://github.com/necolas/normalize.css)
 
 
-* SASS
+## SASS
 
 
 ## Quelques révisions sur Js
@@ -31,9 +31,11 @@ Gulp et SASS
 
 
 ## Bref retour sur HTML/CSS
-Exo : Créer un génrateur de couleur avec des inputs range avec une valeur minimum de 0 et maximum de 255 qui changera la couleur de fond en fonction des valeurs choisis.
+Exo : Créer un générateur de couleur avec des inputs range avec une valeur minimum de 0 et maximum de 255 qui changera la couleur de fond en fonction des valeurs choisis.
 
 [Couleurs en CSS](http://www.quackit.com/css/css_color_codes.cfm)
+
+[HTML/CSS avancé](http://learn.shayhowe.com/advanced-html-css/)
 
 ## NodeJs
 [exo](https://github.com/SimplonTlse02/what-a-day)
