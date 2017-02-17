@@ -1,6 +1,8 @@
 Pour le JS orienté objet mieux vaut se diriger vers l'EcmaScript 2015 (aka ES2015 aka ES6), voire [Typescript](http://www.typescriptlang.org)
 
-## [Ecmascript 2015](http://es6-features.org)
+## Ecmascript 2015
+
+* [Spécificités]((http://es6-features.org))
 
 * [ES2015 rajoute un certain nombre de fonctionnalités et de sucres syntaxiques](https://github.com/SimplonSt-Gaudens/programme-web-dev/blob/master/es6.pdf)
 
