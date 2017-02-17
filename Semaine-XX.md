@@ -12,7 +12,7 @@ Pour le JS orienté objet mieux vaut se diriger vers l'EcmaScript 2015 (aka ES20
 
 * [ES6 = réparer des soucis liés à Js](https://medium.freecodecamp.com/5-javascript-bad-parts-that-are-fixed-in-es6-c7c45d44fd81#.6s307n7uh)
 
-* [Attention! Compatibilité : https://kangax.github.io/compat-table/es6/](https://kangax.github.io/compat-table/es6/)
+* [Attention! Compatibilité](https://kangax.github.io/compat-table/es6/)
 
 * [La cheat sheet ES6](https://es6cheatsheet.com/)
 
