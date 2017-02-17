@@ -18,6 +18,8 @@ Pour le JS orienté objet mieux vaut se diriger vers l'EcmaScript 2015 (aka ES20
 
 * [La cheat sheet ES6](https://es6cheatsheet.com/)
 
+* [Promises](http://kosamari.com/notes/the-promise-of-a-burger-party)
+
 
 
 ## Babel
