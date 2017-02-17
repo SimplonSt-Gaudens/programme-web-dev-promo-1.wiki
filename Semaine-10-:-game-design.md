@@ -88,7 +88,7 @@ Quelques pistes :
 * [GameQuery](https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/programmez-vos-jeux-avec-gamequery)
 * [Par où commencer?](http://www.gamefromscratch.com/page/Getting-Started.aspx)
 * [De la lecture](https://drive.google.com/drive/folders/0B6CJWIrIDMZPMkZfVGFTYmE0X1E?usp=sharing)
-* [Game programming patterns](https://gamemechanicexplorer.com/)
+* [Game programming patterns](http://gameprogrammingpatterns.com/contents.html)
 * [Game mechanic explorer](https://gamemechanicexplorer.com/)
 
 ## Coder en s'amusant
