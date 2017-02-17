@@ -36,12 +36,13 @@ Pour le JS orienté objet mieux vaut se diriger vers l'EcmaScript 2015 (aka ES20
 
 TypeScript est une extension de JS et de ES6. La particularité de TS est d'offrir un système de typage.
 
-En Typescript, les variables ont des types définis "une fois pour toutes".
-Quand on déclare une variable on indique ce qu'elle contiendra ( string, number, Array, ...) est toute incohérence
-sera en mesure d'être détectée.
+En Typescript, les variables ont des types définis.
+Quand on déclare une variable on indique ce qu'elle contiendra ( string, number, Array, ...) et toute incohérence sera en mesure d'être détectée.
 
-Cela permet notamment une meilleure détection erreurs pendant le développement, mais aussi des
+Cela permet notamment une meilleure détection des erreurs pendant le développement, mais aussi des
 IDE plus "pratiques" ( auto-complétion, refactoring automating ... ).
+
+En bonus, TypeScript vous permet de créer des interfaces et des classes. Indispensable pour la POO.
 
 - :fire: [:memo: Typescript Quick Start](http://www.typescriptlang.org/Tutorial)
 
