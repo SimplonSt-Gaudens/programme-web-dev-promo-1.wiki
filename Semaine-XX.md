@@ -23,6 +23,9 @@ Pour le JS orienté objet mieux vaut se diriger vers l'EcmaScript 2015 (aka ES20
 * [BabelJS CLI](https://github.com/SimplonTlse02/programme-dev-web/tree/master/2016-12-19_semaine-16/babel-cli)
 * [Version en ligne](http://babeljs.io/repl/#?babili=false&evaluate=true&lineWrap=false&presets=latest%2Creact%2Cstage-2&targets=&browsers=&builtIns=false&experimental=false&loose=false&spec=false&code=%5B1%2C2%2C3%5D.map(n%20%3D%3E%20n%20%2B%201)%3B&playground=true)
 
+## Exercice
+* https://github.com/SimplonTlse02/programme-dev-web/tree/master/2016-12-19_semaine-16/hello-xmas
+
 
 ## Typescript
 
