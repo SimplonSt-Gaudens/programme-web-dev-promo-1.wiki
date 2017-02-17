@@ -102,6 +102,7 @@ Quelques pistes :
 * [Sprites](https://www.spriters-resource.com/)
 * [Plus de sprites](http://www.widgetworx.com/projects/sl.html)
 * [Pixel art - DIY](http://makepixelart.com/artists/shagedelic/scary-monsters-and-nice-sprites)
+* [Autre éditeur online](http://www.piskelapp.com/)
 * [Création de jeux](https://www.indiemag.fr/creation-jeu)
 * [Des outils gratuits](https://www.indiemag.fr/articles/13-logiciels-libres-creer-debourser-sou)
 * [Des vidéos](https://www.youtube.com/channel/UCxboW7x0jZqFdvMdCFKTMsQ?app=desktop)
