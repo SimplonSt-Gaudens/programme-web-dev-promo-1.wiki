@@ -48,5 +48,5 @@ https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-07-Projets-Js-av
 * [Interface pour recherche](https://tympanus.net/codrops/2017/02/08/inspiration-search-ui-effects/)
 * [UI, l'exemple de dropbox](https://medium.com/dropbox-design/simple-products-for-many-users-3c82519c523d#.sdm6mxrjp)
 * [Skeuomorphism](https://www.interaction-design.org/literature/article/skeuomorphism-is-dead-long-live-skeuomorphism)
-
+* [Free dev books](https://devfreebooks.github.io/)
 
