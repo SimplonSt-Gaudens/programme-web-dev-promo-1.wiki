@@ -49,4 +49,5 @@ https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-07-Projets-Js-av
 * [UI, l'exemple de dropbox](https://medium.com/dropbox-design/simple-products-for-many-users-3c82519c523d#.sdm6mxrjp)
 * [Skeuomorphism](https://www.interaction-design.org/literature/article/skeuomorphism-is-dead-long-live-skeuomorphism)
 * [Free dev books](https://devfreebooks.github.io/)
+* [Javascript en 2016](http://developer.telerik.com/topics/web-development/javascripts-journey-2016)
 
