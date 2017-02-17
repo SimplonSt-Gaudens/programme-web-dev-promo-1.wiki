@@ -14,8 +14,8 @@ Pour le JS orienté objet mieux vaut se diriger vers l'EcmaScript 2015 (aka ES20
 
 * [Attention! Compatibilité : https://kangax.github.io/compat-table/es6/](https://kangax.github.io/compat-table/es6/)
 
-## Les principaux apports d'ES6
-* Rappel : hoisting
+* [La cheat sheet ES6](https://es6cheatsheet.com/)
+
 
 
 ## Babel
