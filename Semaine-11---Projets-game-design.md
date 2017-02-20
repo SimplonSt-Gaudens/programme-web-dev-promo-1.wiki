@@ -23,3 +23,6 @@
 * Groupe 2 réalise le projet "Sexisme" avec le groupe 3 comme clients.
 * Groupe 3 réalise le projet "Addictions" avec le groupe 4 comme clients.
 * Groupe 4 réalise le projet "Mediagar" avec le groupe 1 comme clients.
+
+# Exemple 
+[Pour la route, un exemple pas fini mais qui montre au moins comment gérer l'algo et l'enchaînement des écrans](https://github.com/ldevernay/howto_webdev) : https://ldevernay.github.io/howto_webdev/
