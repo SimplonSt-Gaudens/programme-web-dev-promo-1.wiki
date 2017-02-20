@@ -11,7 +11,7 @@ ___
 * [Semaine 8 : Flex](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-8)
 * [Semaine 9 : Formulaires](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-9-:-back-to-javascript)
 * [Semaine 10 : Game design - partie 1](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-10-:-game-design)
-* [Semaine 11 : projets game design](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-11---projets-game-design)
+* [Semaine 11 : Projets game design](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-11---projets-game-design)
 
 
 
