@@ -37,8 +37,6 @@ Exo : Créer un générateur de couleur avec des inputs range avec une valeur mi
 
 [HTML/CSS avancé](http://learn.shayhowe.com/advanced-html-css/)
 
-## NodeJs
-[exo](https://github.com/SimplonTlse02/what-a-day)
 
 
 https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-07-Projets-Js-avances
