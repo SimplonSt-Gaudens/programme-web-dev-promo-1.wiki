@@ -3,7 +3,7 @@
 * Se placer dans une dynamique dev/client
 
 # Sources  
-* [Vous trouverez l'ensemble des documents dans sur le github.](https://github.com/SimplonSt-Gaudens/game_design_cdc]
+* [Vous trouverez l'ensemble des documents dans sur le github.](https://github.com/SimplonSt-Gaudens/game_design_cdc)
 
 # Déroulement du projet
 * Gérez vos projets en Agile/Scrum, si possible avec Trello.
