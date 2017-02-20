@@ -53,4 +53,5 @@ https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-07-Projets-Js-av
 * [Free dev books](https://devfreebooks.github.io/)
 * [Javascript en 2016](http://developer.telerik.com/topics/web-development/javascripts-journey-2016)
 * [jQuery et DOM (ça faisait longtemps)](https://www.sitepoint.com/comprehensive-jquery-dom-traversal/)
+* [Speech Synthesis API](https://www.smashingmagazine.com/2017/02/experimenting-with-speechsynthesis/)
 
