@@ -4,17 +4,24 @@ Welcome to the programme-web-dev wiki!
 ___
 > N'oubliez pas pour chaque rendu de bien mettre [simplon_stgau_formateurs@framalistes.org](simplon_stgau_formateurs@framalistes.org) en copie et de déposer le tout sur votre github! Dans votre mail, indiquez bien l'adresse de CHAQUE repository! Si vous le pouvez, envoyez directement un lien vers votre travail en ligne via github pages.
 
-**Dimanche 19/02** 
-* cahier des charges pour les projets, éventuellement accompagné d'une vertical slice de votre projet.
-* Groupe 1 : Lesly, David, Thibault et Patrick. Vérifier les infos presse.
-* Groupe 2 : Kevin, Carole, Odile, Gena. Elections présidentielles.
-* Groupe 3 : Aymeric, Jérôme, Raphaël, Jef. Sexisme.
-* Groupe 4 : Quentin, Cyril, Julien. Addictions.
+## Dimanche 26/02
+### Rendu des projets 
+#### Les équipes
+* Groupe 1 : Lesly, David, Thibault et Patrick. 
+* Groupe 2 : Kevin, Carole, Odile, Gena. 
+* Groupe 3 : Aymeric, Jérôme, Raphaël, Jef. 
+* Groupe 4 : Quentin, Cyril, Julien. 
 
-**Lundi 27/02**
+#### Organisation
+* Groupe 1 réalise le projet "Elections présidentielles" avec le groupe 2 comme clients.
+* Groupe 2 réalise le projet "Sexisme" avec le groupe 3 comme clients.
+* Groupe 3 réalise le projet "Addictions" avec le groupe 4 comme clients.
+* Groupe 4 réalise le projet "Mediagar" avec le groupe 1 comme clients.
+
+## Lundi 27/02
 * Rendre vidéo et photomontage pour le salon TAF à Auch.
 
-**Mercredi 08/03**
+## Mercredi 08/03
 * Mise en ligne du site Simplon Saint-Gaudens
 * Patrick et Jérôme envoyés au salon TAF à Auch
 
