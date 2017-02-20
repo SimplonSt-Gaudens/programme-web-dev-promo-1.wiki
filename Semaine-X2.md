@@ -44,14 +44,23 @@ Exo : Créer un générateur de couleur avec des inputs range avec une valeur mi
 https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-07-Projets-Js-avances
 
 ## Liens
+### Bonnes pratiques pour dev  
 * [Bonnes pratiques](http://isobar-idev.github.io/code-standards/)
 * [Encore des bonnes pratiques](https://github.com/bendc/frontend-guidelines)
+
+### Design
 * [Design principles](https://medium.muz.li/design-principles-behind-great-products-6ef13cd74ccf#.1akbcj74o)
 * [Interface pour recherche](https://tympanus.net/codrops/2017/02/08/inspiration-search-ui-effects/)
 * [UI, l'exemple de dropbox](https://medium.com/dropbox-design/simple-products-for-many-users-3c82519c523d#.sdm6mxrjp)
 * [Skeuomorphism](https://www.interaction-design.org/literature/article/skeuomorphism-is-dead-long-live-skeuomorphism)
+
+### Miscellaneous [dev]
 * [Free dev books](https://devfreebooks.github.io/)
 * [Javascript en 2016](http://developer.telerik.com/topics/web-development/javascripts-journey-2016)
 * [jQuery et DOM (ça faisait longtemps)](https://www.sitepoint.com/comprehensive-jquery-dom-traversal/)
 * [Speech Synthesis API](https://www.smashingmagazine.com/2017/02/experimenting-with-speechsynthesis/)
+
+### Miscellaneous [others]
+* [Il n'y a pas d'âge pour commencer à coder](https://belitsoft.com/php-development-services/its-not-too-late-become-software-developer-after-age-35-40-or-50-top-10-true-great-success-stories)
+* [Reconnaître un bon développeur : pas évident](https://blog.professorbeekums.com/2017/01/how-do-you-know-developer-is-doing-good.html)
 
