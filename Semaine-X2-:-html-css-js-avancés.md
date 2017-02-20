@@ -1,4 +1,16 @@
 
+
+
+## Bref retour sur HTML/CSS
+[Couleurs en CSS](http://www.quackit.com/css/css_color_codes.cfm)
+
+[HTML/CSS avancé](http://learn.shayhowe.com/advanced-html-css/)
+
+### Exercice : color picker
+Créer un générateur de couleur avec des inputs range avec une valeur minimum de 0 et maximum de 255 qui changera la couleur de fond en fonction des valeurs choisis.
+On aura donc 3 inputs : R, G et B.
+
+
 Exos : 
 * https://github.com/SimplonTlse02/fake-profile
 
@@ -28,18 +40,6 @@ Exos :
 * [Mais si, voyons](https://alexperry.io/personal/2016/04/03/How-to-use-apply-bind-and-call.html)
 * [En bref](https://codeplanet.io/javascript-apply-vs-call-vs-bind/)
 
-
-
-## Bref retour sur HTML/CSS
-Exo : Créer un générateur de couleur avec des inputs range avec une valeur minimum de 0 et maximum de 255 qui changera la couleur de fond en fonction des valeurs choisis.
-
-[Couleurs en CSS](http://www.quackit.com/css/css_color_codes.cfm)
-
-[HTML/CSS avancé](http://learn.shayhowe.com/advanced-html-css/)
-
-
-
-https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-07-Projets-Js-avances
 
 ## Liens
 ### Bonnes pratiques pour dev  
