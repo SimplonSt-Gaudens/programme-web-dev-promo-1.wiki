@@ -119,6 +119,7 @@ Par la suite, nous verrons de nombreuses tâches qui gagneront à être délégu
 * [Le site de gulp](http://gulpjs.com/)
 * [Mettre en place gulp](https://www.alsacreations.com/tuto/lire/1686-introduction-a-gulp.html)
 * [Gulp pour les débutants](https://la-cascade.io/gulp-pour-les-debutants/)
+* [Présentation de gulp](http://putaindecode.io/fr/articles/js/gulp/)
 
 ### Concat, minify et uglify  
 Ces trois opérations sont essentielles pour gagner en performance.
