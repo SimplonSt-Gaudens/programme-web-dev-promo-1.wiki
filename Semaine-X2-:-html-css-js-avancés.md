@@ -82,8 +82,8 @@ Pour ceux qui voudraient aller plus loin, [PostCSS](http://davidtheclark.com/its
 
 
 ## Mardi
-### Kata 
-
+### Kata  
+Créez une fonction qui renvoie, à partir d'une chaîne de caractères, le nombre de voyelles (a,e,i,o,u,y) que celle-ci contient.
 
 ### Minify et uglify
 
