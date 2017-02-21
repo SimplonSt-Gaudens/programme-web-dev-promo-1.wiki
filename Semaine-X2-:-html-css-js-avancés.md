@@ -113,9 +113,12 @@ src et dest désignent respectivement l'emplacement des fichiers en entrée et l
 Il ne reste plus qu'à lancer la tâche gulp en ligne de commande :  
 ```gulp css```  
 
+Par la suite, nous verrons de nombreuses tâches qui gagneront à être déléguées à gulp directement.
+
 
 * [Le site de gulp](http://gulpjs.com/)
 * [Mettre en place gulp](https://www.alsacreations.com/tuto/lire/1686-introduction-a-gulp.html)
+* [Gulp pour les débutants](https://la-cascade.io/gulp-pour-les-debutants/)
 
 ### Concat, minify et uglify  
 Ces trois opérations sont essentielles pour gagner en performance.
