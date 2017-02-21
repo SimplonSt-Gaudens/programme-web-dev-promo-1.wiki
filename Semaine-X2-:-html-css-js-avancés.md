@@ -18,7 +18,23 @@ En 2 mots : chaque navigateur gère l'affichage à sa façon. Le reset CSS perme
 En deux mots : se faciliter la vie pour rédiger des CSS complexes, avec une meilleure lisibilité. 
 * [Le site de SASS](http://sass-lang.com/)
 * [Tuto codecademy](https://www.codecademy.com/learn/learn-sass)
+
+#### Mais concrètement, à quoi ça sert?!
+* Emploi de variables 
+* Nesting
+* Fichiers partiels
+* Extensions de classes
+* Mixins
+* Opérateurs   
+
+#### Non mais en vrai
+* Sans SASS :  
+![Avant](https://cdn.tutsplus.com/net/uploads/legacy/421_sass/1.png)
+* Avec SASS :  
+![Après](https://cdn.tutsplus.com/net/uploads/legacy/421_sass/2.png)
+
 * [Compass : un framework SASS](http://compass-style.org/)
+* [Compass inclut notamment Blueprint](http://blueprintcss.org/)
 * [A voir aussi : Bourbon](http://bourbon.io/)
 
 ### Minify et uglify
