@@ -85,9 +85,46 @@ Pour ceux qui voudraient aller plus loin, [PostCSS](http://davidtheclark.com/its
 ### Kata  
 Créez une fonction qui renvoie, à partir d'une chaîne de caractères, le nombre de voyelles (a,e,i,o,u,y) que celle-ci contient.
 
-### Minify et uglify
+### Gulp
+Gulp est un task runner : il permet d'automatiser les tâches d'un projet (lancer le server, minifier les CSS, renommer ou déplacer des fichiers, etc). Du coup, c'est indispensable pour prolonger le principe du DRY déjà vu précédemment.   
+Gulp fonctionne via des plugins, chacun d'entre eux permettant d'exécuter une tâche préciser. Actuellement, il y en a des milliers.  
+Une fois installé dans un projet (npm), gulp s'appuie sur deux fichiers : 
+* package.json gère la dépendance avec gulp et l'ensemble des plugins qu'il utilise.
+* gulpfile.js regroupe toutes les tâches exécutables. 
 
-### Gulp/Grunt/npm
+Un exemple de fichier gulpfile.js : 
+
+```gulp.task('css', function () {
+  return gulp.src(source + '/assets/css/styles.scss')
+    .pipe(plugins.sass())
+    .pipe(plugins.cssbeautify({indent: '  '}))
+    .pipe(plugins.autoprefixer())
+    .pipe(gulp.dest(destination + '/assets/css/'));
+});```
+
+Cette tâche gulp va, dans l'ordre : 
+* Récupérer le fichier styles.scss,
+* le compiler avec SASS,
+* l'indenter (beautify). 
+* ajouter les préfixes CSS3 pour que le CSS soit compris par les anciens navigateurs.
+
+src et dest désignent respectivement l'emplacement des fichiers en entrée et la destination des objets modifiés par cette tâche gulp.
+
+Il ne reste plus qu'à lancer la tâche gulp en ligne de commande :  
+```gulp css```  
+
+
+* [Le site de gulp](http://gulpjs.com/)
+* [Mettre en place gulp](https://www.alsacreations.com/tuto/lire/1686-introduction-a-gulp.html)
+
+### Concat, minify et uglify  
+Ces trois opérations sont essentielles pour gagner en performance.
+* concat : fusionner plusieurs fichiers (CSS, par exemple) en un seul.
+* minify : opération qui consiste à modifier un fichier (CSS, par exemple) afin de supprimer sa mise en forme. Pour cela, on supprime les espaces, retours à la ligne et autres caractères inutiles.
+* uglify : cette opération irréversible renomme tout ce qui peut l'être (fonctions, par exemple) afin de raccourcir le nom. aLongMethodName() devient a().   
+
+Bien entendu, gulp propose des plugins pour cela.
+
 
 
 
@@ -132,6 +169,7 @@ Exos :
 * [Javascript en 2016](http://developer.telerik.com/topics/web-development/javascripts-journey-2016)
 * [jQuery et DOM (ça faisait longtemps)](https://www.sitepoint.com/comprehensive-jquery-dom-traversal/)
 * [Speech Synthesis API](https://www.smashingmagazine.com/2017/02/experimenting-with-speechsynthesis/)
+* [Tester les packages npm en ligne](https://runkit.com/npm)
 
 ### Miscellaneous [others]
 * [Il n'y a pas d'âge pour commencer à coder](https://belitsoft.com/php-development-services/its-not-too-late-become-software-developer-after-age-35-40-or-50-top-10-true-great-success-stories)
