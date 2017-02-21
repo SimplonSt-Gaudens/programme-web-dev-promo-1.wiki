@@ -130,7 +130,11 @@ Ces trois opérations sont essentielles pour gagner en performance.
 Bien entendu, gulp propose des plugins pour cela.   
 Dès maintenant, vous ferez systématiquement ces opérations pour vos projets. Même si vous n'en verrez pas forcément les bénéfices, ce sera salvateur pour des projets plus conséquents. Alors autant prendre de bonnes habitudes.
 
+### Exercice : retour sur le color picker
+* Content de votre color picker? Reprenez-le en gérant avec gulp le minify et l'uglify.
 
+### DIY : DRY
+* Reprenez votre template en y ajoutant des tâches gulp pour l'ensemble des tâches : démarrer le serveur, minify, uglify, etc.
 
 
 
