@@ -20,13 +20,28 @@ En deux mots : se faciliter la vie pour rédiger des CSS complexes, avec une mei
 * [Tuto codecademy](https://www.codecademy.com/learn/learn-sass)
 
 #### Mais concrètement, à quoi ça sert?!
-* Emploi de variables 
+* Emploi de variables   
+
 ![variables](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.29.57-300x165.png)
-* Nesting
-* Fichiers partiels
-* Extensions de classes
-* Mixins
+
+* Nesting   
+![nesting](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.33.14-300x217.png)
+
+* Fichiers partiels   
+
+![partials](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.35.16-146x300.png)
+
+* Extensions de classes   
+
+![extends](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.39.34-300x293.png)
+
+* Mixins   
+
+![operators](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.41.08.png)
+
 * Opérateurs   
+
+![mixins](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.44.05-1024x440.png) 
 
 #### Non mais en vrai
 * Sans SASS :  
