@@ -21,6 +21,7 @@ En deux mots : se faciliter la vie pour rédiger des CSS complexes, avec une mei
 
 #### Mais concrètement, à quoi ça sert?!
 * Emploi de variables 
+![variables](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.29.57-300x165.png)
 * Nesting
 * Fichiers partiels
 * Extensions de classes
