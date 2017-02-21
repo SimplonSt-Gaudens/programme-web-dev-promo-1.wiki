@@ -6,4 +6,6 @@
 
 * AJAX : Acronyme de "Asynchronous JavaScript and XML". Cette architecture permet de construire des applications Web et des sites web dynamiques interactifs sur le poste client. Ajax combine JavaScript, CSS, JSON, XML, DOM et XMLHttpRequest afin d'améliorer maniabilité et confort d'utilisation.
 
-* MD / MarkDown : 
+* MD / MarkDown : C'est un langage de balisage léger. Son but est d'offrir une syntaxe facile à lire et à écrire. Un document rédigé en Markdown peut être converti facilement en HTML. Bien que la syntaxe Markdown ait été influencée par plusieurs filtres de conversion de texte existants vers HTML, la source d’inspiration principale est le format du courrier électronique en mode texte.
+
+* Open-source :
