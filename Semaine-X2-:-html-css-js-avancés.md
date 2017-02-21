@@ -63,7 +63,7 @@ Et, quitte à faire, laissez-le carrément surveiller le dossier où vous écriv
 ![Après](https://github.com/SimplonSt-Gaudens/programme-web-dev/blob/master/2.png)
 
 #### Compass   
-Et le mieux, dans tout ça, c'est qu'il existe un framework pour faire le boulot (et surtout les mixins) à notre place.  
+Et le mieux, dans tout ça, c'est qu'il existe un framework pour faire le boulot (et surtout les mixins) à notre place. En plus, Compass dispose de son propre reset.   
 * [Compass : un framework SASS](http://compass-style.org/)
 * [Compass inclut notamment Blueprint](http://blueprintcss.org/)
 * [SASS et Compass, comment ça marche?](https://code.tutsplus.com/tutorials/using-compass-and-sass-for-css-in-your-next-project--net-6520)
