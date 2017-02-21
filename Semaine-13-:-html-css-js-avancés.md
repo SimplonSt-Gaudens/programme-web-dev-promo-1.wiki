@@ -139,6 +139,10 @@ Dès maintenant, vous ferez systématiquement ces opérations pour vos projets. 
 * Reprenez votre template en y ajoutant des tâches gulp pour l'ensemble des tâches : démarrer le serveur, minify, uglify, etc.
 
 
+## Mercredi
+### Révisions
+
+
 
 Exos : 
 * https://github.com/SimplonTlse02/fake-profile
