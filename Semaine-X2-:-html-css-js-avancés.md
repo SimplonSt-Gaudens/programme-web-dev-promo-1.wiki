@@ -97,11 +97,6 @@ Exos :
 
 ## Gulp
 
-
-
-## SASS
-
-
 ## Quelques révisions sur Js
 * [Commencer par comprendre "this"](http://javascriptissexy.com/understand-javascripts-this-with-clarity-and-master-it)
 * [Rappel sur les objets](http://javascriptissexy.com/javascript-objects-in-detail/)
