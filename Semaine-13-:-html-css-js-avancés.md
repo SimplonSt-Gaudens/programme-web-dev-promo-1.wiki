@@ -161,7 +161,8 @@ Aujourd'hui, on va en voir trois qui feront de vous des développeurs chevronné
 **Définition :** utilisation d'une fonction avec certains paramètres déjà définis. 
 Partons d'une fonction greet qui prend plusieurs paramètres en entrée :  
 
-``` function greet (gender, age, name) {
+```   
+function greet (gender, age, name) {
                 // if a male, use Mr., else use Ms.​
                 var salutation = gender === "male" ? "Mr. " : "Ms. ";
 ​
@@ -171,17 +172,21 @@ Partons d'une fonction greet qui prend plusieurs paramètres en entrée :
                 else {
                     return "Hey, " + name + ".";
                 }
-            }```
+            }   
+```
 
 Et voilà!   
-```  // So we are passing null because we are not using the "this" keyword in our greet function.​
+
+```  
+ // So we are passing null because we are not using the "this" keyword in our greet function.​
         var greetAnAdultMale = greet.bind (null, "male", 45);
 ​
         greetAnAdultMale ("John Hartlove"); // "Hello, Mr. John Hartlove."​
 ​
         var greetAYoungster = greet.bind (null, "", 16);
         greetAYoungster ("Alex"); // "Hey, Alex."​
-        greetAYoungster ("Emma Waterloo"); // "Hey, Emma Waterloo."​```   
+        greetAYoungster ("Emma Waterloo"); // "Hey, Emma Waterloo."​    
+```   
 
 
 #### Quelques liens pour en savoir plus
