@@ -4,8 +4,9 @@
 * Se faciliter la vie 
 * Avoir tous les outils en main avant les projets pédagogiques
 
-
-## Bref retour sur HTML/CSS
+## Lundi 
+### Présentation des projets
+### Bref retour sur HTML/CSS
 * [Couleurs en CSS](http://www.quackit.com/css/css_color_codes.cfm)
 * [HTML/CSS avancé](http://learn.shayhowe.com/advanced-html-css/)
 
@@ -74,13 +75,19 @@ Et des frameworks comme ça, il y en a plusieurs :
 #### PostCSS  
 Pour ceux qui voudraient aller plus loin, [PostCSS](http://davidtheclark.com/its-time-for-everyone-to-learn-about-postcss/) est un bon candidat pour remplacer SASS à terme. Pratique et modulable, il a tout pour plaire. 
 
+### Exercice : color picker
+* Créer un générateur de couleur avec des inputs range avec une valeur minimum de 0 et maximum de 255 qui changera la couleur de fond en fonction des valeurs choisis. => On aura donc 3 inputs : R, G et B.
+*  Utiliser Compass pour prendre en charge deux séries d'inputs RGB et créer un gradient qui aille de gauche à droite. 
+
+
+## Mardi
+### Kata 
+
+
 ### Minify et uglify
 
 ### Gulp/Grunt/npm
 
-### Exercice : color picker
-* Créer un générateur de couleur avec des inputs range avec une valeur minimum de 0 et maximum de 255 qui changera la couleur de fond en fonction des valeurs choisis. => On aura donc 3 inputs : R, G et B.
-*  Utiliser Compass pour prendre en charge deux séries d'inputs RGB et créer un gradient qui aille de gauche à droite. 
 
 
 
