@@ -25,6 +25,7 @@ En deux mots : se faciliter la vie pour rédiger des CSS complexes, avec une mei
 ![variables](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.29.57-300x165.png)
 
 * Nesting   
+
 ![nesting](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.33.14-300x217.png)
 
 * Fichiers partiels   
@@ -43,14 +44,21 @@ En deux mots : se faciliter la vie pour rédiger des CSS complexes, avec une mei
 
 ![mixins](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.44.05-1024x440.png) 
 
-#### Non mais en vrai
+#### Non mais en vrai?
 * Sans SASS :  
+
 ![Avant](https://github.com/SimplonSt-Gaudens/programme-web-dev/blob/master/1.png)
+
 * Avec SASS :  
+
 ![Après](https://github.com/SimplonSt-Gaudens/programme-web-dev/blob/master/2.png)
 
+#### Compass   
+Et le mieux, dans tout ça, c'est qu'il existe un framework pour faire le boulot (et surtout les mixins) à notre place.  
 * [Compass : un framework SASS](http://compass-style.org/)
 * [Compass inclut notamment Blueprint](http://blueprintcss.org/)
+
+Et des frameworks comme ça, il y en a plusieurs : 
 * [A voir aussi : Bourbon](http://bourbon.io/)
 
 ### Minify et uglify
