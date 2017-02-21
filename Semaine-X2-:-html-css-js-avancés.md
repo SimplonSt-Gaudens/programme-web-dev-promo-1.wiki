@@ -1,14 +1,28 @@
-
+# Semaine 13
+## Objectifs
+* Reprendre ce qu'on a déjà vu et y ajouter de nouveaux outils
+* Se faciliter la vie 
+* Avoir tous les outils en main avant les projets pédagogiques
 
 
 ## Bref retour sur HTML/CSS
-[Couleurs en CSS](http://www.quackit.com/css/css_color_codes.cfm)
+* [Couleurs en CSS](http://www.quackit.com/css/css_color_codes.cfm)
+* [HTML/CSS avancé](http://learn.shayhowe.com/advanced-html-css/)
 
-[HTML/CSS avancé](http://learn.shayhowe.com/advanced-html-css/)
+### C'est quoi un reset CSS?  
+En 2 mots : chaque navigateur gère l'affichage à sa façon. Le reset CSS permet d'assurer l'uniformisation du rendu de votre page sur tous les navigateurs. 
+* [Un article sur le sujet](https://www.alsacreations.com/astuce/lire/36-reset-css.html)
+* [Normalize.css](https://github.com/necolas/normalize.css)
+
+### Les préprocesseurs CSS : SASS  
+En deux mots : se faciliter la vie pour rédiger des CSS complexes, avec une meilleure lisibilité. 
+* [Le site de SASS](http://sass-lang.com/)
+* [Compass : un framework SASS](http://compass-style.org/)
 
 ### Exercice : color picker
-Créer un générateur de couleur avec des inputs range avec une valeur minimum de 0 et maximum de 255 qui changera la couleur de fond en fonction des valeurs choisis.
-On aura donc 3 inputs : R, G et B.
+* Créer un générateur de couleur avec des inputs range avec une valeur minimum de 0 et maximum de 255 qui changera la couleur de fond en fonction des valeurs choisis. => On aura donc 3 inputs : R, G et B.
+*  Utiliser Compass pour prendre en charge deux séries d'inputs RGB et créer un gradient qui aille de gauche à droite. 
+
 
 
 Exos : 
@@ -16,9 +30,6 @@ Exos :
 
 ## Gulp
 
-## C'est quoi un reset CSS?
-* [Un article sur le sujet](https://www.alsacreations.com/astuce/lire/36-reset-css.html)
-* [Normalize.css](https://github.com/necolas/normalize.css)
 
 
 ## SASS
