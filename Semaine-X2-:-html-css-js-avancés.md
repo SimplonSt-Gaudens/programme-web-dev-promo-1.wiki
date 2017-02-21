@@ -6,6 +6,7 @@
 
 ## Lundi 
 ### Présentation des projets
+### Choisir les présentations de vendredi
 ### Bref retour sur HTML/CSS
 * [Couleurs en CSS](http://www.quackit.com/css/css_color_codes.cfm)
 * [HTML/CSS avancé](http://learn.shayhowe.com/advanced-html-css/)
