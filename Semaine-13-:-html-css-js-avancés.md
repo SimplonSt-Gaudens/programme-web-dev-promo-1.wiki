@@ -150,13 +150,46 @@ Dès maintenant, vous ferez systématiquement ces opérations pour vos projets. 
 * [Ce qu'il faut savoir sur les fonctions dans des fonctions](http://javascriptissexy.com/understand-javascript-closures-with-ease/)
 * [Bref, lisez tout ce qu'il y a sur Javascript.isSexy](http://javascriptissexy.com/)
 
-### Javascript avancé
+### Javascript avancé   
+Vous avez déjà à votre disposition tout un tas d'outils pour faire du javascript. 
+Aujourd'hui, on va en voir trois qui feront de vous des développeurs chevronnés et vous permettront de briller en société (et en entretien) : apply, call, bind.   
+
+#### Quelques exemples pour bien commencer  
+##### Currying  
+**Définition :** utilisation d'une fonction avec certains paramètres déjà définis. 
+Partons d'une fonction greet qui prend plusieurs paramètres en entrée :  
+
+``` function greet (gender, age, name) {
+                // if a male, use Mr., else use Ms.​
+                var salutation = gender === "male" ? "Mr. " : "Ms. ";
+​
+                if (age > 25) {
+                    return "Hello, " + salutation + name + ".";
+                }
+                else {
+                    return "Hey, " + name + ".";
+                }
+            }```
+
+Et voilà!   
+```  // So we are passing null because we are not using the "this" keyword in our greet function.​
+        var greetAnAdultMale = greet.bind (null, "male", 45);
+​
+        greetAnAdultMale ("John Hartlove"); // "Hello, Mr. John Hartlove."​
+​
+        var greetAYoungster = greet.bind (null, "", 16);
+        greetAYoungster ("Alex"); // "Hey, Alex."​
+        greetAYoungster ("Emma Waterloo"); // "Hey, Emma Waterloo."​```   
+
+
+#### Quelques liens pour en savoir plus
+* [En bref](https://codeplanet.io/javascript-apply-vs-call-vs-bind/)
 * [bind](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind)
 * [apply](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply)
 * [call](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call)
 * [Tout ça c'est bien joli mais reprenons](http://javascriptissexy.com/javascript-apply-call-and-bind-methods-are-essential-for-javascript-professionals/)
 * [Mais si, voyons](https://alexperry.io/personal/2016/04/03/How-to-use-apply-bind-and-call.html)
-* [En bref](https://codeplanet.io/javascript-apply-vs-call-vs-bind/)
+
 
 
 ## Liens  
