@@ -1,6 +1,6 @@
 
 
-* [Semaine X2 : Js avancé](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-13-:-html-css-js-avanc%C3%A9s
+* [Semaine X2 : Js avancé](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-13-:-html-css-js-avanc%C3%A9s)
 * [Semaine X3 : tout sur NodeJs](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-X3-:-tout-sur-NodeJs)
 
 
