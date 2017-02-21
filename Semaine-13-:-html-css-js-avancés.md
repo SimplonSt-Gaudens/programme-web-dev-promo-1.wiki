@@ -232,7 +232,21 @@ Et c'est parti!
 * [Tout ça c'est bien joli mais reprenons](http://javascriptissexy.com/javascript-apply-call-and-bind-methods-are-essential-for-javascript-professionals/)
 * [Mais si, voyons](https://alexperry.io/personal/2016/04/03/How-to-use-apply-bind-and-call.html)
 
+## Jeudi
+### Randori 
+Prendre un caractère tous les deux caractères, pour créer une nouvelle chaîne de caractères à concaténer à ce qui reste de la première. 
 
+Exemples de cryptage :
+```  
+"This is a test!", 1 -> "hsi  etTi sats!"
+"This is a test!", 2 -> "hsi  etTi sats!" -> "s eT ashi tist!"
+```  
+
+Ecrivez deux fonctions : 
+```  
+function crypter(text, n)
+function decrypter(encryptedText, n)
+```  
 
 ## Liens  
 (en gras, celui qu'il faut lire absolument)
