@@ -252,8 +252,15 @@ function crypter(text, n)
 function decrypter(encryptedText, n)
 ```  
 
+### Exercice Spotify
+* [Récupérer sur github le fichier index.html](https://github.com/SimplonSt-Gaudens/spotify). Prenez-en connaissance. Attention, du code inutile peut s'y être glissé. 
+* Recréez la page d'accueil du site [Spotify](https://www.spotify.com/fr/).
+* Récupérer le fichier users.json.
+* Pour chacun de ces utilisateurs, la couleur de la police change après connexion. La couleur choisie pour chaque utilisateur est spécifiée dans le fichier users.json. 
+
 ## Liens  
 (en gras, celui qu'il faut lire absolument)
+
 ### Bonnes pratiques pour dev  
 * [Bonnes pratiques](http://isobar-idev.github.io/code-standards/)
 * [Encore des bonnes pratiques](https://github.com/bendc/frontend-guidelines)
