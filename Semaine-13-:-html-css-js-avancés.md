@@ -94,14 +94,16 @@ Une fois installé dans un projet (npm), gulp s'appuie sur deux fichiers :
 * gulpfile.js regroupe toutes les tâches exécutables. 
 
 Un exemple de fichier gulpfile.js : 
-
-```gulp.task('css', function () {
+ 
+``` 
+gulp.task('css', function () {
   return gulp.src(source + '/assets/css/styles.scss')
     .pipe(plugins.sass())
     .pipe(plugins.cssbeautify({indent: '  '}))
     .pipe(plugins.autoprefixer())
     .pipe(gulp.dest(destination + '/assets/css/'));
-});```
+});   
+```
 
 Cette tâche gulp va, dans l'ordre : 
 * Récupérer le fichier styles.scss,
