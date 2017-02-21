@@ -79,6 +79,7 @@ Pour ceux qui voudraient aller plus loin, [PostCSS](http://davidtheclark.com/its
 ### Exercice : color picker
 * Créer un générateur de couleur avec des inputs range avec une valeur minimum de 0 et maximum de 255 qui changera la couleur de fond en fonction des valeurs choisis. => On aura donc 3 inputs : R, G et B.
 *  Utiliser Compass pour prendre en charge deux séries d'inputs RGB et créer un gradient qui aille de gauche à droite. 
+* A rendre avant dimanche minuit.
 
 
 ## Mardi
@@ -132,6 +133,7 @@ Dès maintenant, vous ferez systématiquement ces opérations pour vos projets. 
 
 ### Exercice : retour sur le color picker
 * Content de votre color picker? Reprenez-le en gérant avec gulp le minify et l'uglify.
+* A rendre avant dimanche minuit.
 
 ### DIY : DRY
 * Reprenez votre template en y ajoutant des tâches gulp pour l'ensemble des tâches : démarrer le serveur, minify, uglify, etc.
