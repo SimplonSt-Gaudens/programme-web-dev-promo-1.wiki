@@ -19,6 +19,7 @@ En deux mots : se faciliter la vie pour rédiger des CSS complexes, avec une mei
 * [Le site de SASS](http://sass-lang.com/)
 * [Tuto codecademy](https://www.codecademy.com/learn/learn-sass)
 * [Compass : un framework SASS](http://compass-style.org/)
+* [A voir aussi : Bourbon](http://bourbon.io/)
 
 ### Minify et uglify
 
