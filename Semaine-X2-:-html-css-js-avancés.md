@@ -19,6 +19,10 @@ En deux mots : se faciliter la vie pour rédiger des CSS complexes, avec une mei
 * [Le site de SASS](http://sass-lang.com/)
 * [Compass : un framework SASS](http://compass-style.org/)
 
+### Minify et uglify
+
+### Gulp/Grunt/npm
+
 ### Exercice : color picker
 * Créer un générateur de couleur avec des inputs range avec une valeur minimum de 0 et maximum de 255 qui changera la couleur de fond en fonction des valeurs choisis. => On aura donc 3 inputs : R, G et B.
 *  Utiliser Compass pour prendre en charge deux séries d'inputs RGB et créer un gradient qui aille de gauche à droite. 
