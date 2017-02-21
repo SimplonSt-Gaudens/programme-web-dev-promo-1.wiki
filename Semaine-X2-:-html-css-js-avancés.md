@@ -71,6 +71,9 @@ Et le mieux, dans tout ça, c'est qu'il existe un framework pour faire le boulot
 Et des frameworks comme ça, il y en a plusieurs : 
 * [A voir aussi : Bourbon](http://bourbon.io/)
 
+#### PostCSS  
+Pour ceux qui voudraient aller plus loin, [PostCSS](http://davidtheclark.com/its-time-for-everyone-to-learn-about-postcss/) est un bon candidat pour remplacer SASS à terme. Pratique et modulable, il a tout pour plaire. 
+
 ### Minify et uglify
 
 ### Gulp/Grunt/npm
