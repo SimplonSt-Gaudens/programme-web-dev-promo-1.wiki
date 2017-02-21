@@ -15,9 +15,18 @@ En 2 mots : chaque navigateur gère l'affichage à sa façon. Le reset CSS perme
 * [Normalize.css](https://github.com/necolas/normalize.css)
 
 ### Les préprocesseurs CSS : SASS  
-En deux mots : se faciliter la vie pour rédiger des CSS complexes, avec une meilleure lisibilité. 
+En deux mots : se faciliter la vie pour rédiger des CSS, avec une meilleure lisibilité. 
 * [Le site de SASS](http://sass-lang.com/)
 * [Tuto codecademy](https://www.codecademy.com/learn/learn-sass)
+
+Vous produisez alors des fichiers SCSS qu'il ne vous reste plus qu'à convertir en fichiers CSS.
+```sass input.scss output.css```
+
+Pour ne pas le faire à chaque fois, laissez SASS le faire automatiquement :  
+```sass --watch input.scss:output.css```
+
+Et, quitte à faire, laissez-le carrément surveiller le dossier où vous écrivez vos fichiers SCSS :   
+```sass --watch app/sass:public/stylesheets```
 
 #### Mais concrètement, à quoi ça sert?!
 * Emploi de variables   
