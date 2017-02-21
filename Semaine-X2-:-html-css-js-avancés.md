@@ -29,9 +29,9 @@ En deux mots : se faciliter la vie pour rédiger des CSS complexes, avec une mei
 
 #### Non mais en vrai
 * Sans SASS :  
-![Avant](https://cdn.tutsplus.com/net/uploads/legacy/421_sass/1.png)
+![Avant](https://github.com/SimplonSt-Gaudens/programme-web-dev/blob/master/1.png)
 * Avec SASS :  
-![Après](https://cdn.tutsplus.com/net/uploads/legacy/421_sass/2.png)
+![Après](https://github.com/SimplonSt-Gaudens/programme-web-dev/blob/master/2.png)
 
 * [Compass : un framework SASS](http://compass-style.org/)
 * [Compass inclut notamment Blueprint](http://blueprintcss.org/)
