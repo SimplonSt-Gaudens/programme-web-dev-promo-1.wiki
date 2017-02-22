@@ -33,7 +33,7 @@
 * "z+" : au moins 1 "z"
 * "z*" : 0, 1 ou plusieurs "z". Oui, on peut s'interroger sur l'utilité de ceci.
 
-* Pour bosser sur une chaîne de caractères à dénombrer, on utilise des parenthèses : "[(licorne)*]". "[OuiMais(Non)*]" reconnaît "OuiMais", "OuiMaisNon", "OuiMaisNonNon" et ainsi de suite.
+* Pour bosser sur une chaîne de caractères à dénombrer, on utilise des parenthèses : "[(licorne)*]". "```"[OuiMais(Non)*]"``` reconnaît "OuiMais", "OuiMaisNon", "OuiMaisNonNon" et ainsi de suite.
 * "^[Te+st]$" reconnaît "Teeeeeeeeest" mais pas "Test pourri".
 
 * Plutôt que ?,+ et * vous pouvez utiliser des accolades :  
