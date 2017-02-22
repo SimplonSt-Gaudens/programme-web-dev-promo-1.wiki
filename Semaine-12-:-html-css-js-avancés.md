@@ -253,9 +253,9 @@ function decrypter(encryptedText, n)
 ```  
 
 ### Exercice Spotify
-* [Récupérer sur github le fichier index.html](https://github.com/SimplonSt-Gaudens/spotify). Prenez-en connaissance. Attention, du code inutile peut s'y être glissé. 
+* [Récupérez sur github le fichier index.html](https://github.com/SimplonSt-Gaudens/spotify). Prenez-en connaissance. Attention, du code inutile peut s'y être glissé. 
 * Recréez la page d'accueil du site [Spotify](https://www.spotify.com/fr/).
-* Récupérer le fichier users.json.
+* Récupérez le fichier users.json.
 * En vous basant sur celui-ci, mettez en place une interface de connexion. 
 * Pour chacun des utilisateurs, la couleur de la police change après connexion. La couleur choisie pour chaque utilisateur est spécifiée dans le fichier users.json. 
 
