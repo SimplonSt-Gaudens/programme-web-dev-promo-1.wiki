@@ -259,6 +259,9 @@ function decrypter(encryptedText, n)
 * En vous basant sur celui-ci, mettez en place une interface de connexion. 
 * Pour chacun des utilisateurs, la couleur de la police change après connexion. La couleur choisie pour chaque utilisateur est spécifiée dans le fichier users.json. 
 
+## Vendredi
+### Présentations
+
 ## Liens  
 (en gras, celui qu'il faut lire absolument)
 
