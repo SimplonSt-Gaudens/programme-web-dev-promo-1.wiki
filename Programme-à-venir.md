@@ -17,4 +17,4 @@
 * [Semaine Angular](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-Angular)
 
 * [Semaine 10 : game design](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-bonus-:-game-design)
-* [Bonus regexp](Bonus : expressions régulières)
+* [Bonus regexp](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Bonus-:-expressions-r%C3%A9guli%C3%A8res)
