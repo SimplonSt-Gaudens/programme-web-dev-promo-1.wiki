@@ -1,4 +1,4 @@
-# Semaine 13
+# Semaine 12
 ## Objectifs
 * Reprendre ce qu'on a déjà vu et y ajouter de nouveaux outils
 * Se faciliter la vie 
