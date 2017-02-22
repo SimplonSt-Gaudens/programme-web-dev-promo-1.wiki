@@ -41,3 +41,19 @@
 * {2, 4} : entre 2 et 4 occurences
 * {2,} : 2 occurences ou plus
 
+## Caractères spéciaux
+* Pas de souci pour filtrer des caractères accentués
+* En revanche, pour les caractères spéciaux, il faut les faire précéder par un \  : "z\?" correspond bien à "z?" (mais pas à "z").
+
+## Les derniers pour la route
+* \d : Indique un chiffre.
+* \D : Indique ce qui n'est PAS un chiffre.
+* \w: Indique un caractère alphanumérique ou un tiret de soulignement.
+* \W : Indique ce qui n'est PAS un mot.
+* \t : Indique une tabulation
+* \n : Indique une nouvelle ligne
+* \r : Indique un retour chariot
+* \s : Indique un espace blanc
+* \S : Indique ce qui n'est PAS un espace blanc (\t \n \r)
+* . : Indique n'importe quel caractère.
+
