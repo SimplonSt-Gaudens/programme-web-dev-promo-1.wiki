@@ -28,11 +28,16 @@
 ## Exclusion
 * "[^a-z]" si on ne veut pas de lettre en minuscule dans notre chaîne de caractères. Parce que l'accent est à l'intérieur des crochets.
 
-# Quantificateurs
+## Quantificateurs
 * "z?" : 0 ou 1 "z"
 * "z+" : au moins 1 "z"
 * "z*" : 0, 1 ou plusieurs "z". Oui, on peut s'interroger sur l'utilité de ceci.
 
 * Pour bosser sur une chaîne de caractères à dénombrer, on utilise des parenthèses : "[(licorne)*]". "[OuiMais(Non)*]" reconnaît "OuiMais", "OuiMaisNon", "OuiMaisNonNon" et ainsi de suite.
 * "^[Te+st]$" reconnaît "Teeeeeeeeest" mais pas "Test pourri".
+
+* Plutôt que ?,+ et * vous pouvez utiliser des accolades :  
+* {3} : exactement 3 occurences
+* {2, 4} : entre 2 et 4 occurences
+* {2,} : 2 occurences ou plus
 
