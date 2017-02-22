@@ -57,3 +57,6 @@
 * \S : Indique ce qui n'est PAS un espace blanc (\t \n \r)
 * . : Indique n'importe quel caractère.
 
+# Liens
+[Entraînez-vous en ligne](https://regexone.com)
+[Lisez la doc](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/RegExp)
