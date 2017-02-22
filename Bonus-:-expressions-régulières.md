@@ -59,4 +59,4 @@
 
 # Liens
 [Entraînez-vous en ligne](https://regexone.com)
-[Lisez la doc](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/RegExp)
+[Lisez la doc pour le faire en Js](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/RegExp)
