@@ -58,6 +58,6 @@
 * . : Indique n'importe quel caractère.
 
 # Liens
-[Entraînez-vous en ligne](https://regexone.com)
-[Lisez la doc pour le faire en Js](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/RegExp)
-[Le plus souvent la méthode "match" vous suffira](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/String/match)
+* [Entraînez-vous en ligne](https://regexone.com)
+* [Lisez la doc pour le faire en Js](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/RegExp)
+* [Le plus souvent la méthode "match" vous suffira](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/String/match)
