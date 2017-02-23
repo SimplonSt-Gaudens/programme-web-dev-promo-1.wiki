@@ -20,6 +20,10 @@ ___
 
 ## Lundi 27/02
 * Rendre vidéo et photomontage pour le salon TAF à Auch.
+* Rendu du site de la promo
+
+## Mardi 28/02 minuit
+* Rendre l'exercice Mini-CRM réalisé avec Express. [Sources dispos sur le repo.](https://github.com/SimplonSt-Gaudens/Mini-CRM-1)
 
 ## Mercredi 08/03
 * Mise en ligne du site Simplon Saint-Gaudens
