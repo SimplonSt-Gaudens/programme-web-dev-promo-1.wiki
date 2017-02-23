@@ -23,7 +23,7 @@ ___
 * Rendu du site de la promo
 
 ## Mardi 28/02 minuit
-* Rendre l'exercice Mini-CRM réalisé avec Express. [Sources dispos sur le repo.](https://github.com/SimplonSt-Gaudens/Mini-CRM-1)
+* Rendre l'exercice Mini-CRM réalisé avec Express. [Sources dispos sur le repo.](https://github.com/SimplonSt-Gaudens/Mini-CRM-1) Revue de code prévue le mercredi.
 
 ## Mercredi 08/03
 * Mise en ligne du site Simplon Saint-Gaudens
