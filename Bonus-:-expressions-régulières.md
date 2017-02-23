@@ -11,7 +11,7 @@
 * "^s" : j'aime les licornes => faux   
 
 ## Finit par
-* s$" : j'aime les licornes => vrai
+* "s$" : j'aime les licornes => vrai
 * "j$" : j'aime les licornes => faux    
 
 ## Un parmi
