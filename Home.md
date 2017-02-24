@@ -18,6 +18,9 @@ ___
 * Groupe 3 réalise le projet "Addictions" avec le groupe 4 comme clients.
 * Groupe 4 réalise le projet "Mediagar" avec le groupe 1 comme clients.
 
+#### Et n'oubliez pas d'émettre vos voeux pour les projets pédagogiques!
+* [Pour accéder au formulaire, c'est pas là.](https://docs.google.com/spreadsheets/d/1zo2urdr5aest2gBCIpTIusRUO8Y7FVtFsVMhPz7pJEY/edit?usp=sharing)
+
 ## Lundi 27/02
 * Rendre vidéo et photomontage pour le salon TAF à Auch.
 * Rendu du site de la promo
