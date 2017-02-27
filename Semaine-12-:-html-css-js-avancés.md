@@ -275,6 +275,7 @@ function decrypter(encryptedText, n)
 * [UI, l'exemple de dropbox](https://medium.com/dropbox-design/simple-products-for-many-users-3c82519c523d#.sdm6mxrjp)
 * [Skeuomorphism](https://www.interaction-design.org/literature/article/skeuomorphism-is-dead-long-live-skeuomorphism)
 * [Design for non-designers](https://blog.prototypr.io/design-for-non-designers-part-2-74d7ab3124f6#.z2ia4a9fh)
+* [Histoire du web design](https://resilientwebdesign.com)
 
 ### Miscellaneous [dev]
 * [Free dev books (spéciale dédicace pour Jef)](https://devfreebooks.github.io/)
