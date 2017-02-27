@@ -8,4 +8,4 @@
 
 * MD / MarkDown : C'est un langage de balisage léger. Son but est d'offrir une syntaxe facile à lire et à écrire. Un document rédigé en Markdown peut être converti facilement en HTML. Bien que la syntaxe Markdown ait été influencée par plusieurs filtres de conversion de texte existants vers HTML, la source d’inspiration principale est le format du courrier électronique en mode texte.
 
-* Open-source :
+* Open-source : L’Open Source est une méthode d’ingénierie logicielle qui consiste à développer un logiciel, ou des composants logiciels, et de laisser en libre accès le code source produit. Ce code source peut ainsi être exploité par des développeurs ou des entreprises souhaitant l'adapter à leur besoin. Les logiciels Open Source sont développés par des communautés d’utilisateurs et/ou de développeurs qui font évoluer ces derniers.
