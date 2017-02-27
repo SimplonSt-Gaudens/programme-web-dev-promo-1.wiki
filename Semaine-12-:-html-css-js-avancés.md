@@ -276,6 +276,7 @@ function decrypter(encryptedText, n)
 * [Skeuomorphism](https://www.interaction-design.org/literature/article/skeuomorphism-is-dead-long-live-skeuomorphism)
 * [Design for non-designers](https://blog.prototypr.io/design-for-non-designers-part-2-74d7ab3124f6#.z2ia4a9fh)
 * [Histoire du web design](https://resilientwebdesign.com)
+* [Animations simples en CSS](https://stories.jotform.com/how-to-use-css-animations-like-a-pro-dfacc1e97338#.nx0bl6ue2)
 
 ### Miscellaneous [dev]
 * [Free dev books (spéciale dédicace pour Jef)](https://devfreebooks.github.io/)
