@@ -283,6 +283,7 @@ function decrypter(encryptedText, n)
 * [jQuery et DOM (ça faisait longtemps)](https://www.sitepoint.com/comprehensive-jquery-dom-traversal/)
 * [Speech Synthesis API](https://www.smashingmagazine.com/2017/02/experimenting-with-speechsynthesis/)
 * [Tester les packages npm en ligne](https://runkit.com/npm)
+* [Dev en ligne avec Mozilla](https://thimble.mozilla.org/en-US/?ref=webmaker.org)
 
 ### Miscellaneous [others]
 * [Il n'y a pas d'âge pour commencer à coder](https://belitsoft.com/php-development-services/its-not-too-late-become-software-developer-after-age-35-40-or-50-top-10-true-great-success-stories)
