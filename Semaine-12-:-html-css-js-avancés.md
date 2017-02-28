@@ -261,6 +261,10 @@ function decrypter(encryptedText, n)
 
 ## Vendredi
 ### Présentations
+* Gena : les salons de l'emploi en Haute-Garonne
+* Carole : backbone.js
+* David : CRM Grav
+* Julien : python
 
 ## Liens  
 (en gras, celui qu'il faut lire absolument)
