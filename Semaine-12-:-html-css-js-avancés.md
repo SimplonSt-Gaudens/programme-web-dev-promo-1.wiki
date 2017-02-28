@@ -161,6 +161,21 @@ Vous avez déjà à votre disposition tout un tas d'outils pour faire du javascr
 Aujourd'hui, on va en voir trois qui feront de vous des développeurs chevronnés et vous permettront de briller en société (et en entretien) : apply, call, bind.   
 
 #### Quelques exemples pour bien commencer  
+#### Bind
+```
+var person1 = {firstName: 'Jon', lastName: 'Kuperman'};
+var person2 = {firstName: 'Kelly', lastName: 'King'};
+ 
+function say() {
+    console.log('Hello ' + this.firstName + ' ' + this.lastName);
+}
+ 
+var sayHelloJon = say.bind(person1);
+var sayHelloKelly = say.bind(person2);
+ 
+sayHelloJon(); // Hello Jon Kuperman
+sayHelloKelly(); // Hello Kelly King
+```
 #### Currying  
 **Définition :** utilisation d'une fonction avec certains paramètres déjà définis. 
 Partons d'une fonction greet qui prend plusieurs paramètres en entrée :  
