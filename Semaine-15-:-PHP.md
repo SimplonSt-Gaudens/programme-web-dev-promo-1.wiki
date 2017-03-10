@@ -7,6 +7,7 @@
 ### Présentation des projets
 ### Choisir les présentations de vendredi
 ### Les bases de PHP
+* [PHP 101 chez Simplon Toulouse](https://github.com/SimplonTlse02/prez/blob/master/2017-01-05_php101.pdf)
 #### Liens
 * [PHP pour les nuls](https://www.youtube.com/playlist?list=PLbLDQI0AILjIKXJLwu8X9SfhmklWpVhUz)
 
