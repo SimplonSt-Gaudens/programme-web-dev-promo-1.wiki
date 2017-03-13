@@ -167,6 +167,8 @@ Créez une fonction qui renvoie la somme de tous les entiers positifs du tableau
 [1,-4,7,12] => 1 + 7 + 12 = 20
 ```  
 
+### Un dernier exercice pour la route
+[Traiter un fichier .csv](https://github.com/SimplonTlse02/php-composing)
 
 ## Vendredi
 ### Présentations
