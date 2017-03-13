@@ -115,6 +115,22 @@ Pour un formulaire, on utilisera la superglobale $_POST où l'indice du tableau 
 echo $_POST['username'];  
 ```  
 
+Vérifier l'existence d'une variable ou d'un élément de tableau : isset  
+
+```  
+if(isset($pomme)) {
+echo 'la variable $pomme existe et vaut : ' . $pomme;
+}
+if(!isset($_GET['foo'])) {
+echo 'le querystring ne contient pas foo';
+}
+```   
+
+Pour lancer le serveur, utiliser le serveur interne du moteur PHP (dev only!)
+```  
+php ­S 0.0.0.0:8000 ­t public 
+```   
+
 
 #### Liens
 * [PHP pour les nuls](https://www.youtube.com/playlist?list=PLbLDQI0AILjIKXJLwu8X9SfhmklWpVhUz)
