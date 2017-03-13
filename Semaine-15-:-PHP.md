@@ -38,7 +38,8 @@ echo "J'ai mangé $total $pommes"
 // va afficher : J'ai mangé 8 pommes granny
 /* Ceci est un commentaire
 multi­ligne
-*/```
+*/  
+```
 
 
 #### Liens
