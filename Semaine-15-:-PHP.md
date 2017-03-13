@@ -7,7 +7,40 @@
 ### Présentation des projets
 ### Choisir les présentations de vendredi
 ### Les bases de PHP
-* [PHP 101 chez Simplon Toulouse](https://github.com/SimplonTlse02/prez/blob/master/2017-01-05_php101.pdf)
+#### Origine  
+
+* PHP, Rasmus Ledorf, 1995
+* Python, Guido Von Rossum, 1991
+* Ruby, Yukihiro Matsumoto "Matz", 1995  
+
+Conçu pour le développement web, peut être aussi utilisé pour des applications en CLI.  
+
+#### Part de marché  
+
+* 2010 | 73 %
+* 2013 | 79 %
+* 2016 | 82 %  
+
+#### En bref  
+* Pas de typage
+* Les variables s'écrivent avec un $ au début
+* Les instructions se terminent avec un ;
+* Les fichiers portent l'extension .php et le code s'exécute entre les balises <?php ET ?
+>
+* La concaténation se fait avec un point
+
+```<?php
+$foo = "bar";
+$fruit = 'pommes';
+$pommes = $fruit . ' granny';
+$total = 8;
+echo "J'ai mangé $total $pommes"
+// va afficher : J'ai mangé 8 pommes granny
+/* Ceci est un commentaire
+multi­ligne
+*/```
+
+
 #### Liens
 * [PHP pour les nuls](https://www.youtube.com/playlist?list=PLbLDQI0AILjIKXJLwu8X9SfhmklWpVhUz)
 
