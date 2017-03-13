@@ -15,7 +15,7 @@ ___
 * [Semaine 12 : html/css/js avancés](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-12-:-html-css-js-avanc%C3%A9s)
 * [Semaine 13 & 14 : projets pédagogiques](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaines-13-&-14-:-projets-p%C3%A9dagogiques)
 * [Semaine 15 : PHP](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-15-:-PHP)
-* [Semaine 16 : PHP avancé]()
+* [Semaine 16 : PHP avancé](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-16-:-PHP-avanc%C3%A9)
 
 
 
