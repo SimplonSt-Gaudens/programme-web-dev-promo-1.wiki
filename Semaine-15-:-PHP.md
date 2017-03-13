@@ -14,3 +14,8 @@
 
 
 ## Liens 
+### Web
+[Publier une page Web en envoyant un simple mail](http://www.publishthis.email/)
+
+### Misc
+[Les probas en images](http://students.brown.edu/seeing-theory/index.html) 
