@@ -41,6 +41,46 @@ multi­ligne
 */  
 ```
 
+On peut insérer du php dans un fichier html (à condition qu'il porte l'extension .php)  
+
+```<div>
+<h1><?php echo myfunc("PHP is awesome") ?></h1>
+</div>  
+```
+
+Pour débugger le contenu d'une variable, on utilise la fonction var_dump ( echo ne marche
+pas avec un tableau)  
+```<?php
+$fruits = array('orange','pomme','poire');
+var_dump($fruits);
+/*affichera :
+array(3) {
+[0]=> string(6) "orange"
+[1]=> string(5) "pomme"
+[2]=> string(5) "poire"
+}
+*/   ```
+
+Intégrer un autre fichier est facile !  
+
+* header.php
+```<html>
+<head>
+<title><?php echo $pageTitle; ?></title>
+<link src="style.css" />
+</head>
+<body>  
+
+home.php  
+
+```<?php
+$pageTitle = "Welcome home !";
+include "header.php";
+?>
+<h1>Welcome to my awesome Site</h1>
+<p>Bla bla bla</p>
+<?php include "footer.php";   
+```
 
 #### Liens
 * [PHP pour les nuls](https://www.youtube.com/playlist?list=PLbLDQI0AILjIKXJLwu8X9SfhmklWpVhUz)
