@@ -89,6 +89,16 @@ include "header.php";
 <?php include "footer.php";   
 ```
 
+#### GET et POST
+Si on accède à l'url http://localhost:8000/index.php?page=home&foo=bar, un tableau
+géré automatiquement par le moteur de PHP créera le tableau 
+
+
+```  
+$_GET
+echo $_GET['page']; // affichera home  
+```
+
 #### Liens
 * [PHP pour les nuls](https://www.youtube.com/playlist?list=PLbLDQI0AILjIKXJLwu8X9SfhmklWpVhUz)
 
