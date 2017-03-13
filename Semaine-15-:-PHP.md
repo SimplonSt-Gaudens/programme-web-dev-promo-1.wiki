@@ -137,6 +137,22 @@ Pour lancer le serveur, utiliser le serveur interne du moteur PHP (dev only!)
 php ­S 0.0.0.0:8000 ­t public 
 ```   
 
+## Mardi
+
+## Mercredi
+
+## Jeudi
+
+## Vendredi
+### Présentations
+* David : Grav
+* Julien : python
+* Gena : Scrum
+
+### Cookies
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies
+* http://www.faqs.org/rfcs/rfc6265.html
+
 
 #### Liens
 * [PHP pour les nuls](https://www.youtube.com/playlist?list=PLbLDQI0AILjIKXJLwu8X9SfhmklWpVhUz)
