@@ -50,7 +50,9 @@ On peut insérer du php dans un fichier html (à condition qu'il porte l'extensi
 
 Pour débugger le contenu d'une variable, on utilise la fonction var_dump ( echo ne marche
 pas avec un tableau)  
-```<?php
+
+```
+<?php
 $fruits = array('orange','pomme','poire');
 var_dump($fruits);
 /*affichera :
@@ -59,7 +61,8 @@ array(3) {
 [1]=> string(5) "pomme"
 [2]=> string(5) "poire"
 }
-*/   ```
+*/   
+```
 
 Intégrer un autre fichier est facile !  
 
@@ -71,11 +74,13 @@ Intégrer un autre fichier est facile !
 <title><?php echo $pageTitle; ?></title>
 <link src="style.css" />
 </head>
-<body>  ```  
+<body>   
+```  
 
-home.php  
+* home.php  
 
-```<?php
+```  
+<?php
 $pageTitle = "Welcome home !";
 include "header.php";
 ?>
