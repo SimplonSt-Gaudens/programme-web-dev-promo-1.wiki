@@ -141,8 +141,8 @@ php ­S 0.0.0.0:8000 ­t public
 [Attention, un exercice peut en cacher un autre et un autre et...](https://github.com/SimplonTlse02/php-exercise)
 
 ## Mardi
-### Kata
-Créez une fonction qui indique si un entier est pair ou impair. En PHP.
+### Kata (PHP)
+Créez une fonction qui indique si un entier est pair ou impair.
 
 ## Mercredi
 ### Exercice
@@ -153,8 +153,6 @@ Créez une fonction qui indique si un entier est pair ou impair. En PHP.
 ## Jeudi
 ### Randori (PHP)
 Créez une fonction qui renvoie la somme de tous les entiers positifs du tableau.
-
-Exemple :  
 
 ```
 [1,-4,7,12] => 1 + 7 + 12 = 20
