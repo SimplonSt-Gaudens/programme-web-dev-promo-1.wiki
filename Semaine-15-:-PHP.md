@@ -141,6 +141,10 @@ php ­S 0.0.0.0:8000 ­t public
 * Comme d'habitude, Codecademy est votre ami.
 * [Tout PHP en une page](https://learnxinyminutes.com/docs/php/)
 * [Le support de Boulogne](https://github.com/simplonco/php-training/blob/master/courses/Tutoriel%20PHP%20-%20Introduction.pdf)
+* [PHP the right way](http://www.phptherightway.com/)
+* [Doc officielle](http://php.net/manual/en/index.php)
+* [Awesome PHP](https://github.com/ziadoz/awesome-php)
+* [PHPStorm, un IDE pour PHP](https://www.jetbrains.com/phpstorm/)
 
 ### Exercices
 [Attention, un exercice peut en cacher un autre et un autre et...](https://github.com/SimplonTlse02/php-exercise)
