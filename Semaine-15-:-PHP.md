@@ -2,6 +2,7 @@
 ## Objectifs
 * Découvrir PHP
 * Réaliser ses premiers projets en PHP
+* Rendre tous les exercices proposés avant dimanche minuit
 
 ## Lundi 
 ### Présentation des projets
