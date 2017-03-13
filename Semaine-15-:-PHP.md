@@ -41,12 +41,7 @@ multi­ligne
 */  
 ```
 
-On peut insérer du php dans un fichier html (à condition qu'il porte l'extension .php)  
-
-```<div>
-<h1><?php echo myfunc("PHP is awesome") ?></h1>
-</div>  
-```
+#### Debug
 
 Pour débugger le contenu d'une variable, on utilise la fonction var_dump ( echo ne marche
 pas avec un tableau)  
@@ -64,7 +59,16 @@ array(3) {
 */   
 ```
 
-Intégrer un autre fichier est facile !  
+#### PHP et HTML
+* On peut insérer du php dans un fichier html (à condition qu'il porte l'extension .php)  
+
+```<div>
+<h1><?php echo myfunc("PHP is awesome") ?></h1>
+</div>  
+```
+
+
+* Intégrer un autre fichier est facile !  
 
 * header.php  
 
@@ -115,7 +119,8 @@ Pour un formulaire, on utilisera la superglobale $_POST où l'indice du tableau 
 echo $_POST['username'];  
 ```  
 
-Vérifier l'existence d'une variable ou d'un élément de tableau : isset  
+#### Isset
+Pour vérifier l'existence d'une variable ou d'un élément de tableau.  
 
 ```  
 if(isset($pomme)) {
@@ -126,6 +131,7 @@ echo 'le querystring ne contient pas foo';
 }
 ```   
 
+#### Serveur
 Pour lancer le serveur, utiliser le serveur interne du moteur PHP (dev only!)
 ```  
 php ­S 0.0.0.0:8000 ­t public 
