@@ -19,3 +19,4 @@
 
 ### Misc
 [Les probas en images](http://students.brown.edu/seeing-theory/index.html) 
+[Les joies du recrutement](http://www.mattfriz.com/#/outbursts/tech-interview-torture-chamber)
