@@ -137,11 +137,29 @@ Pour lancer le serveur, utiliser le serveur interne du moteur PHP (dev only!)
 php ­S 0.0.0.0:8000 ­t public 
 ```   
 
+### Exercices
+[Attention, un exercice peut en cacher un autre et un autre et...](https://github.com/SimplonTlse02/php-exercise)
+
 ## Mardi
+### Kata
+Créez une fonction qui indique si un entier est pair ou impair. En PHP.
 
 ## Mercredi
+### Exercice
+[Site perso](https://github.com/SimplonTlse02/php-siteperso)
+
+### Révisions
 
 ## Jeudi
+### Randori (PHP)
+Créez une fonction qui renvoie la somme de tous les entiers positifs du tableau.
+
+Exemple :  
+
+```
+[1,-4,7,12] => 1 + 7 + 12 = 20
+```  
+
 
 ## Vendredi
 ### Présentations
