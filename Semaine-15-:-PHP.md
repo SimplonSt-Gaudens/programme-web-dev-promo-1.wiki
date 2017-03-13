@@ -137,6 +137,9 @@ Pour lancer le serveur, utiliser le serveur interne du moteur PHP (dev only!)
 php ­S 0.0.0.0:8000 ­t public 
 ```   
 
+### Liens 
+* Comme d'habitude, Codecademy est votre ami.
+
 ### Exercices
 [Attention, un exercice peut en cacher un autre et un autre et...](https://github.com/SimplonTlse02/php-exercise)
 
