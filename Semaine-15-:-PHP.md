@@ -65,12 +65,13 @@ Intégrer un autre fichier est facile !
 
 * header.php  
 
-```<html>
+```  
+<html>
 <head>
 <title><?php echo $pageTitle; ?></title>
 <link src="style.css" />
 </head>
-<body>  
+<body>  ```  
 
 home.php  
 
