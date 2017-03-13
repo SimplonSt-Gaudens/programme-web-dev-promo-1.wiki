@@ -1,3 +1,7 @@
+### Rappels
+[Quoi de mieux pour ça que se lancer dans des exercices?](https://github.com/SimplonReunion/php-cours-activites)
+
+
 ### Exercices 
 * https://github.com/SimplonTlse02/php-composing
 * https://github.com/SimplonTlse02/php-crunching
