@@ -99,8 +99,7 @@ $_GET
 echo $_GET['page']; // affichera home  
 ```  
 
-Pour un formulaire <form action="/save.php" method="post">, on utilisera la
-superglobale $_POST où l'indice du tableau est la valeur de l'attribut name. 
+Pour un formulaire, on utilisera la superglobale $_POST où l'indice du tableau est la valeur de l'attribut name. 
 
 * formulaire.html
 
