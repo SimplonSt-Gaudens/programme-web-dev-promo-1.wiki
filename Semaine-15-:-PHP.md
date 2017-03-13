@@ -25,6 +25,7 @@
 * [ES6 chez Simplon Toulouse](https://github.com/SimplonTlse02/programme-dev-web/wiki/assets/2016-12-19_es6_v02.pdf)
 * [Dites "au revoir" aux boucles](http://jrsinclair.com/articles/2017/javascript-without-loops/)
 * **[Un exercice pour la route. Envoyez et je corrigerai](https://github.com/SimplonTlse02/programme-dev-web/tree/master/2016-12-19_semaine-16/hello-xmas)**
+* [L'exercice de la Master Class](https://github.com/jordanlefort/mc-es6)
 
 ### Web
 * [Publier une page Web en envoyant un simple mail](http://www.publishthis.email/)
