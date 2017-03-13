@@ -60,7 +60,7 @@ array(3) {
 ```
 
 #### PHP et HTML
-* On peut insérer du php dans un fichier html (à condition qu'il porte l'extension .php)  
+On peut insérer du php dans un fichier html (à condition qu'il porte l'extension .php)  
 
 ```<div>
 <h1><?php echo myfunc("PHP is awesome") ?></h1>
@@ -68,7 +68,7 @@ array(3) {
 ```
 
 
-* Intégrer un autre fichier est facile !  
+Intégrer un autre fichier est facile !  
 
 * header.php  
 
