@@ -139,6 +139,7 @@ php ­S 0.0.0.0:8000 ­t public
 
 ### Liens 
 * Comme d'habitude, Codecademy est votre ami.
+* [Tout PHP en une page](https://learnxinyminutes.com/docs/php/)
 
 ### Exercices
 [Attention, un exercice peut en cacher un autre et un autre et...](https://github.com/SimplonTlse02/php-exercise)
