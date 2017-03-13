@@ -154,10 +154,10 @@ php ­S 0.0.0.0:8000 ­t public
 ### Kata (PHP)
 Créez une fonction qui indique si un entier est pair ou impair.
 
-## Mercredi
 ### Exercice
 [Site perso](https://github.com/SimplonTlse02/php-siteperso)
 
+## Mercredi
 ### Révisions
 
 ## Jeudi
