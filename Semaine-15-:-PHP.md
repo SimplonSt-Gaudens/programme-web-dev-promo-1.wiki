@@ -63,7 +63,8 @@ array(3) {
 
 Intégrer un autre fichier est facile !  
 
-* header.php
+* header.php  
+
 ```<html>
 <head>
 <title><?php echo $pageTitle; ?></title>
