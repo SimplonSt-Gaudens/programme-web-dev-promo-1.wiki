@@ -176,6 +176,7 @@ Créez une fonction qui renvoie la somme de tous les entiers positifs du tableau
 * David : Grav
 * Julien : python
 * Gena : Scrum
+* Odile : SemVer
 
 ### Cookies
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies
