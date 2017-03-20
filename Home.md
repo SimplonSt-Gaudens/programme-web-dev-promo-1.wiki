@@ -9,6 +9,9 @@ ___
 * Site perso PHP
 * .csv en PHP
 
+## 31/03 : présentation UX/UI par Jérôme 
+## 11/04 : MC Angular2 par Jérôme
+
 # Tools
 ___
 
