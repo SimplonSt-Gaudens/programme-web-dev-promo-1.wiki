@@ -176,6 +176,8 @@ Créez une fonction qui renvoie la somme de tous les entiers positifs du tableau
 9h, école des Caussades, classe de CM1 : 
 * Allan
 * Kevin
+* Carole
+* Julien
 
 ### Présentations
 * David : Grav
