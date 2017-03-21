@@ -148,7 +148,8 @@ php ­S 0.0.0.0:8000 ­t public
 * [PHPStorm, un IDE pour PHP](https://www.jetbrains.com/phpstorm/)
 
 ### Exercices
-[Attention, un exercice peut en cacher un autre et un autre et...](https://github.com/SimplonTlse02/php-exercise)
+* [Attention, un exercice peut en cacher un autre et un autre et...](https://github.com/SimplonTlse02/php-exercise)
+* **ATTENTION : gardez-vous le TP des exos Date pour plus tard.**
 
 ## Mardi
 ### Kata (PHP)
