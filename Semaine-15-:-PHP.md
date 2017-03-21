@@ -172,6 +172,11 @@ Créez une fonction qui renvoie la somme de tous les entiers positifs du tableau
 [Traiter un fichier .csv](https://github.com/SimplonTlse02/php-composing)
 
 ## Vendredi
+### Hour of Code   
+9h, école des Caussades, classe de CM1 : 
+* Allan
+* Kevin
+
 ### Présentations
 * David : Grav
 * Julien : python
