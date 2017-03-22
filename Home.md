@@ -11,7 +11,20 @@ ___
 
 ## Présentations à venir
 * 31/03 : présentation UX/UI par Jérôme 
-* 20/04 : MC Angular2 par Jérôme
+* 20/04 : MC Vue.js par Jérôme
+
+## Dates
+### Vacances
+* du 8 au 17 avril inclus
+* du 8 au 16 juillet
+* du 12 au 20 avril
+
+### Stage
+* du 21 août au 27 octobre
+* puis 3 semaines pour préparer la certification
+
+### Fin de formation 
+* le 17 novembre
 
 # Tools
 ___
