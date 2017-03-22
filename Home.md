@@ -26,6 +26,9 @@ ___
 ### Fin de formation 
 * le 17 novembre
 
+### Certification
+* dans le mois qui suit la fin de formation
+
 # Tools
 ___
 
