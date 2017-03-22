@@ -17,7 +17,7 @@ ___
 ### Vacances
 * du 8 au 17 avril inclus
 * du 8 au 16 juillet
-* du 12 au 20 avril
+* du 12 au 20 août
 
 ### Stage
 * du 21 août au 27 octobre
