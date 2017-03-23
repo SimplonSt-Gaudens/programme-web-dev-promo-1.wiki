@@ -33,7 +33,7 @@ ___
 ___
 
 * [Ressources](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Ressources)
-* [Tutoriel](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Tutoriels)
+* [Tutoriel](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Tutoriel)
 * [Lexique : apprendre à parler dev web](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Apprendre-%C3%A0-parler-dev-web)
 
 
