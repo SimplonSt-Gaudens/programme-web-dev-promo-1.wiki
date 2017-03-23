@@ -2,7 +2,8 @@
 ## Objectifs
 * Reprendre les bases de PHP
 * Découvrir Composer
-* Mettre en place des tests unitaires
+* Produire du code robuste  
+Bonus : on va commencer à mettre de plus en plus de bouts d'anglais dans le programme.
 
 ## Lundi 
 ### Choisir les présentations de vendredi
@@ -16,8 +17,13 @@
 * https://github.com/simplonco/php-send-mail-form
 
 ## Mardi
-### Kata (PHP)
-Créez une fonction qui indique si un entier est pair ou impair.
+### Kata (PHP) : Leap year
+The tricky thing here is that a leap year in the Gregorian calendar occurs:
+
+on every year that is evenly divisible by 4
+  except every year that is evenly divisible by 100
+    unless the year is also evenly divisible by 400
+For example, 1997 is not a leap year, but 1996 is. 1900 is not a leap year, but 2000 is.
 
 ### Exercice
 * Reprenez les exercices de la semaine (pas les rappels!) et mettez en place la gestion des exceptions.
@@ -34,12 +40,8 @@ Créez une fonction qui indique si un entier est pair ou impair.
 
 
 ## Jeudi
-### Randori (PHP)
-Créez une fonction qui renvoie la somme de tous les entiers positifs du tableau.
-
-```
-[1,-4,7,12] => 1 + 7 + 12 = 20
-```  
+### Randori (PHP) : Correct anagram
+Given "listen" and a list of candidates like "enlists" "google" "inlets" "banana" the program should return a list containing "inlets".
 
 ## Vendredi
 ### Présentations
