@@ -27,6 +27,7 @@ For example, 1997 is not a leap year, but 1996 is. 1900 is not a leap year, but 
 
 ### Exercice
 * Reprenez les exercices de la semaine (pas les rappels!) et mettez en place la gestion des exceptions.
+* Ajoutez autant d'exceptions qu'il vous semble nécessaire.
 
 ## Mercredi
 ### Révisions
