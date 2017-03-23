@@ -10,7 +10,7 @@ ___
 * .csv en PHP
 
 ## Présentations à venir
-* 31/03 : présentation UX/UI par Jérôme 
+* 31/03 : présentation UX/UI par Jérôme, Scrum par Gena
 * 20/04 : MC Vue.js par Jérôme
 
 ## Dates
