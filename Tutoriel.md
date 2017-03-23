@@ -1,2 +1,2 @@
-# List des tutoriels 
+# Liste des tutoriels 
 [Heroku]()
