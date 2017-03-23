@@ -16,6 +16,9 @@ Bonus : on va commencer à mettre de plus en plus de bouts d'anglais dans le pro
 * https://github.com/SimplonTlse02/php-templating
 * https://github.com/simplonco/php-send-mail-form
 
+### Liens
+* [Présentation de Composer](http://boulogne.simplon.co/wp-content/uploads/2016/03/Tutoriel-PHP-Composer.pdf)
+
 ## Mardi
 ### Kata (PHP) : Leap year
 The tricky thing here is that a leap year in the Gregorian calendar occurs:
