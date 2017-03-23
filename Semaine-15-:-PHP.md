@@ -183,7 +183,6 @@ Créez une fonction qui renvoie la somme de tous les entiers positifs du tableau
 ### Présentations
 * David : Grav
 * Julien : python
-* Gena : Scrum
 * Odile : SemVer
 
 ### Cookies
