@@ -51,8 +51,6 @@ Lorsque les étapes précédentes sont réalisées, tout devrait être en place 
 
     $ git push heroku master
 
-Si le site possède un dossier public contenant l’index, le css, etc, créer un fichier « Procfile » à la racine du projet. Attention, il ne possède pas d’extension. Y écrire :  web: vendor/bin/heroku-php-apache2 public/
-
 > ** :pencil2: Note:**
 
 > Si le site possède un dossier public contenant l’index, le css, etc, créer un fichier « Procfile » à la racine du projet. Attention, il ne possède pas d’extension. Y écrire : 
