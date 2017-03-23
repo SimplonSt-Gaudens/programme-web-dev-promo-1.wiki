@@ -170,7 +170,7 @@ Créez une fonction qui renvoie la somme de tous les entiers positifs du tableau
 ```  
 
 ### Un dernier exercice pour la route
-[Traiter un fichier .csv](https://github.com/SimplonTlse02/php-composing)
+[Traiter un fichier .csv](https://github.com/SimplonSt-Gaudens/php-composing)
 
 ## Vendredi
 ### Hour of Code   
