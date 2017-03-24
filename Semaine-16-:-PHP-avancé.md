@@ -54,8 +54,9 @@ Given "listen" and a list of candidates like "enlists" "google" "inlets" "banana
 
 ## Liens 
 ### Javascript
-* [Useful tips](https://blog.zipboard.co/javascripts-magical-tips-every-developer-should-remember-631b699fc251#.aoq24ytr4)
+* [**Useful tips**](https://blog.zipboard.co/javascripts-magical-tips-every-developer-should-remember-631b699fc251#.aoq24ytr4)
 * [Tuto p5.js](https://css-tricks.com/creating-book-cover-using-javascript-p5-js)
+* [Js VS python](https://hackernoon.com/javascript-vs-python-in-2017-d31efbb641b4#.ugdbadgo6)
 
 ### MISC
 * [CORS](https://medium.com/statuscode/cors-a-guided-tour-4e72230a8739#.49iu3i842)
