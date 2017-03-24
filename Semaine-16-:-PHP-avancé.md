@@ -55,3 +55,6 @@ Given "listen" and a list of candidates like "enlists" "google" "inlets" "banana
 ## Liens 
 ### Javascript
 * [Useful tips](https://blog.zipboard.co/javascripts-magical-tips-every-developer-should-remember-631b699fc251#.aoq24ytr4)
+
+### MISC
+* [CORS](https://medium.com/statuscode/cors-a-guided-tour-4e72230a8739#.49iu3i842)
