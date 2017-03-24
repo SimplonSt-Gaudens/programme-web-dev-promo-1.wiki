@@ -53,3 +53,5 @@ Given "listen" and a list of candidates like "enlists" "google" "inlets" "banana
 * Gena : scrum
 
 ## Liens 
+### Javascript
+* [Useful tips](https://blog.zipboard.co/javascripts-magical-tips-every-developer-should-remember-631b699fc251#.aoq24ytr4)
