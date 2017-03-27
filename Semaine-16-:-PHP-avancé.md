@@ -67,3 +67,4 @@ Given "listen" and a list of candidates like "enlists" "google" "inlets" "banana
 
 ### MISC
 * [CORS](https://medium.com/statuscode/cors-a-guided-tour-4e72230a8739#.49iu3i842)
+* [Go to sleep](https://m.signalvnoise.com/cant-crack-that-programming-problem-go-to-sleep-or-take-a-walk-930c767e1119#.dkr32pypf)
