@@ -61,6 +61,7 @@ Given "listen" and a list of candidates like "enlists" "google" "inlets" "banana
 * [**Useful tips**](https://blog.zipboard.co/javascripts-magical-tips-every-developer-should-remember-631b699fc251#.aoq24ytr4)
 * [Tuto p5.js](https://css-tricks.com/creating-book-cover-using-javascript-p5-js)
 * [Js VS python](https://hackernoon.com/javascript-vs-python-in-2017-d31efbb641b4#.ugdbadgo6)
+* [Déploiement sur le cloud en mode facile](https://zeit.co/now#whats-now)
 
 ### HTML/CSS
 * [Mise en forme de texte](https://css-tricks.com/text-effects-css-little-contenteditable-trick/)
