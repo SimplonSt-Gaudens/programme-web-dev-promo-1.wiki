@@ -65,6 +65,9 @@ Given "listen" and a list of candidates like "enlists" "google" "inlets" "banana
 ### HTML/CSS
 * [Mise en forme de texte](https://css-tricks.com/text-effects-css-little-contenteditable-trick/)
 
+### Design
+[Considerations on UX design](https://blog.prototypr.io/never-just-design-pretty-little-apps-55580b0d83b2#.gyzvjxuv0)
+
 ### MISC
 * [CORS](https://medium.com/statuscode/cors-a-guided-tour-4e72230a8739#.49iu3i842)
 * [Go to sleep](https://m.signalvnoise.com/cant-crack-that-programming-problem-go-to-sleep-or-take-a-walk-930c767e1119#.dkr32pypf)
