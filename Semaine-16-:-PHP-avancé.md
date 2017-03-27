@@ -62,5 +62,8 @@ Given "listen" and a list of candidates like "enlists" "google" "inlets" "banana
 * [Tuto p5.js](https://css-tricks.com/creating-book-cover-using-javascript-p5-js)
 * [Js VS python](https://hackernoon.com/javascript-vs-python-in-2017-d31efbb641b4#.ugdbadgo6)
 
+### HTML/CSS
+* [Mise en forme de texte](https://css-tricks.com/text-effects-css-little-contenteditable-trick/)
+
 ### MISC
 * [CORS](https://medium.com/statuscode/cors-a-guided-tour-4e72230a8739#.49iu3i842)
