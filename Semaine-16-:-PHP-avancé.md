@@ -47,6 +47,10 @@ For example, 1997 is not a leap year, but 1996 is. 1900 is not a leap year, but 
 ### Randori (PHP) : Correct anagram
 Given "listen" and a list of candidates like "enlists" "google" "inlets" "banana" the program should return a list containing "inlets".
 
+### Exercice
+* A part les rappels, uploadez tous les exercices sur Heroku. 
+* Dorénavant, le lien vers Heroku devra accompagner le lien github pour chaque rendu d'exo PHP.
+
 ## Vendredi
 ### Présentations
 * Jérôme : UX/UI
