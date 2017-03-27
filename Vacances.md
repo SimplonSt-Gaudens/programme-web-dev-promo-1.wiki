@@ -1,0 +1,9 @@
+# Objectif   
+* Pour ceux qui auraient peur de s'ennuyer pendant les vacances ou qui voudraient se remettre à niveau sur certains points. 
+* Tous les exercices proposés ici sont évidemment optionnels. C'est les vacances, il faut se reposer.
+* Pour ceux qui sont motivés, choisissez les exos qui vous intéressent. Si besoin, je les corrigerai.
+
+# Programme
+* [Toujours des soucis avec Express?](https://github.com/azat-co/expressworks)
+* [Entraînements quotidiens](https://enkipro.com)
+* [Des tutos à foison](https://www.sololearn.com/)
