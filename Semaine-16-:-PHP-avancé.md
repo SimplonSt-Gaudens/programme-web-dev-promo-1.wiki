@@ -65,6 +65,7 @@ Given "listen" and a list of candidates like "enlists" "google" "inlets" "banana
 
 ### HTML/CSS
 * [Mise en forme de texte](https://css-tricks.com/text-effects-css-little-contenteditable-trick/)
+* [Les joies du CSS](https://medium.com/@isaaclyman/8-css-gotchas-to-start-your-morning-off-right-c5daade0731d)
 
 ### Design
 [Considerations on UX design](https://blog.prototypr.io/never-just-design-pretty-little-apps-55580b0d83b2#.gyzvjxuv0)
@@ -75,3 +76,4 @@ Given "listen" and a list of candidates like "enlists" "google" "inlets" "banana
 * [Obsolescence programmée](http://recraigslist.com/2015/10/they-used-to-last-50-years)
 * [Devenir un meilleur dev](http://jlongster.com/How-I-Became-Better-Programmer)
 * [Apprendre les maths](http://immersivemath.com/ila/learnmore.html)
+* [Tout est possible](https://medium.freecodecamp.com/how-i-got-a-second-degree-and-earned-5-developer-certifications-in-just-one-year-while-working-and-2b902ee291ab)
