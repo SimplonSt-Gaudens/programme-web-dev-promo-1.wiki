@@ -16,7 +16,7 @@ Chaque lettre ne peut être utilisée qu'une seule fois dans ce mot.
 
 ## Jeudi
 ### Randori (PHP) : Des chiffres et des lettres (2nde partie)
-A partir d'une liste de 6 nombres fournie en entrée, les combiner (+, -, x, /) pour s'approcher le plus possible du nombre fourni en second argument en entrée.
+A partir d'une liste de 6 nombres fournie en entrée, les combiner (+, -, x, /) pour s'approcher le plus possible du nombre fourni en second argument en entrée.    
 Bonus : si le compte est bon, le faire avec le moins d'opérations possibles.
 
 
