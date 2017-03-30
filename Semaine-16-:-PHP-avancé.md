@@ -13,7 +13,7 @@ Bonus : on va commencer à mettre de plus en plus de bouts d'anglais dans le pro
 
 ### Exercices pour la semaine
 * https://github.com/SimplonTlse02/php-crunching
-* https://github.com/SimplonTlse02/php-templating
+* https://github.com/SimplonSt-Gaudens/php-templating
 * https://github.com/simplonco/php-send-mail-form
 
 ### Liens
