@@ -16,6 +16,8 @@ ___
 * [Semaine 13 & 14 : projets pédagogiques](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaines-13-&-14-:-projets-p%C3%A9dagogiques)
 * [Semaine 15 : PHP](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-15-:-PHP)
 * [Semaine 16 : PHP avancé](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-16-:-PHP-avanc%C3%A9)
+* [Semaine 17](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-17-:-en-attendant-les-vacances)
+* [Vacances](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Vacances)
 
 
 
