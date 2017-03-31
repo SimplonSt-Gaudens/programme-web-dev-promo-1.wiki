@@ -35,3 +35,7 @@ Bonus : si le compte est bon, le faire avec le moins d'opérations possibles.
 ### MISC 
 * [Repenser le web](https://design.google.com/articles/digital-natives/)
 * [Devenir UX Designer après 40 ans](https://uxplanet.org/how-to-become-a-ux-designer-at-40-with-no-previous-digital-or-design-experience-5c96af46b73c)
+* [UX avant tout](https://blog.prototypr.io/never-just-design-pretty-little-apps-55580b0d83b2)
+* [Dribbble](https://dribbble.com/)
+* [L'exemple du sachet de sucre](https://medium.muz.li/a-design-lesson-from-a-sugar-stick-9ef86f756412)
+* [Des articles sur l'UX](http://www.uxbooth.com/)
