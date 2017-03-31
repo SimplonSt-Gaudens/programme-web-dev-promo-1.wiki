@@ -32,6 +32,13 @@ Bonus : si le compte est bon, le faire avec le moins d'opérations possibles.
 ## Liens 
 ### HTML/CSS
 * [Grid en CSS](https://alistapart.com/article/practical-grid)
+
+### Js
+* [Async programming][https://hackernoon.com/6-reasons-why-javascripts-async-await-blows-promises-away-tutorial-c7ec10518dd9)
+* [Manipulation de DOM en VanillaJs](https://www.sitepoint.com/dom-manipulation-vanilla-javascript-no-jquery)
+* [Comparaison HelloWorld en CLI](https://medium.com/dailyjs/javascript-framework-battle-hello-world-in-each-cli-cfdba8bf5e4b)
+* [Coder un jeu multi](https://techblog.badoo.com/blog/2017/03/23/webRTC-making-a-peer-to-peer-game-using-javascript)
+
 ### MISC 
 * [Repenser le web](https://design.google.com/articles/digital-natives/)
 * [Devenir UX Designer après 40 ans](https://uxplanet.org/how-to-become-a-ux-designer-at-40-with-no-previous-digital-or-design-experience-5c96af46b73c)
