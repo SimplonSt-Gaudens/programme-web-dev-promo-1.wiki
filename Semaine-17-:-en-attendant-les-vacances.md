@@ -27,7 +27,7 @@ Bonus : si le compte est bon, le faire avec le moins d'opérations possibles.
 
 ## Vendredi
 ### Présentations
-
+* Thibault : SQL/MySQL/NoSQL
 
 ## Liens 
 ### HTML/CSS
