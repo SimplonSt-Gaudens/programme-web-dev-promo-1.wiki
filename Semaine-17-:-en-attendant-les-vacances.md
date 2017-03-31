@@ -30,6 +30,8 @@ Bonus : si le compte est bon, le faire avec le moins d'opérations possibles.
 
 
 ## Liens 
+### HTML/CSS
+* [Grid en CSS](https://alistapart.com/article/practical-grid)
 ### MISC 
 * [Repenser le web](https://design.google.com/articles/digital-natives/)
 * [Devenir UX Designer après 40 ans](https://uxplanet.org/how-to-become-a-ux-designer-at-40-with-no-previous-digital-or-design-experience-5c96af46b73c)
