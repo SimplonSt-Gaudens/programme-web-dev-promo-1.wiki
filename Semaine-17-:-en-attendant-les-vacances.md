@@ -46,3 +46,5 @@ Bonus : si le compte est bon, le faire avec le moins d'opérations possibles.
 * [Dribbble](https://dribbble.com/)
 * [L'exemple du sachet de sucre](https://medium.muz.li/a-design-lesson-from-a-sugar-stick-9ef86f756412)
 * [Des articles sur l'UX](http://www.uxbooth.com/)
+* [Vous vous demandez à quel point votre ordi est rapide?](http://computers-are-fast.github.io/)
+* [Cross-scripting for dummies](https://hackernoon.com/cross-site-scripting-for-dummies-be30f76fad09)
