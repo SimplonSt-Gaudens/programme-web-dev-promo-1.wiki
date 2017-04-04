@@ -50,6 +50,7 @@ Bonus : si le compte est bon, le faire avec le moins d'opérations possibles.
 
 ### Dev
 * [Web Starter Kit google](https://github.com/google/web-starter-kit)
+* [Web server pour Chrome](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb)
 
 ### MISC 
 * [Repenser le web](https://design.google.com/articles/digital-natives/)
