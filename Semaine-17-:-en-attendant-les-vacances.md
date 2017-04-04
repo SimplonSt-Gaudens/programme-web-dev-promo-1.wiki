@@ -32,6 +32,7 @@ Bonus : si le compte est bon, le faire avec le moins d'opérations possibles.
 ## Liens 
 ### HTML/CSS
 * [Grid en CSS](https://alistapart.com/article/practical-grid)
+* [Template admin pour Bootstrap](https://almsaeedstudio.com/)
 
 ### Js
 * [Async programming](https://hackernoon.com/6-reasons-why-javascripts-async-await-blows-promises-away-tutorial-c7ec10518dd9)
@@ -46,6 +47,9 @@ Bonus : si le compte est bon, le faire avec le moins d'opérations possibles.
 * [L'exemple du sachet de sucre](https://medium.muz.li/a-design-lesson-from-a-sugar-stick-9ef86f756412)
 * [Des articles sur l'UX](http://www.uxbooth.com/)
 * [UX : Search for Wine](https://medium.com/@casper.sermsuksan/ux-study-the-search-for-wine-492be5bb3b77)
+
+### Dev
+* [Web Starter Kit google](https://github.com/google/web-starter-kit)
 
 ### MISC 
 * [Repenser le web](https://design.google.com/articles/digital-natives/)
