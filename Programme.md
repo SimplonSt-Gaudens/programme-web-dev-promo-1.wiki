@@ -18,6 +18,7 @@ ___
 * [Semaine 16 : PHP avancé](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-16-:-PHP-avanc%C3%A9)
 * [Semaine 17](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-17-:-en-attendant-les-vacances)
 * [Vacances](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Vacances)
+* [Semaine 18 : PHP/MySQL](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-18---PHP-SQL)
 
 
 
