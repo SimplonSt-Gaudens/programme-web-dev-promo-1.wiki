@@ -37,9 +37,15 @@ Attention, impossible de revenir en arrière une fois la requête SQL lancée et
 * SQL : Structured Query Language  
 * POD : PHP Data Objects 
 * CRUD : Create Read Update Delete
+* RTFM : ...
 
 ### Exercice
 * [Les joies du CRUD - partie 1](https://github.com/simplonco/php-exercises-crud1)
+
+### Ressources
+* [OC](https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql)
+* Codecademy et SoloLearn vous proposent de bons tutos, comme d'habitude.
+* [Les requêtes SQL](https://www.syncfusion.com/resources/techportal/details/ebooks/SQL_Queries_Succinctly)
 
 ## Mardi
 ### Kata (PHP) : 
