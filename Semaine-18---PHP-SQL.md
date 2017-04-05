@@ -24,7 +24,7 @@ Pour que ce ne soit pas trop le bordel, chaque ligne a une clé qui permet de re
 Pour manipuler une base de données, on utilise un langage spécifique : SQL ou l'un de ses dérivés.   
 Il en existe d'autres mais ce sont les plus utilisés.  
 
-Attention, le ctrl-Z ne fonctionne pas avec SQL et vous risquez de souvent vous planter au début.
+Attention, impossible de revenir en arrière une fois la requête SQL lancée et vous risquez de souvent vous planter au début.
 
 
 ![Oups](https://media.giphy.com/media/A0FGCbbooHe1y/giphy.gif)
