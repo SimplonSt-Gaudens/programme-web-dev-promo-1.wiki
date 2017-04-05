@@ -33,8 +33,13 @@ Attention, impossible de revenir en arrière une fois la requête SQL lancée et
 * [On commence avec un petit tuto](https://github.com/simplonco/php-training/blob/master/courses/Tutoriel%20MySQL%20-%20Introduction.pdf)
 * [Et on continue en ajoutant PHP et les jointures](https://github.com/simplonco/php-pdo-training/blob/master/courses/Tutoriel%20MySQL%20II%20-%20PDO.pdf)
 
+#### Petit lexique
+* SQL : Structured Query Language  
+* POD : PHP Data Objects 
+* CRUD : Create Read Update Delete
+
 ### Exercice
-* [Les randonnées à la Réunion](https://github.com/simplonco/php-exercises-crud1)
+* [Les joies du CRUD - partie 1](https://github.com/simplonco/php-exercises-crud1)
 
 ## Mardi
 ### Kata (PHP) : 
