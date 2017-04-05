@@ -48,4 +48,5 @@ Attention, impossible de revenir en arrière une fois la requête SQL lancée et
 * [Les requêtes SQL](https://www.syncfusion.com/resources/techportal/details/ebooks/SQL_Queries_Succinctly)
 
 ## Mardi
-### Kata (PHP) : 
+### Kata (PHP) : Raindrops   
+[C'est parti!](https://github.com/simplonco/php-raindrops)
