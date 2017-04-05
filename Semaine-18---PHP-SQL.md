@@ -50,3 +50,6 @@ Attention, impossible de revenir en arrière une fois la requête SQL lancée et
 ## Mardi
 ### Kata (PHP) : Raindrops   
 [C'est parti!](https://github.com/simplonco/php-raindrops)
+
+### Exercice  
+* [Les randonnées à la Réunion](https://github.com/simplonco/php-training-mysql)
