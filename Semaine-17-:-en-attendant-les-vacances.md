@@ -12,7 +12,6 @@ A partir d'une liste de lettres fournies en input, déterminez le mot le plus lo
 Chaque lettre ne peut être utilisée qu'une seule fois dans ce mot.  
 **Exemples**  
 * ABCDEFGHIJ => FICHAGE
-* SBSFNNEAE => BENNASSE
 
 ## Mercredi
 ### Révisions
