@@ -29,12 +29,16 @@ Determine if a sentence is a pangram. A pangram (Greek: παν γράμμα, pan
 ### HTML/CSS
 * [Grid en CSS](https://alistapart.com/article/practical-grid)
 * [Template admin pour Bootstrap](https://almsaeedstudio.com/)
+* [CSS pour faire du RPG](http://nagoshiashumari.github.io/Rpg-Awesome/)
 
 ### Js
 * [Async programming](https://hackernoon.com/6-reasons-why-javascripts-async-await-blows-promises-away-tutorial-c7ec10518dd9)
 * [Manipulation de DOM en VanillaJs](https://www.sitepoint.com/dom-manipulation-vanilla-javascript-no-jquery)
 * [Comparaison HelloWorld en CLI](https://medium.com/dailyjs/javascript-framework-battle-hello-world-in-each-cli-cfdba8bf5e4b)
 * [Coder un jeu multi](https://techblog.badoo.com/blog/2017/03/23/webRTC-making-a-peer-to-peer-game-using-javascript)
+
+### PHP
+* [PHP the right way](http://www.phptherightway.com/)
 
 ### UX  
 * [Devenir UX Designer après 40 ans](https://uxplanet.org/how-to-become-a-ux-designer-at-40-with-no-previous-digital-or-design-experience-5c96af46b73c)
