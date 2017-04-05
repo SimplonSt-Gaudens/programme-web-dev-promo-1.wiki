@@ -10,7 +10,9 @@
 ### Bases de données et SQL   
 Jusque-là, pour stocker des données, vous utilisiez JSON, XML et localstorage.   
 Voici enfin un outil vraiment fait pour ça : les bases de données!   
-![Waoh](https://media.giphy.com/media/NSOvBQd5CBZxS/giphy.gif)
+   
+![Waoh](https://media.giphy.com/media/NSOvBQd5CBZxS/giphy.gif)  
+  
 En résumé, une base de données est généralement propre à une application.
 Dedans, vous trouverez des tables.  
 Chaque table correspond grosso-modo à un type d'objet.  
@@ -29,6 +31,7 @@ Attention, le ctrl-Z ne fonctionne pas avec SQL et vous risquez de souvent vous 
 
 
 [On commence avec un petit tuto](https://github.com/simplonco/php-training/blob/master/courses/Tutoriel%20MySQL%20-%20Introduction.pdf)
+[Et on continue en ajoutant PHP et les jointures](https://github.com/simplonco/php-pdo-training/blob/master/courses/Tutoriel%20MySQL%20II%20-%20PDO.pdf)
 
 
 ## Mardi
