@@ -6,6 +6,10 @@
 
 ## Lundi 
 ### Choisir les présentations de vendredi
+* MongoDB : 
+* e-marketing :  
+* spiritJs :  
+* Taiga : 
 
 ### Bases de données et SQL   
 Jusque-là, pour stocker des données, vous utilisiez JSON, XML et localstorage.   
@@ -46,6 +50,8 @@ Attention, impossible de revenir en arrière une fois la requête SQL lancée et
 * [OC](https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql)
 * Codecademy et SoloLearn vous proposent de bons tutos, comme d'habitude.
 * [Les requêtes SQL](https://www.syncfusion.com/resources/techportal/details/ebooks/SQL_Queries_Succinctly)
+* [Installer PHPMyAdmin](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-16-04)
+* [Encore un peu d'install sous Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-the-llmp-stack-linux-lighttpd-mysql-and-php-on-ubuntu-12-04)
 
 ## Mardi
 ### Kata (PHP) : Raindrops   
@@ -53,3 +59,14 @@ Attention, impossible de revenir en arrière une fois la requête SQL lancée et
 
 ### Exercice  
 * [Les randonnées à la Réunion](https://github.com/simplonco/php-training-mysql)
+
+## Mercredi
+### Révisions
+### Exercice 
+* [Authentification](https://github.com/simplonco/php-challenge-auth)
+
+## Jeudi 
+### Randori (PHP) : 
+
+## Vendredi
+### Présentations
