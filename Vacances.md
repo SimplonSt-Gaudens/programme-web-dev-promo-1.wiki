@@ -5,6 +5,7 @@
 
 # Programme
 * [Toujours des soucis avec Express?](https://github.com/azat-co/expressworks)
+* [Mode d'emploi bash](https://github.com/Idnan/bash-guide)
 * [Entraînements quotidiens](https://enkipro.com)
 * [Des tutos à foison](https://www.sololearn.com/)
 * [Apprendre Node.Js](https://github.com/workshopper/learnyounode)
