@@ -18,11 +18,8 @@ Chaque lettre ne peut être utilisée qu'une seule fois dans ce mot.
 ### Révisions
 
 ## Jeudi
-### Randori (PHP) : Des chiffres et des lettres (2nde partie)
-A partir d'une liste de 6 nombres fournie en entrée, les combiner (+, -, x, /) pour s'approcher le plus possible du nombre fourni en second argument en entrée. Chaque nombre ne doit servir qu'une fois au maximum.   
-Bonus : si le compte est bon, le faire avec le moins d'opérations possibles.  
-**Exemple**   
-100 2 75 3 1 10, 888 => 75 - 1 = 74, 10 + 2 = 12, 74 x 12 = 888
+### Pangram (PHP)
+Determine if a sentence is a pangram. A pangram (Greek: παν γράμμα, pan gramma, "every letter") is a sentence using every letter of the alphabet at least once. The best known English pangram is "The quick brown fox jumps over the lazy dog."
 
 
 ## Vendredi
