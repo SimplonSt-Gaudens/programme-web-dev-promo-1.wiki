@@ -52,6 +52,7 @@ Determine if a sentence is a pangram. A pangram (Greek: παν γράμμα, pan
 * [Des articles sur l'UX](http://www.uxbooth.com/)
 * [UX : Search for Wine](https://medium.com/@casper.sermsuksan/ux-study-the-search-for-wine-492be5bb3b77)
 * [Motion design](https://medium.com/@ux_in_motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc)
+* [Design psychology](https://blogs.adobe.com/creativecloud/discipline-or-tool-the-study-of-design-psychology-in-ux/)
 
 ### Dev
 * [Web Starter Kit google](https://github.com/google/web-starter-kit)
