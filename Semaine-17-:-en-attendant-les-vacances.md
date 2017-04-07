@@ -40,7 +40,7 @@ Determine if a sentence is a pangram. A pangram (Greek: παν γράμμα, pan
 * [Coder un jeu multi](https://techblog.badoo.com/blog/2017/03/23/webRTC-making-a-peer-to-peer-game-using-javascript)
 
 ### PHP
-*** [PHP the right way](http://www.phptherightway.com/)**
+* **[PHP the right way](http://www.phptherightway.com/)**
 
 ### UX  
 * [Devenir UX Designer après 40 ans](https://uxplanet.org/how-to-become-a-ux-designer-at-40-with-no-previous-digital-or-design-experience-5c96af46b73c)
