@@ -14,4 +14,4 @@
 * [Faites des katas](https://www.codewars.com)
 * [Entraînez-vous pour la rentrée](https://www.codingame.com/home)
 
-# Et surtout : Bossez sur votre CV/portfolio
+# Et surtout : bossez sur votre CV/portfolio
