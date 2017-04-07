@@ -59,9 +59,21 @@ Determine if a sentence is a pangram. A pangram (Greek: παν γράμμα, pan
 * [Web server pour Chrome](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb)
 * [Code coverage with Chrome Dev Tools](https://blog.logrocket.com/using-the-chrome-devtools-new-code-coverage-feature-ca96c3dddcaf)
 
+### Insertion pro
+* [Quel statut pour un freelance?](https://www.2iportage.com/blog/2016-09-14/quel-statut-pour-un-freelance)
+* [Combien facturer en tant que freelance?](https://www.2iportage.com/blog/2017-03-29/tjm-comment-calculer-son-tarif-de-freelance)
+* [Optimiser son CV pour les robots](https://www.challenges.fr/emploi/carriere/cv-comment-se-faire-recruter-par-les-robots_462123)
+* [Recrutement dans le digital](https://www.hellowork.io/)
+* [Métiers du numérique](http://piwee.net/1-metiers-web-infographie-240317/)
+* [Référentiel des métiers du jeu vidéo](http://piwee.net/1-metiers-web-infographie-240317/)
+* [Référentiel des métiers du jeu vidéo](http://www.snjv.org/metiers-et-remuneration/)
+* [Proportion de femmes dans les SSII](http://www.journaldunet.com/solutions/reseau-social-d-entreprise/1192248-la-part-des-femmes-chez-les-ssii/)
+* [Baromètre des métiers du numérique](https://metiers.wp.imt.fr/2017/03/02/9e-barometre-des-metiers-du-numerique-une-embellie-economique-qui-se-confirme-la-guerre-des-talents-est-relancee/)
+
 ### MISC 
 * [Repenser le web](https://design.google.com/articles/digital-natives/)
 * [Vous vous demandez à quel point votre ordi est rapide?](http://computers-are-fast.github.io/)
 * [Cross-scripting for dummies](https://hackernoon.com/cross-site-scripting-for-dummies-be30f76fad09)
 * [L'éthique ou le loyer?](https://deardesignstudent.com/ethics-and-paying-rent-86e972ce9015)
 * [UX on the cheap](https://medium.freecodecamp.com/no-budget-no-excuse-ux-on-the-cheap-part-2-lets-get-building-6ddbb23f46cc)
+* [Repenser Toulouse](http://lacantine-toulouse.org/7718/civic-tech-la-democratie-dans-la-ville)
