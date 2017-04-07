@@ -32,6 +32,7 @@ Determine if a sentence is a pangram. A pangram (Greek: παν γράμμα, pan
 * [CSS pour faire du RPG](http://nagoshiashumari.github.io/Rpg-Awesome/)
 * [Interface pour faire du SASS, LESS et autres](http://koala-app.com/)
 * [Grid/Flexbox](https://css-tricks.com/css-grid-replace-flexbox/)
+* [Pure CSS](https://purecss.io/start/)
 
 ### Js
 * [Async programming](https://hackernoon.com/6-reasons-why-javascripts-async-await-blows-promises-away-tutorial-c7ec10518dd9)
