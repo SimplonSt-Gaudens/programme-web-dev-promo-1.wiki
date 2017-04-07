@@ -51,6 +51,7 @@ Determine if a sentence is a pangram. A pangram (Greek: παν γράμμα, pan
 * [L'exemple du sachet de sucre](https://medium.muz.li/a-design-lesson-from-a-sugar-stick-9ef86f756412)
 * [Des articles sur l'UX](http://www.uxbooth.com/)
 * [UX : Search for Wine](https://medium.com/@casper.sermsuksan/ux-study-the-search-for-wine-492be5bb3b77)
+* [Motion design](https://medium.com/@ux_in_motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc)
 
 ### Dev
 * [Web Starter Kit google](https://github.com/google/web-starter-kit)
