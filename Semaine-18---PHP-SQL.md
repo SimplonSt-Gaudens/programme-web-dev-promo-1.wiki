@@ -6,10 +6,6 @@
 
 ## Lundi 
 ### Choisir les présentations de vendredi
-* MongoDB : 
-* e-marketing :  
-* spiritJs :  
-* Taiga : 
 
 ### Bases de données et SQL   
 Jusque-là, pour stocker des données, vous utilisiez JSON, XML et localstorage.   
