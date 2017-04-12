@@ -89,3 +89,6 @@ Hence the difference between the square of the sum of the first ten natural numb
 ### Design
 
 ### MISC
+* [Turing Award](https://news.mit.edu/2017/tim-berners-lee-wins-turing-award-0404)
+* [Freelance copywriter](http://getcoleman.com/)
+* [COnfig Git](https://blog.scottnonnenberg.com/better-git-configuration)
