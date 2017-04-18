@@ -91,6 +91,9 @@ Cyril : taiga
 * [Le mode facile pour PHP/SQL](https://idiorm.readthedocs.io/en/latest/querying.html)
 * [Gérez plus facilement les dates avec Carbon](http://carbon.nesbot.com/)
 
+### SQL
+* [Un Fiddle pour SQL](https://www.db-fiddle.com)
+
 ### Javascript
 * [Une IA imbattable au TicTacToe](https://medium.freecodecamp.com/how-to-make-your-tic-tac-toe-game-unbeatable-by-using-the-minimax-algorithm-9d690bad4b37)
 * [Développer une IA pour jouer aux échecs](https://medium.freecodecamp.com/simple-chess-ai-step-by-step-1d55a9266977)
@@ -120,3 +123,5 @@ Cyril : taiga
 * [Les créatifs doivent apprendre à coder](http://www.nrj.fr/active/reussir-formation/pourquoi-les-creatifs-doivent-ils-apprendre-a-coder-31267642)
 * [Love in the time of cryptography](https://backchannel.com/love-in-the-time-of-cryptography-dd3a74193ffb)
 * [Pointing and calling](http://www.atlasobscura.com/articles/pointing-and-calling-japan-trains)
+* [Fun at the Unix terminal](http://blog.regehr.org/archives/1483)
+* [Education of a developper](https://hackernoon.com/education-of-a-programmer-aaecf2d35312)
