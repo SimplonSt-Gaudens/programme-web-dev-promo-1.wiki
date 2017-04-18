@@ -94,6 +94,7 @@ Cyril : taiga
 * [Trouver un bug avec Git](https://dev.to/gonedark/using-git-bisect)
 
 ### Design
+### [Lessons from a UX Designer](https://medium.com/@hemeon/70ish-life-and-business-lessons-for-designers-9d8c5b9e3476)
 
 ### MISC
 * [Turing Award](https://news.mit.edu/2017/tim-berners-lee-wins-turing-award-0404)
