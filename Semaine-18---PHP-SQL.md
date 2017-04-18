@@ -94,6 +94,7 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [Packagist](https://packagist.org/)
 * [Le mode facile pour PHP/SQL](https://idiorm.readthedocs.io/en/latest/querying.html)
 * [Gérez plus facilement les dates avec Carbon](http://carbon.nesbot.com/)
+* [PHP Code Examples](http://hotexamples.com/)
 
 ### SQL
 * [Un Fiddle pour SQL](https://www.db-fiddle.com)
@@ -102,6 +103,7 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [Quelle requête faire?](http://www.webanalytix.fr/quelle-requete-sql-faire/)
 * [SQL Workbench](https://www.mysql.com/products/workbench/)
 * [Developper tips](https://scene-si.org/2017/04/10/mysql-tips-for-developers)
+* [Si PHPAdmin vous embête](http://stackoverflow.com/questions/37879448/mysql-fails-on-mysql-error-1524-hy000-plugin-auth-socket-is-not-loaded)
 
 ### Javascript
 * [Une IA imbattable au TicTacToe](https://medium.freecodecamp.com/how-to-make-your-tic-tac-toe-game-unbeatable-by-using-the-minimax-algorithm-9d690bad4b37)
