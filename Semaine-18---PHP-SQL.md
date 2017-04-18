@@ -4,7 +4,10 @@
 * Découvrir les bases de données
 * Faire fonctionner les deux ensemble
 
-## Lundi 
+## Mardi
+### Kata (PHP) : Raindrops   
+[C'est parti!](https://github.com/simplonco/php-raindrops)
+
 ### Choisir les présentations de vendredi
 
 ### Bases de données et SQL   
@@ -17,7 +20,7 @@ En résumé, une base de données est généralement propre à une application.
 Dedans, vous trouverez des tables.  
 Chaque table correspond grosso-modo à un type d'objet.  
 Dans chaque table vous trouverez 
-* des colonnes qui correspondent chacune à une proriété de cet objet.
+* des colonnes qui correspondent chacune à une propriété de cet objet.
 * des lignes qui correspondent chacune à un objet.  
 
 Pour que ce ne soit pas trop le bordel, chaque ligne a une clé qui permet de retrouver facilement un objet. 
@@ -49,13 +52,6 @@ Attention, impossible de revenir en arrière une fois la requête SQL lancée et
 * [Installer PHPMyAdmin](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-16-04)
 * [Encore un peu d'install sous Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-the-llmp-stack-linux-lighttpd-mysql-and-php-on-ubuntu-12-04)
 
-## Mardi
-### Kata (PHP) : Raindrops   
-[C'est parti!](https://github.com/simplonco/php-raindrops)
-
-### Exercice  
-* [Les randonnées à la Réunion](https://github.com/simplonco/php-training-mysql)
-
 ## Mercredi
 ### Révisions
 ### Exercice 
@@ -76,7 +72,10 @@ The sum of the squares of the first ten natural numbers is:
 
 Hence the difference between the square of the sum of the first ten natural numbers and the sum of the squares is 2640:    
 
-3025 - 385 = 2640    
+3025 - 385 = 2640   
+
+### Exercice  
+* [Les randonnées à la Réunion](https://github.com/simplonco/php-training-mysql) 
 
 ## Vendredi
 ### Présentations
@@ -91,4 +90,4 @@ Hence the difference between the square of the sum of the first ten natural numb
 ### MISC
 * [Turing Award](https://news.mit.edu/2017/tim-berners-lee-wins-turing-award-0404)
 * [Freelance copywriter](http://getcoleman.com/)
-* [COnfig Git](https://blog.scottnonnenberg.com/better-git-configuration)
+* [Config Git](https://blog.scottnonnenberg.com/better-git-configuration)
