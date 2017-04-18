@@ -84,7 +84,11 @@ Hence the difference between the square of the sum of the first ten natural numb
 * Lesly : aurelia
 * Cyril : taiga
 
-## Liens 
+## Liens
+### CV
+* [Construire son CV en ligne](https://resume-builder.qwilr.com/)
+* [Un autre](https://sumry.me/home) 
+
 ### PHP
 * [Composer](https://getcomposer.org/)
 * [Packagist](https://packagist.org/)
@@ -103,6 +107,7 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [Une IA imbattable au TicTacToe](https://medium.freecodecamp.com/how-to-make-your-tic-tac-toe-game-unbeatable-by-using-the-minimax-algorithm-9d690bad4b37)
 * [Développer une IA pour jouer aux échecs](https://medium.freecodecamp.com/simple-chess-ai-step-by-step-1d55a9266977)
 * [Un nouveau tuto très complet pour Phaser](https://hacks.mozilla.org/2017/04/html5-games-workshop-make-a-platformer-game-with-javascript)
+* [Twitter Lite](https://blog.twitter.com/2017/introducing-twitter-lite)
 
 ### HTML/CSS
 * [Foundation Building Blocks](http://zurb.com/article/1469/foundation-building-blocks-over-100-compo)
@@ -124,6 +129,7 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [Scaling is useless](https://jacquesmattheij.com/does-it-scale-who-cares)
 
 ### MISC
+* [Tout ce qu'il faut pour travailler](http://remotestash.co/)
 * [Turing Award](https://news.mit.edu/2017/tim-berners-lee-wins-turing-award-0404)
 * [Freelance copywriter](http://getcoleman.com/)
 * [Speak the right language](https://latenightcoding.co/the-right-language/)
@@ -134,3 +140,6 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [Education of a developper](https://hackernoon.com/education-of-a-programmer-aaecf2d35312)
 * [Reddit's April Fool](https://redditblog.com/2017/04/13/how-we-built-rplace)
 * [La vie sans internet](http://www.theminimalists.com/internet)
+* [Un script pour archiver son history bash](https://undertitled.com/2017/04/12/historian-because-please-stop-deleting-my-bash-history.html)
+* [Travailler 80h par semaine, un mythe bien connu](http://brianknapp.me/programmer-60-80-hour-weeks/)
+* [Un gros client peut mettre votre startup en danger](http://www.howardlove.com/dancing-elephants-dangerous/)
