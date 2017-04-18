@@ -121,6 +121,7 @@ Hence the difference between the square of the sum of the first ten natural numb
 ### MISC DEV
 * [Free eBooks](http://www.allitebooks.com/)
 * [Headless chrome is coming](https://www.chromestatus.com/features/5678767817097216)
+* [Scaling is useless](https://jacquesmattheij.com/does-it-scale-who-cares)
 
 ### MISC
 * [Turing Award](https://news.mit.edu/2017/tim-berners-lee-wins-turing-award-0404)
@@ -132,3 +133,4 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [Fun at the Unix terminal](http://blog.regehr.org/archives/1483)
 * [Education of a developper](https://hackernoon.com/education-of-a-programmer-aaecf2d35312)
 * [Reddit's April Fool](https://redditblog.com/2017/04/13/how-we-built-rplace)
+* [La vie sans internet](http://www.theminimalists.com/internet)
