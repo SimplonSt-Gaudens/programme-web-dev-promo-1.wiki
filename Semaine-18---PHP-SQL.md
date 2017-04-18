@@ -79,15 +79,22 @@ Hence the difference between the square of the sum of the first ten natural numb
 
 ## Vendredi
 ### Présentations
+Crypto-monnaie : Jef
+Aymeric : Phpunit 
+Lesly : aurelia
+Cyril : taiga
 
 ## Liens 
 ### Javascript
 
 ### HTML/CSS
 
+### Git
+* [Config Git](https://blog.scottnonnenberg.com/better-git-configuration)
+* [Trouver un bug avec Git](https://dev.to/gonedark/using-git-bisect)
+
 ### Design
 
 ### MISC
 * [Turing Award](https://news.mit.edu/2017/tim-berners-lee-wins-turing-award-0404)
 * [Freelance copywriter](http://getcoleman.com/)
-* [Config Git](https://blog.scottnonnenberg.com/better-git-configuration)
