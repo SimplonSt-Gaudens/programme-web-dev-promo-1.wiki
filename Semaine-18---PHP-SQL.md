@@ -93,6 +93,7 @@ Hence the difference between the square of the sum of the first ten natural numb
 
 ### SQL
 * [Un Fiddle pour SQL](https://www.db-fiddle.com)
+* [Le git des patterns et modèles de BDD](http://dbpatterns.com/)
 
 ### Javascript
 * [Une IA imbattable au TicTacToe](https://medium.freecodecamp.com/how-to-make-your-tic-tac-toe-game-unbeatable-by-using-the-minimax-algorithm-9d690bad4b37)
