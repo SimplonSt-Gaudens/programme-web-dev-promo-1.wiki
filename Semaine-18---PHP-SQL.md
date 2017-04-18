@@ -88,6 +88,7 @@ Hence the difference between the square of the sum of the first ten natural numb
 ### CV
 * [Construire son CV en ligne](https://resume-builder.qwilr.com/)
 * [Un autre](https://sumry.me/home) 
+* [Trouver des professionnels dans un domaine précis](https://www.myjobglasses.com)
 
 ### PHP
 * [Composer](https://getcomposer.org/)
@@ -110,6 +111,8 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [Développer une IA pour jouer aux échecs](https://medium.freecodecamp.com/simple-chess-ai-step-by-step-1d55a9266977)
 * [Un nouveau tuto très complet pour Phaser](https://hacks.mozilla.org/2017/04/html5-games-workshop-make-a-platformer-game-with-javascript)
 * [Twitter Lite](https://blog.twitter.com/2017/introducing-twitter-lite)
+* [Prettier code formatter](http://jlongster.com/prettier-1.0)
+* [GraphQL](https://medium.freecodecamp.com/so-whats-this-graphql-thing-i-keep-hearing-about-baf4d36c20cf)
 
 ### HTML/CSS
 * [Foundation Building Blocks](http://zurb.com/article/1469/foundation-building-blocks-over-100-compo)
