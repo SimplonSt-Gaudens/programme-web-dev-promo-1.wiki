@@ -85,17 +85,38 @@ Lesly : aurelia
 Cyril : taiga
 
 ## Liens 
+### PHP
+* [Composer](https://getcomposer.org/)
+* [Packagist](https://packagist.org/)
+* [Le mode facile pour PHP/SQL](https://idiorm.readthedocs.io/en/latest/querying.html)
+* [Gérez plus facilement les dates avec Carbon](http://carbon.nesbot.com/)
+
 ### Javascript
+* [Une IA imbattable au TicTacToe](https://medium.freecodecamp.com/how-to-make-your-tic-tac-toe-game-unbeatable-by-using-the-minimax-algorithm-9d690bad4b37)
+* [Développer une IA pour jouer aux échecs](https://medium.freecodecamp.com/simple-chess-ai-step-by-step-1d55a9266977)
+* [Un nouveau tuto très complet pour Phaser](https://hacks.mozilla.org/2017/04/html5-games-workshop-make-a-platformer-game-with-javascript)
 
 ### HTML/CSS
+* [Foundation Building Blocks](http://zurb.com/article/1469/foundation-building-blocks-over-100-compo)
 
 ### Git
 * [Config Git](https://blog.scottnonnenberg.com/better-git-configuration)
 * [Trouver un bug avec Git](https://dev.to/gonedark/using-git-bisect)
 
 ### Design
-### [Lessons from a UX Designer](https://medium.com/@hemeon/70ish-life-and-business-lessons-for-designers-9d8c5b9e3476)
+* [Lessons from a UX Designer](https://medium.com/@hemeon/70ish-life-and-business-lessons-for-designers-9d8c5b9e3476)
+* [Bottom navigation](https://blog.prototypr.io/bottom-navigation-interface-fa4bff52065f)
+* [Accessibility](https://uxdesign.cc/designing-accessible-products-e8aa79b55ebc)
+* [Evolution du design de sites emblématiques](https://medium.com/startup-grind/from-the-internet-archives-the-ancient-design-of-your-favorite-websites-754b345b174b)
+* [Prédictions pour le futur de l'UX Design](http://trydesignlab.com/blog/where-ux-design-5-years-predictions)
+
+### MISC DEV
+* [Free eBooks](http://www.allitebooks.com/)
 
 ### MISC
 * [Turing Award](https://news.mit.edu/2017/tim-berners-lee-wins-turing-award-0404)
 * [Freelance copywriter](http://getcoleman.com/)
+* [Speak the right language](https://latenightcoding.co/the-right-language/)
+* [Les créatifs doivent apprendre à coder](http://www.nrj.fr/active/reussir-formation/pourquoi-les-creatifs-doivent-ils-apprendre-a-coder-31267642)
+* [Love in the time of cryptography](https://backchannel.com/love-in-the-time-of-cryptography-dd3a74193ffb)
+* [Pointing and calling](http://www.atlasobscura.com/articles/pointing-and-calling-japan-trains)
