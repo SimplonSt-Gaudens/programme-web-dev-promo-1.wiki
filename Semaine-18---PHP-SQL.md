@@ -94,6 +94,10 @@ Hence the difference between the square of the sum of the first ten natural numb
 ### SQL
 * [Un Fiddle pour SQL](https://www.db-fiddle.com)
 * [Le git des patterns et modèles de BDD](http://dbpatterns.com/)
+* [Dessiner de jolis modèles facilement](https://www.quickdatabasediagrams.com)
+* [Quelle requête faire?](http://www.webanalytix.fr/quelle-requete-sql-faire/)
+* [SQL Workbench](https://www.mysql.com/products/workbench/)
+* [Developper tips](https://scene-si.org/2017/04/10/mysql-tips-for-developers)
 
 ### Javascript
 * [Une IA imbattable au TicTacToe](https://medium.freecodecamp.com/how-to-make-your-tic-tac-toe-game-unbeatable-by-using-the-minimax-algorithm-9d690bad4b37)
@@ -116,6 +120,7 @@ Hence the difference between the square of the sum of the first ten natural numb
 
 ### MISC DEV
 * [Free eBooks](http://www.allitebooks.com/)
+* [Headless chrome is coming](https://www.chromestatus.com/features/5678767817097216)
 
 ### MISC
 * [Turing Award](https://news.mit.edu/2017/tim-berners-lee-wins-turing-award-0404)
@@ -126,3 +131,4 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [Pointing and calling](http://www.atlasobscura.com/articles/pointing-and-calling-japan-trains)
 * [Fun at the Unix terminal](http://blog.regehr.org/archives/1483)
 * [Education of a developper](https://hackernoon.com/education-of-a-programmer-aaecf2d35312)
+* [Reddit's April Fool](https://redditblog.com/2017/04/13/how-we-built-rplace)
