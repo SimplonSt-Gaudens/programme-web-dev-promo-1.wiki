@@ -19,12 +19,15 @@
 
 ## Mardi
 ### Kata (PHP) 
+[Des maths?!](https://github.com/simplonco/php-largest-series-product)
 
 ## Mercredi
 ### Révisions
 
 ## Jeudi 
-### Randori (PHP)
+### Randori (PHP)  
+Write a program that will convert a trinary number, represented as a string (e.g. '102012'), to its decimal equivalent using first principles.  
+[More info](https://github.com/simplonco/php-trinary)
 
 ## Vendredi
 ### Présentations
