@@ -10,9 +10,14 @@
 ### Programmation orientation objet
 * [This time with PHP](https://github.com/simplonco/php-poo-training/blob/master/courses/Tutoriel%20PHP%20-%20Introduction%20%C3%A0%20la%20POO.pdf)
 * [Classes abstraites et autres joyeusetés](https://github.com/simplonco/php-poo-training/blob/master/courses/Tutoriel%20PHP%20-%20POO%20partie%202.pdf)
+* [Modèle MVC](https://github.com/simplonco/php-training/wiki/MVC---Training)
+
+### Liens
+* [Intro à la POO en PHP](http://creersonsiteweb.net/page-php-programmation-orientee-objet)
 * [Générer du HTML avec PHP](https://github.com/simplonco/php-training/wiki/Activit%C3%A9-POO:-Helpers-Class)
 * [Autoload ou comment charger ses classes PHP](https://www.grafikart.fr/formations/programmation-objet-php/autoload)
-* [Modèle MVC](https://github.com/simplonco/php-training/wiki/MVC---Training)
+* [POO PHP chez OC](https://openclassrooms.com/courses/programmez-en-oriente-objet-en-php/introduction-a-la-poo)
+* [Wikipedia : POO](https://fr.wikipedia.org/wiki/Programmation_orient%C3%A9e_objet)
 
 ### Exercice
 * Reprendre l'exercice des randonnées à la Réunion et le refaire en suivant le modèle MVC. 
@@ -46,6 +51,15 @@ Write a program that will convert a trinary number, represented as a string (e.g
 ### Git
 
 ### Design
+
+### Agile
+* [Agile smells](https://github.com/ericsiber/agile-smells)
+* [Scrum Day 2013](https://github.com/ericsiber/agile-smells/wiki/Scrum-Day-2013)
+* [Agile Tour Toulouse 2013](https://github.com/ericsiber/agile-smells/wiki/Agile-Tour-Toulouse-2013)
+* [Relecture de code](https://fr.slideshare.net/ericsiber/agile-laval-2016-la-relecture-de-code-avant-tout-des-pratiques)
+* [TDD par la pratique](https://docs.google.com/presentation/d/1nVD5DP8Mf1GX_1L1_Ww1RhwkOBRHpb-WNDlPKy5n4kk/pub?slide=id.p)
+* [Personal Kanban depuis les tranchées](https://fr.slideshare.net/ericsiber/personal-kanban-depuis-les-tranches-avec-trello-meetup-trello-france)
+* [Eric Siber](https://eric.siber.fr/)
 
 ### MISC DEV
 
