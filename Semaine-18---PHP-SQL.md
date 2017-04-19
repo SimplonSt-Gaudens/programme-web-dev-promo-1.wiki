@@ -131,6 +131,10 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [Evolution du design de sites emblématiques](https://medium.com/startup-grind/from-the-internet-archives-the-ancient-design-of-your-favorite-websites-754b345b174b)
 * [Prédictions pour le futur de l'UX Design](http://trydesignlab.com/blog/where-ux-design-5-years-predictions)
 * [Complete guide to UX Design process](http://www.dtelepathy.com/blog/design/the-complete-product-design-process)
+* [Consistency](https://uxplanet.org/design-principle-consistency-6b0cf7e7339f)
+* [UI Design Patterns](http://ui-patterns.com/patterns)
+* [Signup/login forms](http://mediatemple.net/blog/tips/interesting-takes-log-sign-forms/)
+* [Test colors](https://material.io/color)
 
 ### MISC DEV
 * [Free eBooks](http://www.allitebooks.com/)
