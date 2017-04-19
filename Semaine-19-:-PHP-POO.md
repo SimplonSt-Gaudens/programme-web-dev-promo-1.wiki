@@ -1,4 +1,4 @@
-# Semaine 18
+# Semaine 19
 ## Objectif
 * Retrouver la programmation objet
 * Appliquer avec PHP
@@ -15,7 +15,7 @@
 * [Modèle MVC](https://github.com/simplonco/php-training/wiki/MVC---Training)
 
 ### Exercice
-* Reprendre l'exercice des randonnées à la réunion et le refaire en suivant le modèle MVC. 
+* Reprendre l'exercice des randonnées à la Réunion et le refaire en suivant le modèle MVC. 
 
 ## Mardi
 ### Kata (PHP) 
