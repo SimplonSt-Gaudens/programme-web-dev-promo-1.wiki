@@ -79,7 +79,7 @@ Hence the difference between the square of the sum of the first ten natural numb
 
 ## Vendredi
 ### Présentations
-* Crypto-monnaie : Jef
+* Jef : Crypto-monnaie
 * Aymeric : Phpunit 
 * Lesly : aurelia
 * Cyril : taiga
