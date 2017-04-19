@@ -113,6 +113,9 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [Twitter Lite](https://blog.twitter.com/2017/introducing-twitter-lite)
 * [Prettier code formatter](http://jlongster.com/prettier-1.0)
 * [GraphQL](https://medium.freecodecamp.com/so-whats-this-graphql-thing-i-keep-hearing-about-baf4d36c20cf)
+* [Typescript chez Slack](https://slack.engineering/typescript-at-slack-a81307fa288d)
+* [Un MMORPG avec Phaser](http://www.dynetisgames.com/2017/03/18/phaser-quest/)
+* [Framework : GlimmerJS](https://medium.com/@edwards/why-im-excited-about-glimmerjs-3631bd0c95c4)
 
 ### HTML/CSS
 * [Foundation Building Blocks](http://zurb.com/article/1469/foundation-building-blocks-over-100-compo)
@@ -127,6 +130,7 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [Accessibility](https://uxdesign.cc/designing-accessible-products-e8aa79b55ebc)
 * [Evolution du design de sites emblématiques](https://medium.com/startup-grind/from-the-internet-archives-the-ancient-design-of-your-favorite-websites-754b345b174b)
 * [Prédictions pour le futur de l'UX Design](http://trydesignlab.com/blog/where-ux-design-5-years-predictions)
+* [Complete guide to UX Design process](http://www.dtelepathy.com/blog/design/the-complete-product-design-process)
 
 ### MISC DEV
 * [Free eBooks](http://www.allitebooks.com/)
