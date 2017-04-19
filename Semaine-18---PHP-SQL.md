@@ -91,6 +91,7 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [Trouver des professionnels dans un domaine précis](https://www.myjobglasses.com)
 
 ### PHP
+* [Design patterns](https://github.com/domnikl/DesignPatternsPHP)
 * [Composer](https://getcomposer.org/)
 * [Packagist](https://packagist.org/)
 * [Le mode facile pour PHP/SQL](https://idiorm.readthedocs.io/en/latest/querying.html)
@@ -120,6 +121,9 @@ Hence the difference between the square of the sum of the first ten natural numb
 
 ### HTML/CSS
 * [Foundation Building Blocks](http://zurb.com/article/1469/foundation-building-blocks-over-100-compo)
+* [Grid layout + postCSS](https://medium.com/@SylvainPV/css-grid-layout-and-postcss-now-kiss-5e35f61a6f00)
+* [AR in 10  lines of HTML](https://dev.to/andraconnect/augmented-reality-in-10-lines-of-html)
+* [Des icônes simples](https://simpleicons.org)
 
 ### Git
 * [Config Git](https://blog.scottnonnenberg.com/better-git-configuration)
@@ -137,11 +141,18 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [Signup/login forms](http://mediatemple.net/blog/tips/interesting-takes-log-sign-forms/)
 * [Test colors](https://material.io/color)
 * [Livres essentiels](https://medium.com/the-year-of-the-looking-glass/books-that-changed-my-perspective-502c25baeeaa)
+* [No share buttons on mobile](https://bigmedium.com/ideas/no-mobile-share-buttons.html?utm_term=0_df65b6d7c8-8fe1469542-42764681)
+* [Look like an awesome UX Designer](https://uxplanet.org/24-ways-to-look-like-an-awesome-ux-designer-c26addab6add)
+* [Improve your visual design skills](https://uxdesign.cc/3-ways-to-improve-your-visual-design-skills-fa9dc8e583ff)
+* [Understanding color theory](https://en.99designs.fr/blog/tips/the-7-step-guide-to-understanding-color-theory/)
 
 ### MISC DEV
+* [Le debug, c'est la vie](https://css-tricks.com/debugging-tips-tricks)
 * [Free eBooks](http://www.allitebooks.com/)
 * [Headless chrome is coming](https://www.chromestatus.com/features/5678767817097216)
 * [Scaling is useless](https://jacquesmattheij.com/does-it-scale-who-cares)
+* [Electron bad, react-native good](https://josephg.com/blog/electron-is-flash-for-the-desktop/)
+* [FAQ PWA](https://javebratt.com/pwa-faq)
 
 ### MISC
 * [Tout ce qu'il faut pour travailler](http://remotestash.co/)
@@ -160,3 +171,4 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [Un gros client peut mettre votre startup en danger](http://www.howardlove.com/dancing-elephants-dangerous/)
 * [AutoDraw](https://www.autodraw.com/)
 * [Awesome hacking](https://github.com/Hack-with-Github/Awesome-Hacking)
+* [Design Sprint Kit](https://designsprintkit.withgoogle.com/)
