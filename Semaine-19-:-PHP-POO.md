@@ -20,6 +20,7 @@
 * [Wikipedia : POO](https://fr.wikipedia.org/wiki/Programmation_orient%C3%A9e_objet)
 
 ### Exercice
+* [La  version facile](https://github.com/SimplonTlse02/php-strutils)
 * Reprendre l'exercice des randonnées à la Réunion et le refaire en suivant le modèle MVC. 
 
 ## Mardi
