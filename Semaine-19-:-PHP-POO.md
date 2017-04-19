@@ -6,6 +6,8 @@
 ## Lundi
 ### Choisir les présentations de vendredi
 
+![POO](https://media.giphy.com/media/xT0BKmlssbs8Efrt60/giphy.gif)
+
 ## Mardi
 ### Kata (PHP) 
 
