@@ -115,6 +115,7 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [GraphQL](https://medium.freecodecamp.com/so-whats-this-graphql-thing-i-keep-hearing-about-baf4d36c20cf)
 * [Typescript chez Slack](https://slack.engineering/typescript-at-slack-a81307fa288d)
 * [Un MMORPG avec Phaser](http://www.dynetisgames.com/2017/03/18/phaser-quest/)
+* [Les meilleurs moteurs JS pour créer des jeux](http://ourcodeworld.com/articles/read/308/top-15-best-open-source-javascript-game-engines)
 * [Framework : GlimmerJS](https://medium.com/@edwards/why-im-excited-about-glimmerjs-3631bd0c95c4)
 
 ### HTML/CSS
@@ -135,6 +136,7 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [UI Design Patterns](http://ui-patterns.com/patterns)
 * [Signup/login forms](http://mediatemple.net/blog/tips/interesting-takes-log-sign-forms/)
 * [Test colors](https://material.io/color)
+* [Livres essentiels](https://medium.com/the-year-of-the-looking-glass/books-that-changed-my-perspective-502c25baeeaa)
 
 ### MISC DEV
 * [Free eBooks](http://www.allitebooks.com/)
