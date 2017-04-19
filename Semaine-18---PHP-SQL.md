@@ -159,3 +159,4 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [Travailler 80h par semaine, un mythe bien connu](http://brianknapp.me/programmer-60-80-hour-weeks/)
 * [Un gros client peut mettre votre startup en danger](http://www.howardlove.com/dancing-elephants-dangerous/)
 * [AutoDraw](https://www.autodraw.com/)
+* [Awesome hacking](https://github.com/Hack-with-Github/Awesome-Hacking)
