@@ -8,6 +8,72 @@
 ![POO](https://media.giphy.com/media/xT0BKmlssbs8Efrt60/giphy.gif)
 
 ### Programmation orientation objet
+
+#### Exemple    
+```class Vehicule {
+private $poids;
+private $vitesse;
+public function avancer(){
+	return "vroum vroum";
+}
+
+ public function __construct($pds,$v){
+  $this->poids = $pds;
+  $this->vitesse = $v;
+  }
+  
+  public static function klaxonner(){
+  	echo "pouet";
+  }
+  
+  public function getPoids(){
+  	return $this->poids;
+  }
+  
+  public function setPoids($p){
+  	$this->poids = $p;
+  }
+  
+  public function getVitesse(){
+  	return $this->vitesse;
+  }
+  
+  public function setVitesse($v){
+  	$this->vitesse = $v;
+  }
+}
+
+$titine = new Vehicule(1000, 50);
+echo $titine->avancer();
+echo $titine->getPoids();
+
+Vehicule::klaxonner();
+
+class Voiture extends Vehicule {
+	private $nbre_passagers;
+	public function allumer_autoradio(){
+		return "lalala";
+	}
+	
+	 public function __construct($pds,$v,$n){
+	 	parent::__construct($pds,$v);
+  $this->nbre_passagers = $n;
+  }
+	
+public function getNbre_passagers(){
+  	return $this->nbre_passagers;
+  }
+  
+  public function setNbre_passagerse($n){
+  	$this->nbre_passagers = $n;
+  }
+}
+
+$ferrari = new Voiture(800, 100, 2);
+echo $ferrari->avancer();
+echo $ferrari->allumer_autoradio();```   
+
+#### Ressources
 * [This time with PHP](https://github.com/simplonco/php-poo-training/blob/master/courses/Tutoriel%20PHP%20-%20Introduction%20%C3%A0%20la%20POO.pdf)
 * [Classes abstraites et autres joyeusetés](https://github.com/simplonco/php-poo-training/blob/master/courses/Tutoriel%20PHP%20-%20POO%20partie%202.pdf)
 * [Modèle MVC](https://github.com/simplonco/php-training/wiki/MVC---Training)
