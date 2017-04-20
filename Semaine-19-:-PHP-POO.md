@@ -122,6 +122,8 @@ Write a program that will convert a trinary number, represented as a string (e.g
 
 ## Liens
 ### CV
+* [Enjeux de l'insertion professionelle digitale](https://www.youtube.com/watch?v=t-DeT72Z2sc)
+* [Les slides qui vont avec](https://prezi.com/i_mjb4m4x7_8/insertion-pro-digitale/)
 
 ### PHP
 
