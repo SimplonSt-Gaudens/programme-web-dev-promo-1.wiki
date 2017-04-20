@@ -22,14 +22,19 @@
 
 ### Exercice
 * [La  version facile](https://github.com/SimplonTlse02/php-strutils)
-* Reprendre l'exercice des randonnées à la Réunion et le refaire en suivant le modèle MVC. 
 
 ## Mardi
 ### Kata (PHP) 
 [Des maths?!](https://github.com/simplonco/php-largest-series-product)
 
+### Exercice
+* [Plateforme de commerce](https://github.com/SimplonTlse02/php-rpgmgch)
+
 ## Mercredi
 ### Révisions
+
+### Exercice
+* Reprendre l'exercice des randonnées à la Réunion et le refaire en suivant le modèle MVC. 
 
 ## Jeudi 
 ### Randori (PHP)  
