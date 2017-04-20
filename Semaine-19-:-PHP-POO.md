@@ -115,7 +115,7 @@ echo $ferrari->klaxonner();
 Write a program that will convert a trinary number, represented as a string (e.g. '102012'), to its decimal equivalent using first principles.  
 [More info](https://github.com/simplonco/php-trinary)
 
-### Master Class Symfony
+### MasterClass Symfony
 
 ## Vendredi
 ### Présentations
