@@ -55,6 +55,9 @@ class Voiture extends Vehicule {
 		return "lalala";
 	}
 	
+public static function klaxonner(){
+  	echo "tut";
+  }
 	 public function __construct($pds,$v,$n){
 	 	parent::__construct($pds,$v);
   $this->nbre_passagers = $n;
@@ -72,10 +75,12 @@ public function getNbre_passagers(){
 $ferrari = new Voiture(800, 100, 2);
 echo $ferrari->avancer();
 echo $ferrari->allumer_autoradio();
+echo $ferrari->klaxonner();
 ```
 
 
 #### Ressources
+* [La doc PHP](http://php.net/manual/en/language.oop5.inheritance.php)
 * [This time with PHP](https://github.com/simplonco/php-poo-training/blob/master/courses/Tutoriel%20PHP%20-%20Introduction%20%C3%A0%20la%20POO.pdf)
 * [Classes abstraites et autres joyeusetés](https://github.com/simplonco/php-poo-training/blob/master/courses/Tutoriel%20PHP%20-%20POO%20partie%202.pdf)
 * [Modèle MVC](https://github.com/simplonco/php-training/wiki/MVC---Training)
