@@ -51,6 +51,7 @@ Attention, impossible de revenir en arrière une fois la requête SQL lancée et
 * [Les requêtes SQL](https://www.syncfusion.com/resources/techportal/details/ebooks/SQL_Queries_Succinctly)
 * [Installer PHPMyAdmin](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-16-04)
 * [Encore un peu d'install sous Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-the-llmp-stack-linux-lighttpd-mysql-and-php-on-ubuntu-12-04)
+* [Présentation Simplon Toulouse](https://github.com/SimplonTlse02/prez/blob/master/2017-01_sql-101.pdf)
 
 ## Mercredi
 ### Révisions
