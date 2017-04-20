@@ -10,7 +10,8 @@
 ### Programmation orientation objet
 
 #### Exemple    
-```class Vehicule {
+```  
+class Vehicule {
 private $poids;
 private $vitesse;
 public function avancer(){
