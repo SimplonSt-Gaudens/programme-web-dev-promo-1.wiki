@@ -34,7 +34,7 @@
 ### Révisions
 
 ### Exercice
-* Reprendre l'exercice des randonnées à la Réunion et le refaire en suivant le modèle MVC. 
+* Reprendre [l'exercice des randonnées à la Réunion](https://github.com/simplonco/php-training-mysql) et le refaire en suivant le modèle MVC. 
 
 ## Jeudi 
 ### Randori (PHP)  
