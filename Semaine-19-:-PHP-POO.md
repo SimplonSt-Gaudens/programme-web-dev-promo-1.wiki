@@ -71,7 +71,9 @@ public function getNbre_passagers(){
 
 $ferrari = new Voiture(800, 100, 2);
 echo $ferrari->avancer();
-echo $ferrari->allumer_autoradio();```   
+echo $ferrari->allumer_autoradio();
+```
+
 
 #### Ressources
 * [This time with PHP](https://github.com/simplonco/php-poo-training/blob/master/courses/Tutoriel%20PHP%20-%20Introduction%20%C3%A0%20la%20POO.pdf)
