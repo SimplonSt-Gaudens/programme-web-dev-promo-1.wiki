@@ -47,6 +47,7 @@ Attention, impossible de revenir en arrière une fois la requête SQL lancée et
 
 ### Ressources
 * [OC](https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql)
+* [OC again](https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql/lire-des-donnees-2)
 * Codecademy et SoloLearn vous proposent de bons tutos, comme d'habitude.
 * [Les requêtes SQL](https://www.syncfusion.com/resources/techportal/details/ebooks/SQL_Queries_Succinctly)
 * [Installer PHPMyAdmin](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-16-04)
