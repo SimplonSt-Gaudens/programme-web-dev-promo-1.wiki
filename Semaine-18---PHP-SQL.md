@@ -106,6 +106,7 @@ Hence the difference between the square of the sum of the first ten natural numb
 * [SQL Workbench](https://www.mysql.com/products/workbench/)
 * [Developper tips](https://scene-si.org/2017/04/10/mysql-tips-for-developers)
 * [Si PHPAdmin vous embête](http://stackoverflow.com/questions/37879448/mysql-fails-on-mysql-error-1524-hy000-plugin-auth-socket-is-not-loaded)
+* [Cheat sheet](http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html)
 
 ### Javascript
 * [Une IA imbattable au TicTacToe](https://medium.freecodecamp.com/how-to-make-your-tic-tac-toe-game-unbeatable-by-using-the-minimax-algorithm-9d690bad4b37)
