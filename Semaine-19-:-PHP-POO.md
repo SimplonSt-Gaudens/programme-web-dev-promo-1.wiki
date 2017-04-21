@@ -85,6 +85,7 @@ echo $ferrari->klaxonner();
 * [This time with PHP](https://github.com/simplonco/php-poo-training/blob/master/courses/Tutoriel%20PHP%20-%20Introduction%20%C3%A0%20la%20POO.pdf)
 * [Classes abstraites et autres joyeusetés](https://github.com/simplonco/php-poo-training/blob/master/courses/Tutoriel%20PHP%20-%20POO%20partie%202.pdf)
 * [Modèle MVC](https://github.com/simplonco/php-training/wiki/MVC---Training)
+* [PHP et MVC](https://openclassrooms.com/courses/votre-site-php-presque-complet-architecture-mvc-et-bonnes-pratiques)
 * [Un exemple](https://gist.github.com/MaximePawlakFr/0370f06181f4676f8aa990b8ac5d91f5)
 
 ### Liens
