@@ -119,6 +119,7 @@ Write a program that will convert a trinary number, represented as a string (e.g
 
 ## Vendredi
 ### Présentations
+* Lesly : Aurelia
 
 ## Liens
 ### CV
