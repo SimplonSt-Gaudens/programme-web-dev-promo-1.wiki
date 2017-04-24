@@ -7,7 +7,7 @@
 Note : cette semaine, nous verrons les tests via PHP. Sachez qu'il existe des outils similaires à ceux présentés pour javascript. 
 
 ## Mardi
-### Correction des exos
+### Présentation des projets
 ### Kata (PHP) 
 
 ### Choisir les présentations de vendredi
@@ -43,7 +43,7 @@ Dans l'ordre :
 * [Critères pour mesurer la simplicité du code](http://referentiel.institut-agile.fr/simplicite.html)
 
 ### Exercice
-
+* [Calculator](https://github.com/ldevernay/UnitTestCalculator)
 
 ### Ressources
 
