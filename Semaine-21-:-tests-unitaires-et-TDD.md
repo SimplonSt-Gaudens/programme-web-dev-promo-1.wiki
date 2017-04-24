@@ -4,6 +4,8 @@
 * Faire du TDD
 * Acquérir de nouveaux réflexes
 
+Note : cette semaine, nous verrons les tests via PHP. Sachez qu'il existe des outils similaires à ceux présentés pour javascript. 
+
 ## Mardi
 ### Correction des exos
 ### Kata (PHP) 
@@ -11,6 +13,10 @@
 ### Choisir les présentations de vendredi
 
 ### Tests unitaires
+Dans l'ordre : 
+* Installez [PHPUnit](https://phpunit.de/getting-started.html).
+
+#### Ressources
 * [Petite présentation](https://docs.google.com/presentation/d/1nVD5DP8Mf1GX_1L1_Ww1RhwkOBRHpb-WNDlPKy5n4kk/pub?slide=id.g3b748d68a_00)
 
 
