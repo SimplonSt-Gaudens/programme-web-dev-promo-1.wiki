@@ -133,7 +133,7 @@ CALL afficher_race_selon_espece(@espece_id);
 
 
 ### ORM
-* [La présentation qui va bien](https://slides.com/ldevernay/deck-3)
+* [La présentation qui va bien](https://slides.com/ldevernay/orm)
 
 ### Exercice
 * [Plateforme de commerce](https://github.com/SimplonTlse02/php-rpgmgch)
