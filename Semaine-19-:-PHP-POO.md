@@ -126,8 +126,10 @@ Write a program that will convert a trinary number, represented as a string (e.g
 ### CV
 * [Enjeux de l'insertion professionelle digitale](https://www.youtube.com/watch?v=t-DeT72Z2sc)
 * [Les slides qui vont avec](https://prezi.com/i_mjb4m4x7_8/insertion-pro-digitale/)
+* [Choisir sa future boîte en fonction des technos qu'elle utilise](http://www.welcometothejungle.co/stacks)
 
 ### PHP
+* [Faire des bots](https://botman.io/1.5/installation)
 
 ### SQL
 
@@ -141,6 +143,9 @@ Write a program that will convert a trinary number, represented as a string (e.g
 ### HTML/CSS
 
 ### Git
+
+### Game
+* [Un moteur physique](http://piqnt.com/planck.js/)
 
 ### Design
 * [Dropbox](https://medium.com/dropbox-design/illustrating-a-more-human-brand-part-1-e1cfe3c28d9)
