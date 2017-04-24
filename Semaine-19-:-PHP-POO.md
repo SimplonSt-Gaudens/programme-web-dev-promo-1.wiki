@@ -149,5 +149,6 @@ Write a program that will convert a trinary number, represented as a string (e.g
 * [Eric Siber](https://eric.siber.fr/)
 
 ### MISC DEV
+* [CodePen Projects](https://css-tricks.com/can-dos-codepen-projects/)
 
 ### MISC
