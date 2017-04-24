@@ -64,6 +64,17 @@ Ajoutez les tests unitaires!
 
 Réalisez le programme correspondant en TDD.
 
+### ToDoList  
+Faites une ToDoList, en mode TDD.
+Un utilisateur doit pouvoir ajouter, modifier, marquer comme "terminée" ou supprimer une tâche dans une liste.
+Un utilisateur doit pouvoir filtrer les tâches d'une liste en fonction de leur état ("terminée" ou "en cours").
+Un utilisateur doit pouvoir ajouter ou supprimer une liste (et agir sur les tâches dans celle-ci). 
+Les tâches et listes doivent être stockées en BDD.
+Un ORM peut être implémenté afin de se faciliter la vie. Voire même un framework PHP. 
+
+Bonus : vous êtes bien partis, refaites Trello.
+(ou pas)
+
 ## Vendredi
 ### Présentations
 
