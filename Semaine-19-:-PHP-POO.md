@@ -102,6 +102,9 @@ echo $ferrari->klaxonner();
 ### Kata (PHP) 
 [Des maths?!](https://github.com/simplonco/php-largest-series-product)
 
+### ORM
+* [La présentation qui va bien](https://slides.com/ldevernay/deck-3)
+
 ### Exercice
 * [Plateforme de commerce](https://github.com/SimplonTlse02/php-rpgmgch)
 
