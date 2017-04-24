@@ -64,7 +64,7 @@ Ajoutez les tests unitaires!
 
 Réalisez le programme correspondant en TDD.
 
-### ToDoList  
+### Exercice : ToDoList  
 Faites une ToDoList, en mode TDD.
 * Un utilisateur doit pouvoir ajouter, modifier, marquer comme "terminée" ou supprimer une tâche dans une liste.
 * Un utilisateur doit pouvoir filtrer les tâches d'une liste en fonction de leur état ("terminée" ou "en cours").
