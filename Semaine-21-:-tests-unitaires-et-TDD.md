@@ -5,14 +5,34 @@
 * Acquérir de nouveaux réflexes
 
 ## Mardi
-### Kata (PHP) : Raindrops   
-[C'est parti!](https://github.com/simplonco/php-raindrops)
+### Correction des exos
+### Kata (PHP) 
 
 ### Choisir les présentations de vendredi
 
 ### Tests unitaires
+* [Petite présentation](https://docs.google.com/presentation/d/1nVD5DP8Mf1GX_1L1_Ww1RhwkOBRHpb-WNDlPKy5n4kk/pub?slide=id.g3b748d68a_00)
 
-### TDD 
+
+### TDD   
+#### Cycle itératif
+* Créer un test sur un (et un seul) aspect du programme
+* S'assurer que le test échoue comme prévu
+* Ecrire juste assez de code pour que le test passe
+* Refactoring jusqu'à ce que le code soit assez simple
+* Retour à la première étape
+
+#### Quelques conseils
+* Un bug qui apparaît = (au moins) un test unitaire qui manque.
+* Attention : tout au long du cycle de vie du projet, veiller à bien créer un test unitaire également en cas de bug!    
+* Une modif de code => dérouler à nouveau TOUS les tests unitaires.
+* Dans l'idéal le code de chaque test unitaire permet à lui seul de comprendre à quoi sert celui-ci.
+
+#### Ressources
+* [TDD](https://martinfowler.com/bliki/TestDrivenDevelopment.html)
+* [Les katas pour apprendre le TDD](http://www.peterprovost.org/blog/2012/05/02/kata-the-only-way-to-learn-tdd)
+* [Topo Agile](http://referentiel.institut-agile.fr/tdd.html)
+* [Critères pour mesurer la simplicité du code](http://referentiel.institut-agile.fr/simplicite.html)
 
 ### Exercice
 
