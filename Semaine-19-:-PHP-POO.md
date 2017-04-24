@@ -132,6 +132,11 @@ Write a program that will convert a trinary number, represented as a string (e.g
 ### SQL
 
 ### Javascript
+* [ES6 : arrow functions](https://medium.com/javascript-scene/familiarity-bias-is-holding-you-back-its-time-to-embrace-arrow-functions-3d37e1a9bb75)
+* [Comprendre React et Angular](https://www.sitepoint.com/choosing-between-react-and-angular)
+* [es7 async functions](https://derickbailey.com/2017/04/18/you-need-es7s-async-functions-heres-why)
+* [async iterators and generators](https://jakearchibald.com/2017/async-iterators-and-generators)
+* [Random](https://github.com/Yomguithereal/pandemonium)
 
 ### HTML/CSS
 
