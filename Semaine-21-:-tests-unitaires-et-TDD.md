@@ -51,7 +51,9 @@ Dans l'ordre :
 
 ## Mercredi
 ### Révisions
-### Exercice 
+### Exercice  
+Vous vous souvenez toujours de l'exercice sur les randonnées à la Réunion?
+Ajoutez les tests unitaires!
 
 ## Jeudi 
 ### Randori (PHP)
@@ -61,8 +63,6 @@ Dans l'ordre :
 * 40+5 = 55
 
 Réalisez le programme correspondant en TDD.
-
-### Exercice  
 
 ## Vendredi
 ### Présentations
