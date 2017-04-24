@@ -108,6 +108,31 @@ echo $ferrari->klaxonner();
 ### Kata (PHP) 
 [Des maths?!](https://github.com/simplonco/php-largest-series-product)
 
+### Interlude : les procédures stockées
+* [OC](https://openclassrooms.com/courses/administrez-vos-bases-de-donnees-avec-mysql/procedures-stockees)
+
+```  
+DELIMITER | -- Facultatif si votre délimiteur est toujours |
+CREATE PROCEDURE afficher_race_selon_espece (IN p_espece_id INT)  
+    -- Définition du paramètre p_espece_id
+BEGIN
+    SELECT id, nom, espece_id, prix 
+    FROM Race
+    WHERE espece_id = p_espece_id;  -- Utilisation du paramètre
+END |
+DELIMITER ;  -- On remet le délimiteur par défaut
+```  
+
+```    
+CALL afficher_race_selon_espece(1);
+```   
+OU
+```  
+SET @espece_id := 2;
+CALL afficher_race_selon_espece(@espece_id);
+```  
+
+
 ### ORM
 * [La présentation qui va bien](https://slides.com/ldevernay/deck-3)
 
