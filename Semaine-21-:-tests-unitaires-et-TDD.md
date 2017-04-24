@@ -54,7 +54,7 @@ Dans l'ordre :
 ### Exercice 
 
 ## Jeudi 
-### Randori (PHP) ???
+### Randori (PHP)
 * 1+1 = 2
 * 2+7 = 11
 * 9+9 = 22
