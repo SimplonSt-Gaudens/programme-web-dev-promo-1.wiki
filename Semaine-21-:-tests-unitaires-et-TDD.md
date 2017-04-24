@@ -8,7 +8,8 @@ Note : cette semaine, nous verrons les tests via PHP. Sachez qu'il existe des ou
 
 ## Mardi
 ### Présentation des projets
-### Kata (PHP) 
+### Kata (PHP) : Change  
+[Instructions](https://github.com/simplonco/php-change)
 
 ### Choisir les présentations de vendredi
 
