@@ -54,7 +54,13 @@ Dans l'ordre :
 ### Exercice 
 
 ## Jeudi 
-### Randori (PHP)
+### Randori (PHP) ???
+* 1+1 = 2
+* 2+7 = 11
+* 9+9 = 22
+* 40+5 = 55
+
+Réalisez le programme correspondant en TDD.
 
 ### Exercice  
 
