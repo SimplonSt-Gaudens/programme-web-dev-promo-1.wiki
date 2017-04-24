@@ -138,6 +138,7 @@ Write a program that will convert a trinary number, represented as a string (e.g
 ### Git
 
 ### Design
+* [Dropbox](https://medium.com/dropbox-design/illustrating-a-more-human-brand-part-1-e1cfe3c28d9)
 
 ### Agile
 * [Agile smells](https://github.com/ericsiber/agile-smells)
