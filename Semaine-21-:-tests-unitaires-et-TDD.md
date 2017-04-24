@@ -52,7 +52,7 @@ Dans l'ordre :
 ## Mercredi
 ### Révisions
 ### Exercice  
-Vous vous souvenez toujours de l'exercice sur les randonnées à la Réunion?
+Vous vous souvenez toujours de [l'exercice sur les randonnées à la Réunion](https://github.com/simplonco/php-training-mysql)?
 Ajoutez les tests unitaires!
 
 ## Jeudi 
