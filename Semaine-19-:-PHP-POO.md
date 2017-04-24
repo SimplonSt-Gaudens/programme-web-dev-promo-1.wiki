@@ -112,15 +112,14 @@ echo $ferrari->klaxonner();
 * [OC](https://openclassrooms.com/courses/administrez-vos-bases-de-donnees-avec-mysql/procedures-stockees)
 * Créer une procédure stockée
 ```  
-DELIMITER | -- Facultatif si votre délimiteur est toujours |
+DELIMITER |
 CREATE PROCEDURE afficher_race_selon_espece (IN p_espece_id INT)  
-    -- Définition du paramètre p_espece_id
 BEGIN
     SELECT id, nom, espece_id, prix 
     FROM Race
-    WHERE espece_id = p_espece_id;  -- Utilisation du paramètre
+    WHERE espece_id = p_espece_id;  
 END |
-DELIMITER ;  -- On remet le délimiteur par défaut
+DELIMITER ; 
 ```  
 * Utiliser une procédure stockée
 ```    
