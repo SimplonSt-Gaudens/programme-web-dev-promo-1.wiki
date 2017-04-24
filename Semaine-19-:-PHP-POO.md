@@ -110,7 +110,7 @@ echo $ferrari->klaxonner();
 
 ### Interlude : les procédures stockées
 * [OC](https://openclassrooms.com/courses/administrez-vos-bases-de-donnees-avec-mysql/procedures-stockees)
-
+* Créer une procédure stockée
 ```  
 DELIMITER | -- Facultatif si votre délimiteur est toujours |
 CREATE PROCEDURE afficher_race_selon_espece (IN p_espece_id INT)  
@@ -122,7 +122,7 @@ BEGIN
 END |
 DELIMITER ;  -- On remet le délimiteur par défaut
 ```  
-
+* Utiliser une procédure stockée
 ```    
 CALL afficher_race_selon_espece(1);
 ```   
