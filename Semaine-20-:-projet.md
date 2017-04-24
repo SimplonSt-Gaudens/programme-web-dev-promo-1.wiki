@@ -1,1 +1,1 @@
-# Semaine 20 : projet en groupe
+# Semaine 20 : projets en groupe
