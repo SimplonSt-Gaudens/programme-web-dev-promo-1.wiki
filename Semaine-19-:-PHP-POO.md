@@ -174,6 +174,7 @@ Write a program that will convert a trinary number, represented as a string (e.g
 * [Random](https://github.com/Yomguithereal/pandemonium)
 
 ### HTML/CSS
+* [Learn cool stuff](http://thecodeplayer.com/)
 
 ### Git
 
@@ -194,5 +195,7 @@ Write a program that will convert a trinary number, represented as a string (e.g
 
 ### MISC DEV
 * [CodePen Projects](https://css-tricks.com/can-dos-codepen-projects/)
+* [Silent teacher](http://silentteacher.toxicode.fr/)
+* [DevArt](https://devart.withgoogle.com/fr)
 
 ### MISC
