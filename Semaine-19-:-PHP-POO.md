@@ -160,6 +160,7 @@ Write a program that will convert a trinary number, represented as a string (e.g
 * [Enjeux de l'insertion professionelle digitale](https://www.youtube.com/watch?v=t-DeT72Z2sc)
 * [Les slides qui vont avec](https://prezi.com/i_mjb4m4x7_8/insertion-pro-digitale/)
 * [Choisir sa future boîte en fonction des technos qu'elle utilise](http://www.welcometothejungle.co/stacks)
+* [Portfolios](https://www.webdesignerdepot.com/2017/04/the-best-new-portfolio-sites-april-2017/)
 
 ### PHP
 * [Faire des bots](https://botman.io/1.5/installation)
@@ -175,6 +176,7 @@ Write a program that will convert a trinary number, represented as a string (e.g
 
 ### HTML/CSS
 * [Learn cool stuff](http://thecodeplayer.com/)
+* [Introduction to Sass](https://designmodo.com/introduction-sass/)
 
 ### Git
 
@@ -197,5 +199,7 @@ Write a program that will convert a trinary number, represented as a string (e.g
 * [CodePen Projects](https://css-tricks.com/can-dos-codepen-projects/)
 * [Silent teacher](http://silentteacher.toxicode.fr/)
 * [DevArt](https://devart.withgoogle.com/fr)
+* [Bonnes pratiques](http://www.webdesignertrends.com/2017/04/pratiques-web/)
 
 ### MISC
+* [Alternatives à Adobe Illustrator](https://onextrapixel.com/10-best-alternatives-to-adobe-illustrator/)
