@@ -5,6 +5,11 @@
 
 ## Lundi
 ### Choisir les présentations de vendredi
+* Lesly : Aurelia
+* Raph : codepen projects
+* Kevin : Modernizr
+* Quentin : Tachyons
+
 ![POO](https://media.giphy.com/media/xT0BKmlssbs8Efrt60/giphy.gif)
 
 ### Programmation orientation objet
