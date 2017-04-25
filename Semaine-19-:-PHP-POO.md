@@ -207,6 +207,8 @@ Write a program that will convert a trinary number, represented as a string (e.g
 * [Silent teacher](http://silentteacher.toxicode.fr/)
 * [DevArt](https://devart.withgoogle.com/fr)
 * [Bonnes pratiques](http://www.webdesignertrends.com/2017/04/pratiques-web/)
+* [App iOS pour apprendre à mieux coder](http://www.py-app.com/)
+* [Une autre](https://getmimo.com/)
 
 ### MISC
 * [Alternatives à Adobe Illustrator](https://onextrapixel.com/10-best-alternatives-to-adobe-illustrator/)
