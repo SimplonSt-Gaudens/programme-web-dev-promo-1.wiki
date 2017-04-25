@@ -176,7 +176,7 @@ Write a program that will convert a trinary number, represented as a string (e.g
 
 ### HTML/CSS
 * [Learn cool stuff](http://thecodeplayer.com/)
-* [Introduction to Sass](https://designmodo.com/introduction-sass/)
+* **[Introduction to Sass](https://designmodo.com/introduction-sass/)**
 
 ### Git
 
