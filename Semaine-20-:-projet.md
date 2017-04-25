@@ -1,6 +1,9 @@
 # Semaine 20 : projets en groupe  
 Cette semaine, vous allez à nouveau mener un projet en groupe. 
-Il s'agit cette fois de créer une plate-forme afin de gérer l'emprunt de films.  
+Il s'agit cette fois de créer une plate-forme afin de gérer l'emprunt de films. 
+
+![Movies!](https://media.giphy.com/media/UDjF1zMreMld6/giphy.gif) 
+
 Pour cela, vous allez vous appuyer sur : 
 * un framework PHP qui sera attribué à chaque groupe,
 * une base de données,
@@ -21,6 +24,7 @@ Point quotidien par mail, répartition des tâches... vous connaissez le topo.
 * Regardez comment installer et utiliser le framework qui vous a été attribué. 
 
 ## User Stories
+![user stories](https://media.giphy.com/media/nuuS1IlKqd2dq/giphy.gif)
 ### Internaute
 * En tant qu'internaute non-connecté, je dois me connecter pour accéder aux fonctionnalités d'utilisateur ou d'administrateur (y compris la liste des films).   
 
