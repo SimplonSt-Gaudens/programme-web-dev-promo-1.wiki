@@ -11,8 +11,17 @@ Pour cela, vous allez vous appuyer sur :
 * Jef, David, Julien, Gena et Thibault : [Lumen](https://lumen.laravel.com/docs/5.4)
 * Odile, Raphaël, Cyril, Patrick et Quentin : [Silex](https://silex.sensiolabs.org/)
 
+## Gestion de projet  
+Point quotidien par mail, répartition des tâches... vous connaissez le topo. 
+
 ## Installation  
 * Allez sur [le répertoire github](https://github.com/ldevernay/PHP_movies) afin de récupérer le fichier films.json que vous connaissez déjà.  
 * Extrayez de ce fichier la liste des titres de films.
 * Grâce à [l'API OMDB](http://www.omdbapi.com/), récupérez toutes les infos dont vous avez besoin (vous en saurez davantage plus tard).
 * Regardez comment installer et utiliser le framework qui vous a été attribué. 
+
+## User Stories
+* En tant qu'utilisateur, j'accède à la page d'accueil du site pour consulter la liste des films disponibles.
+* En tant qu'utilisateur, je peux trier la liste des films par titre, durée ou année de sortie.
+* En tant qu'utilisateur, je peux rechercher un film dans la liste par mot-clé (présent dans le titre ou le résumé de celui-ci).
+* En tant qu'utilisateur, je peux filtrer les films de la liste par disponibilité.
