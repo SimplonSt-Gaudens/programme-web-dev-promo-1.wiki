@@ -184,7 +184,8 @@ Write a program that will convert a trinary number, represented as a string (e.g
 * [Un moteur physique](http://piqnt.com/planck.js/)
 
 ### Design
-* [Dropbox](https://medium.com/dropbox-design/illustrating-a-more-human-brand-part-1-e1cfe3c28d9)
+* [Designing Dropbox](https://medium.com/dropbox-design/illustrating-a-more-human-brand-part-1-e1cfe3c28d9)
+* [Free photos for creative use](http://join.deathtothestockphoto.com/)
 
 ### Agile
 * [Agile smells](https://github.com/ericsiber/agile-smells)
