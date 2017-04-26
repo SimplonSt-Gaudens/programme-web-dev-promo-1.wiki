@@ -212,3 +212,30 @@ Write a program that will convert a trinary number, represented as a string (e.g
 
 ### MISC
 * [Alternatives à Adobe Illustrator](https://onextrapixel.com/10-best-alternatives-to-adobe-illustrator/)
+
+### Bonus
+Yo simploooooon, devoxx a mis en ligne les conférences, j'ai assisté à :
+
+La Keynote d'ouverture de Devoxx France : https://www.youtube.com/watch?v=172dKBvh9O8
+De la responsabilité des ingénieurs : https://www.youtube.com/watch?v=jpvMOIVU-Z4
+Video games: The quest for smart dumbness. : https://www.youtube.com/watch?v=Kc8VO97ukB8
+La disruption des langues a commencé. https://www.youtube.com/watch?v=1re8onvMHnE
+TypeScript : dès lundi sur votre App Legacy : https://www.youtube.com/watch?v=r0zxw423gm4
+Pourquoi votre entreprise, à l'instar de Google et Facebook, devrait stocker l'ensemble de son code dans un seul repo ? : https://www.youtube.com/watch?v=7Dfes-qJQ54
+Le Streaming d'API : pourquoi et comment transformer vos APIs statiques en données temps réel ? : https://www.youtube.com/watch?v=MmVRkkZ7qHk
+:heart: Optimiser les performances d'une webapp : https://www.youtube.com/watch?v=9PRPPJFaF_o
+Node.js comme les grands : https://www.youtube.com/watch?v=RIRB2AFrPV8
+Mixité dans le monde des webcomponents : https://www.youtube.com/watch?v=izBshf4DawQ
+Mode offline : Notre application mobile fonctionne au niveau -5 d’un parking : https://www.youtube.com/watch?v=LBYVd-mVMq0
+Vue.js, à l'ombre des géants : https://www.youtube.com/watch?v=OLR3BypLNGI
+Kate CDN: Comment reprendre les derniers km qui nous séparent des internautes ? : https://www.youtube.com/watch?v=avi-lFAwwyA
+À la découverte des Observables : https://www.youtube.com/watch?v=ocgVSQhashY
+L’enfer de l’objet Date JS : https://www.youtube.com/watch?v=CciS6pNw1TA
+Développez des applications web desktop avec Electron de Github : https://www.youtube.com/watch?v=kJIy3vvnmHw
+Statistiques ou vie privée ? Les deux ! : https://www.youtube.com/watch?v=UJbTdWKJwYY
+Introduction à la Philosophie de l'intelligence artificielle : https://www.youtube.com/watch?v=pDPFnywbWDo
+Les interfaces utilisateurs comme fonctions pures du temps : https://www.youtube.com/watch?v=5aCmqwCZtxA
+De bronze à légendaire, comment réussir vos IA de bot : https://www.youtube.com/watch?v=8kBQMQyLHME
+
+Il y en avait beeeeeaaaaucoup d'autres, je vous laisse cliquer sur le détail de jeudi ou vendredi ici : http://cfp.devoxx.fr/2017/index.html
+Et la chaine youtube est juste là : https://www.youtube.com/channel/UCsVPQfo5RZErDL41LoWvk0A
