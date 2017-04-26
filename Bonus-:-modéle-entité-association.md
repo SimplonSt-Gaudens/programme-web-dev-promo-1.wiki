@@ -23,6 +23,7 @@ La bibliothèque : carte, utilisateur, document.
 
 ### Ressources
 * [Le must](http://www.lsis.org/espinasseb/Supports/BD/EntiteRelation-Base-4p.pdf)
+* [On reprend les bases de E/A et SQL](http://www.lsis.org/espinasseb/Supports/BD/Rappels-BD%20Relationnelles-4p.pdf)
 * [Présentation](http://www.ai.univ-paris8.fr/~lysop/bd/seance2-ModeleEA.pdf)
 * [Présentation très complète](http://cui.unige.ch/~nerima/modeleEA3.pdf)
 * [Encore une présentation](http://liris.cnrs.fr/~mplantev/documents/C5ER.pdf)
