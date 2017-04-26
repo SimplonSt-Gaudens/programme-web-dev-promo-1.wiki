@@ -29,6 +29,7 @@ La bibliothèque : carte, utilisateur, document.
 * [Encore une présentation](http://liris.cnrs.fr/~mplantev/documents/C5ER.pdf)
 * [Wikipedia](https://fr.wikipedia.org/wiki/Mod%C3%A8le_entit%C3%A9-association)
 * [Un petit thread qui peut aider](https://www.developpez.net/forums/d3431/bases-donnees/mysql/outils/generer-automatiquement-schema-entite-association/)
+* [Concevoir une base de données](http://www.lsis.org/espinasseb/Supports/BD/ER-Relationnel-4p.pdf)
 
 ### Exercice
 En vue de la place d'un logiciel de réservation de places de cinéma, modélisez en trinômes la base de données attendue grâce au modèle entité-association.  
