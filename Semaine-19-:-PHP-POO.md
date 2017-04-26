@@ -192,6 +192,10 @@ Write a program that will convert a trinary number, represented as a string (e.g
 * [Designing Dropbox](https://medium.com/dropbox-design/illustrating-a-more-human-brand-part-1-e1cfe3c28d9)
 * [Free photos for creative use](http://join.deathtothestockphoto.com/)
 * [Outil gratos pour les protos](https://zeplin.io/)
+* [Cas pratiques](http://www.archiviograficaitaliana.com/)
+* [French trademarks](http://blog.presentandcorrect.com/french-trademarks)
+* [Stock d'images, icônes et vidéos gratuites](http://thestocks.im/#)
+* [Skeleton screens](https://medium.com/ux-for-india/facilitating-better-interactions-using-skeleton-screens-a034a51120a5)
 
 ### Agile
 * [Agile smells](https://github.com/ericsiber/agile-smells)
@@ -212,10 +216,9 @@ Write a program that will convert a trinary number, represented as a string (e.g
 
 ### MISC
 * [Alternatives à Adobe Illustrator](https://onextrapixel.com/10-best-alternatives-to-adobe-illustrator/)
+* [Devenir davantage créatif](https://medium.com/the-mission/100-ways-to-be-more-creative-bbaa99643fe5)
 
 ### Bonus
-Yo simploooooon, devoxx a mis en ligne les conférences, j'ai assisté à :
-
 * La Keynote d'ouverture de Devoxx France : https://www.youtube.com/watch?v=172dKBvh9O8
 * De la responsabilité des ingénieurs : https://www.youtube.com/watch?v=jpvMOIVU-Z4
 * Video games: The quest for smart dumbness. : https://www.youtube.com/watch?v=Kc8VO97ukB8
