@@ -28,4 +28,4 @@ Vous avez 5 min chrono pour y réfléchir puis 5 min chrono pour poser des quest
 Après, le client repart et vous vous débrouillez!
 
 
-* BONUS : comment mettre en place un système de carte de fidélité?
+* BONUS : le client s'interroge sur la possibilité de mettre en place un système de carte de fidélité.
