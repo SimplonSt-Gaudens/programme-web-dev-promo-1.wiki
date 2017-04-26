@@ -6,10 +6,17 @@
 
 ## Modèle Entité-Association
 ### Notions essentielles
+#### Personne + voiture
 * Entité/Classe d'entité
 * Attribut/Identifiant
+
+#### Adresse mail
 * Entité faible
 * Association : Nature/Cardinalité
+
+### Outils
+* MySQL Workbench (entre autres)
+* Papier + crayon
 
 ### Exemple live
 La bibliothèque : carte, utilisateur, document.
