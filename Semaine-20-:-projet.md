@@ -16,6 +16,7 @@ Pour cela, vous allez vous appuyer sur :
 
 ## Gestion de projet  
 Point quotidien par mail, répartition des tâches... vous connaissez le topo. 
+Plutôt que Trello, utilisez Taïga.
 
 ## Installation  
 * Allez sur [le répertoire github](https://github.com/ldevernay/PHP_movies) afin de récupérer le fichier films.json que vous connaissez déjà.  
