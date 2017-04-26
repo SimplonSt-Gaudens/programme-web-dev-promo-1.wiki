@@ -171,6 +171,7 @@ Write a program that will convert a trinary number, represented as a string (e.g
 * [Faire des bots](https://botman.io/1.5/installation)
 
 ### SQL
+* **[Tout ce qu'il faut savoir, en PDF, en français, avec des exemples](http://www.lsis.org/espinasseb/Supports/BD/LangageSQL-4p.pdf)**
 
 ### Javascript
 * [ES6 : arrow functions](https://medium.com/javascript-scene/familiarity-bias-is-holding-you-back-its-time-to-embrace-arrow-functions-3d37e1a9bb75)
