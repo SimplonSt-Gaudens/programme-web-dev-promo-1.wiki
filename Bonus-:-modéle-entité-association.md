@@ -1,0 +1,31 @@
+#Modélisation
+# Objectifs
+* Lire un diagramme
+* Modéliser une BDD
+* Modéliser une application
+
+## Modèle Entité-Association
+### Notions essentielles
+* Entité/Classe d'entité
+* Attribut/Identifiant
+* Entité faible
+* Association : Nature/Cardinalité
+
+### Exemple live
+La bibliothèque : carte, utilisateur, document.
+
+### Ressources
+* [Le must](http://www.lsis.org/espinasseb/Supports/BD/EntiteRelation-Base-4p.pdf)
+* [Présentation](http://www.ai.univ-paris8.fr/~lysop/bd/seance2-ModeleEA.pdf)
+* [Présentation très complète](http://cui.unige.ch/~nerima/modeleEA3.pdf)
+* [Encore une présentation](http://liris.cnrs.fr/~mplantev/documents/C5ER.pdf)
+* [Wikipedia](https://fr.wikipedia.org/wiki/Mod%C3%A8le_entit%C3%A9-association)
+
+### Exercice
+En vue de la place d'un logiciel de réservation de places de cinéma, modélisez en trinômes la base de données attendue grâce au modèle entité-association.  
+Le client attend que vous leur présentiez ce que vous avez fait ce soir à partir de 16h.
+Vous avez 5 min chrono pour y réfléchir puis 5 min chrono pour poser des questions.   
+Après, le client repart et vous vous débrouillez!
+
+
+* BONUS : comment mettre en place un système de carte de fidélité?
