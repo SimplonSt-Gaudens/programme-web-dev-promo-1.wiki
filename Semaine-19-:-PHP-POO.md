@@ -5,10 +5,6 @@
 
 ## Lundi
 ### Choisir les présentations de vendredi
-* Lesly : Aurelia
-* Raph : codepen projects
-* Kevin : Modernizr
-* Quentin : Tachyons
 
 ![POO](https://media.giphy.com/media/xT0BKmlssbs8Efrt60/giphy.gif)
 
@@ -159,6 +155,9 @@ Write a program that will convert a trinary number, represented as a string (e.g
 ## Vendredi
 ### Présentations
 * Lesly : Aurelia
+* Raph : codepen projects
+* Kevin : Modernizr
+* Quentin : Tachyons
 
 ## Liens
 ### CV
