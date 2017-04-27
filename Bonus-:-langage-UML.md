@@ -26,10 +26,15 @@ Concrètement, on en utilise surtout trois :
 ![Hotel](http://www.ibm.com/support/knowledgecenter/SS6RBX_11.4.2/com.ibm.sa.oomethod.doc/images/umlsequencediagram.gif)
 
 ## Ressources
+* [Tuto OC](https://openclassrooms.com/courses/debutez-l-analyse-logicielle-avec-uml/uml-c-est-quoi)
+* [OC : programmez en Orienté Objet avec UML](https://openclassrooms.com/courses/programmez-en-oriente-objet-en-php/uml-presentation-1-2)
 * [Diagramme de classes](https://fr.slideshare.net/MireilleBF/uml-classes-par-les-exemples)
 * [Autres diagrammes](https://fr.slideshare.net/naydnabil/uml-cas-dutilisation-35085090)
 * [Présentation en ligne](http://www-inf.it-sudparis.eu/cours/CSC4002/EnLigne/Cours/CoursUML/index.html)
 * [La doc chez IBM](https://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/)
+* [Un cours TRES complet](http://laurent-audibert.developpez.com/Cours-UML/)
+* [Ca pique les yeux mais ça m'a l'air pas mal](http://uml.free.fr/cours/i-p20.html)
+* [Très bonne vue d'ensemble](http://www.uml-sysml.org/uml/lanalyse-et-la-conception-architecturale)
 
 ## Exercice  
 * [Back to school](https://github.com/SimplonReunion/developpeur-web/wiki/Exercices-UML)
