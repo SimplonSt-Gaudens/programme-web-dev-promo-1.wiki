@@ -19,6 +19,9 @@ Concrètement, on en utilise surtout trois :
 ### Diagramme de classes
 ![Class](http://sticef.univ-lemans.fr/num/vol2010/03-alonso/images/sticef_2010_alonso_0301.jpg)
 
+### Diagramme de cas d'utilisation
+![Use case](http://1.bp.blogspot.com/-IXQGHtt5m-c/UJk8NhReHaI/AAAAAAAAGnM/476THBzsfVA/s1600/relation-cas-utilisation.png)
+
 ## Ressources
 * [Diagramme de classes](https://fr.slideshare.net/MireilleBF/uml-classes-par-les-exemples)
 * [Autres diagrammes](https://fr.slideshare.net/naydnabil/uml-cas-dutilisation-35085090)
