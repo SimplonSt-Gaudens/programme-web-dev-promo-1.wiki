@@ -151,6 +151,7 @@ Write a program that will convert a trinary number, represented as a string (e.g
 [More info](https://github.com/simplonco/php-trinary)
 
 ### MasterClass Symfony
+* [Les slides](https://slides.com/ldevernay/master-class-symfony)
 
 ## Vendredi
 ### Présentations
