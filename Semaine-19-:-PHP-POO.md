@@ -170,6 +170,7 @@ Write a program that will convert a trinary number, represented as a string (e.g
 ### PHP
 * [Faire des bots](https://botman.io/1.5/installation)
 * [Debug avec Atom](https://github.com/bensoille/simplonMars_systemInstall/wiki/HowTo-xdebug)
+* [PHP POO](http://valuebound.com/resources/blog/object-oriented-programming-concepts-php-part-1)
 
 ### SQL
 * **[Tout ce qu'il faut savoir, en PDF, en français, avec des exemples](http://www.lsis.org/espinasseb/Supports/BD/LangageSQL-4p.pdf)**
@@ -182,6 +183,9 @@ Write a program that will convert a trinary number, represented as a string (e.g
 * [es7 async functions](https://derickbailey.com/2017/04/18/you-need-es7s-async-functions-heres-why)
 * [async iterators and generators](https://jakearchibald.com/2017/async-iterators-and-generators)
 * [Random](https://github.com/Yomguithereal/pandemonium)
+* [Closure for beginners](https://blog.joefallon.net/2017/04/simple-beginners-guide-to-javascript-closure/)
+* [Your site without javascript](https://building.calibreapp.com/your-site-without-javascript-ce65f07e850)
+* [Why React?](https://css-tricks.com/project-need-react)
 
 ### HTML/CSS
 * [Learn cool stuff](http://thecodeplayer.com/)
@@ -200,6 +204,8 @@ Write a program that will convert a trinary number, represented as a string (e.g
 * [French trademarks](http://blog.presentandcorrect.com/french-trademarks)
 * [Stock d'images, icônes et vidéos gratuites](http://thestocks.im/#)
 * [Skeleton screens](https://medium.com/ux-for-india/facilitating-better-interactions-using-skeleton-screens-a034a51120a5)
+* [Responsive navigation patterns](https://www.smashingmagazine.com/2017/04/overview-responsive-navigation-patterns)
+* [Le web des 90s](https://envato.com/blog/13-terrible-web-trends-90s-recreate)
 
 ### Agile
 * [Agile smells](https://github.com/ericsiber/agile-smells)
@@ -217,10 +223,13 @@ Write a program that will convert a trinary number, represented as a string (e.g
 * [Bonnes pratiques](http://www.webdesignertrends.com/2017/04/pratiques-web/)
 * [App iOS pour apprendre à mieux coder](http://www.py-app.com/)
 * [Une autre](https://getmimo.com/)
+* [Awesome plugins for Atom](https://github.com/mehcode/awesome-atom)
+* [35 bad programming habits](https://techbeacon.com/35-bad-programming-habits-make-your-code-smell)
 
 ### MISC
 * [Alternatives à Adobe Illustrator](https://onextrapixel.com/10-best-alternatives-to-adobe-illustrator/)
 * [Devenir davantage créatif](https://medium.com/the-mission/100-ways-to-be-more-creative-bbaa99643fe5)
+* [Machine-learning](https://www.quora.com/How-do-you-explain-Machine-Learning-and-Data-Mining-to-non-Computer-Science-people/answer/Pararth-Shah)
 
 ### Bonus
 * La Keynote d'ouverture de Devoxx France : https://www.youtube.com/watch?v=172dKBvh9O8
