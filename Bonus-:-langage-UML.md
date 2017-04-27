@@ -1,3 +1,29 @@
-# Bonus : langage UML
+# Modélisation UML
 
 # Objectifs
+* Savoir lire divers diagrammes UML
+* S'en servir pour concevoir une application
+
+## En bref
+* Unified Modeling Language
+* Langage de modélisation.
+* Objectif : uniformiser les méthodes, être compréhensible par tous. 
+
+## Les diagrammes  
+UML permet de réaliser plusieurs types de diagrammes.   
+Concrètement, on en utilise surtout trois : 
+* Diagramme de classes (très proche de la modélisation entité/association) -> modèle objet/BDD
+* Diagramme de cas d'utilisation (qui peut faire quoi?) -> user stories
+* Diagramme de séquence : interactions entre les différents systèmes
+
+### Diagramme de classes
+![Class](http://sticef.univ-lemans.fr/num/vol2010/03-alonso/images/sticef_2010_alonso_0301.jpg)
+
+## Ressources
+* [Diagramme de classes](https://fr.slideshare.net/MireilleBF/uml-classes-par-les-exemples)
+* [Autres diagrammes](https://fr.slideshare.net/naydnabil/uml-cas-dutilisation-35085090)
+* [Présentation en ligne](http://www-inf.it-sudparis.eu/cours/CSC4002/EnLigne/Cours/CoursUML/index.html)
+* [La doc chez IBM](https://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/)
+
+## Exercice  
+* [Back to school](https://github.com/SimplonReunion/developpeur-web/wiki/Exercices-UML)
