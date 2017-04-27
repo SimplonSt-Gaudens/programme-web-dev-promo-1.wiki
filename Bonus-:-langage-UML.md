@@ -22,6 +22,9 @@ Concrètement, on en utilise surtout trois :
 ### Diagramme de cas d'utilisation
 ![Use case](http://1.bp.blogspot.com/-IXQGHtt5m-c/UJk8NhReHaI/AAAAAAAAGnM/476THBzsfVA/s1600/relation-cas-utilisation.png)
 
+### Diagramme de séquence
+![Hotel](http://www.ibm.com/support/knowledgecenter/SS6RBX_11.4.2/com.ibm.sa.oomethod.doc/images/umlsequencediagram.gif)
+
 ## Ressources
 * [Diagramme de classes](https://fr.slideshare.net/MireilleBF/uml-classes-par-les-exemples)
 * [Autres diagrammes](https://fr.slideshare.net/naydnabil/uml-cas-dutilisation-35085090)
