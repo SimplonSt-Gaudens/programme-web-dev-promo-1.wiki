@@ -1,4 +1,4 @@
-#Modélisation
+# Modélisation entité-association
 # Objectifs
 * Lire un diagramme
 * Modéliser une BDD
