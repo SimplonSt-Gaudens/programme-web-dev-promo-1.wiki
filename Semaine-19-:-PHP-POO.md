@@ -169,9 +169,12 @@ Write a program that will convert a trinary number, represented as a string (e.g
 
 ### PHP
 * [Faire des bots](https://botman.io/1.5/installation)
+* [Debug avec Atom](https://github.com/bensoille/simplonMars_systemInstall/wiki/HowTo-xdebug)
 
 ### SQL
 * **[Tout ce qu'il faut savoir, en PDF, en français, avec des exemples](http://www.lsis.org/espinasseb/Supports/BD/LangageSQL-4p.pdf)**
+* [Introduction aux BDD et SGBD](http://www.lsis.org/espinasseb/Supports/BD/IntroBdDetSGBD-4p.pdf)
+* [Bonus : cas des accès concurrents](http://www.lsis.org/espinasseb/Supports/BD/GestTransacConcurrence-4p.pdf)
 
 ### Javascript
 * [ES6 : arrow functions](https://medium.com/javascript-scene/familiarity-bias-is-holding-you-back-its-time-to-embrace-arrow-functions-3d37e1a9bb75)
