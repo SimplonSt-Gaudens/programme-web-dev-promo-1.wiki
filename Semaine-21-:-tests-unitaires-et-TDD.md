@@ -18,6 +18,7 @@ Dans l'ordre :
 * Installez [PHPUnit](https://phpunit.de/getting-started.html).
 
 #### Ressources
+* [Pourquoi?](https://gundars.me/php/unit-testing-php-big-picture/)
 * [Petite présentation](https://docs.google.com/presentation/d/1nVD5DP8Mf1GX_1L1_Ww1RhwkOBRHpb-WNDlPKy5n4kk/pub?slide=id.g3b748d68a_00)
 * [Le cas PHPUnit](http://slides.com/johnnorton/be-nice-to-future-you-write-unit-tests-with-phpunit#/)
 * [Plein de présentations](https://phpunit.de/presentations.html)
