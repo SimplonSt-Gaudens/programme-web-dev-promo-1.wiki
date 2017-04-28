@@ -230,6 +230,9 @@ Write a program that will convert a trinary number, represented as a string (e.g
 * [Alternatives à Adobe Illustrator](https://onextrapixel.com/10-best-alternatives-to-adobe-illustrator/)
 * [Devenir davantage créatif](https://medium.com/the-mission/100-ways-to-be-more-creative-bbaa99643fe5)
 * [Machine-learning](https://www.quora.com/How-do-you-explain-Machine-Learning-and-Data-Mining-to-non-Computer-Science-people/answer/Pararth-Shah)
+* [Sortir de sa zone de confort](https://www.nerdfitness.com/blog/why-you-need-to-do-sh-that-scares-you/)
+* [Bis](https://medium.com/@shauntagrimes/19-things-you-can-do-instead-of-being-comfortable-6b3cec8dcee5)
+* [Devenir autodidacte](https://lonerwolf.com/autodidact/)
 
 ### Bonus
 * La Keynote d'ouverture de Devoxx France : https://www.youtube.com/watch?v=172dKBvh9O8
