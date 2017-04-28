@@ -56,3 +56,26 @@ Plutôt que Trello, utilisez Taïga.
 * Ne faites pas forcément les user stories dans l'ordre.
 * Les user stories sont conçues de façon à pouvoir être facilement réparties. 
 * Les user stories ne sont pas triées par difficulté ni par ordre d'importance. Essayez de voir dans quel ordre et de quelle façon les prendre en charge pour que le déroulement du projet soit aussi naturel que possible. 
+
+
+## Liens
+### CV
+
+### PHP
+
+### SQL
+
+### Javascript
+
+### HTML/CSS
+
+### Git
+
+### Game
+
+### Design
+
+### MISC DEV
+* [StackOverflow survey](https://stackoverflow.blog/2017/04/19/programming-languages-used-late-night)
+
+### MISC
