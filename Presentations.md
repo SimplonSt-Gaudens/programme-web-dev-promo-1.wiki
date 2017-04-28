@@ -5,6 +5,7 @@
 * [Angular par Patrick](https://github.com/SimplonSt-Gaudens/Presentations/blob/master/Angular%20JS.pptx)
 * [React par Raphaël](https://github.com/SimplonSt-Gaudens/Presentations/blob/master/React.odp)
 * [Grav par David](https://prezi.com/ig5qbimfvc85/cms-grav/)
+* [Vue.Js par Jérôme](https://drive.google.com/open?id=0B4Z41PXyztroNzBQYTdnYUc1ZkU)
 
 ## PHP
 * [PHP Unit par Aymeric](http://slides.com/aymeric-1/php_unit#/)
