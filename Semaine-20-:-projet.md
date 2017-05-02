@@ -65,6 +65,7 @@ Plutôt que Trello, utilisez Taïga.
 * [Become well-connected](http://firstround.com/review/how-to-become-insanely-well-connected/
 
 ### PHP
+* [Did you mean...](https://aurbano.eu/blog/2008/05/30/did-you-mean-in-php/)
 
 ### SQL
 * [GROUP BY](https://periscopedata.com/blog//everything-about-group-by.html)
@@ -83,14 +84,23 @@ Plutôt que Trello, utilisez Taïga.
 ### Design
 * [Visual design fundamentals](https://medium.freecodecamp.com/before-you-can-master-design-you-must-first-master-the-fundamentals-1981a2af1fda)
 * [Kerning game](http://type.method.ac/#)
+* [Editeur gratuit de SVG en ligne](https://www.vecteezy.com/editor)
+* [Diversity & Design](https://uxdesign.cc/diversity-and-design/home)
 
 ### MISC DEV
 * [StackOverflow survey](https://stackoverflow.blog/2017/04/19/programming-languages-used-late-night)
 * [Des algos basiques avec Python](https://github.com/keon/algorithms)
 * [Create your own programming language](https://tomassetti.me/resources-create-programming-languages)
 * [Programming concepts](https://thesocietea.org/2014/10/programming-concepts-the-stack-and-the-heap/)
+* [Learnable Programming](http://worrydream.com/LearnableProgramming/)
+* [Fab404](https://fab404.com/)
 
 ### MISC
 * [Slideshows for hackers](http://jdan.github.io/cleaver/)
 * [Age & Tech](https://hbr.org/2017/04/i-joined-airbnb-at-52-and-heres-what-i-learned-about-age-wisdom-and-the-tech-industry)
 * [Augmentez votre productivité](https://chrome.google.com/webstore/detail/news-feed-eradicator-for/fjcldmjmjhkklehbacihaiopjklihlgg?hl=en)
+* [Freelance.tv](http://freelance.tv/)
+* [Discomfort zone](https://medium.com/the-year-of-the-looking-glass/staying-in-the-discomfort-zone-11a2366a5fc1)
+* [Adventure Time en CSS](http://minocernota.com/articles/pure_css_game/)
+* [Women in Tech](https://uxdesign.cc/overcoming-the-challenges-of-being-a-woman-in-tech-91930375c40f)
+* [Creating > consuming](https://medium.com/the-mission/stop-consuming-and-start-creating-9a54c0a47892)
