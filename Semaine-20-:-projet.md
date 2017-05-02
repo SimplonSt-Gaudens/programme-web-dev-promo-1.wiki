@@ -60,23 +60,34 @@ Plutôt que Trello, utilisez Taïga.
 
 ## Liens
 ### CV
+* [Job satisfaction](https://80000hours.org/career-guide/job-satisfaction/)
+* [For a better life](https://80000hours.org/career-guide/how-to-be-successful)
+* [Become well-connected](http://firstround.com/review/how-to-become-insanely-well-connected/
 
 ### PHP
 
 ### SQL
 * [GROUP BY](https://periscopedata.com/blog//everything-about-group-by.html)
+* [Stored procedures](https://medium.com/@peter.lafferty/mysql-stored-procedures-101-6b4fe230967)
 
 ### Javascript
 
 ### HTML/CSS
+* [Grid](http://jonibologna.com/spring-into-css-grid/)
 
 ### Git
 
 ### Game
 
 ### Design
+* [Visual design fundamentals](https://medium.freecodecamp.com/before-you-can-master-design-you-must-first-master-the-fundamentals-1981a2af1fda)
+* [Kerning game](http://type.method.ac/#)
 
 ### MISC DEV
 * [StackOverflow survey](https://stackoverflow.blog/2017/04/19/programming-languages-used-late-night)
+* [Des algos basiques avec Python](https://github.com/keon/algorithms)
 
 ### MISC
+* [Slideshows for hackers](http://jdan.github.io/cleaver/)
+* [Age & Tech](https://hbr.org/2017/04/i-joined-airbnb-at-52-and-heres-what-i-learned-about-age-wisdom-and-the-tech-industry)
+* [Augmentez votre productivité](https://chrome.google.com/webstore/detail/news-feed-eradicator-for/fjcldmjmjhkklehbacihaiopjklihlgg?hl=en)
