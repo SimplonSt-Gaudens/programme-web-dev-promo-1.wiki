@@ -88,6 +88,7 @@ Plutôt que Trello, utilisez Taïga.
 * [StackOverflow survey](https://stackoverflow.blog/2017/04/19/programming-languages-used-late-night)
 * [Des algos basiques avec Python](https://github.com/keon/algorithms)
 * [Create your own programming language](https://tomassetti.me/resources-create-programming-languages)
+* [Programming concepts](https://thesocietea.org/2014/10/programming-concepts-the-stack-and-the-heap/)
 
 ### MISC
 * [Slideshows for hackers](http://jdan.github.io/cleaver/)
