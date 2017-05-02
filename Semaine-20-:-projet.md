@@ -71,6 +71,7 @@ Plutôt que Trello, utilisez Taïga.
 * [Stored procedures](https://medium.com/@peter.lafferty/mysql-stored-procedures-101-6b4fe230967)
 
 ### Javascript
+* [TypeScript](https://thenewstack.io/typescript-getting-popular)
 
 ### HTML/CSS
 * [Grid](http://jonibologna.com/spring-into-css-grid/)
