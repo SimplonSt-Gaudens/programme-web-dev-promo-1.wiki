@@ -64,6 +64,7 @@ Plutôt que Trello, utilisez Taïga.
 ### PHP
 
 ### SQL
+* [GROUP BY](https://periscopedata.com/blog//everything-about-group-by.html)
 
 ### Javascript
 
