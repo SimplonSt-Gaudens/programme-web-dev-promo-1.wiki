@@ -82,6 +82,7 @@ Plutôt que Trello, utilisez Taïga.
 ### Game
 
 ### Design
+* [Design for non-designers](https://medium.com/startup-grind/how-to-not-suck-at-design-a-5-minute-guide-for-the-non-designer-291efac43037)
 * [Visual design fundamentals](https://medium.freecodecamp.com/before-you-can-master-design-you-must-first-master-the-fundamentals-1981a2af1fda)
 * [Kerning game](http://type.method.ac/#)
 * [Editeur gratuit de SVG en ligne](https://www.vecteezy.com/editor)
