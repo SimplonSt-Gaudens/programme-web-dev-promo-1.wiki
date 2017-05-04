@@ -104,6 +104,7 @@ Plutôt que Trello, utilisez Taïga.
 * [Learnable Programming](http://worrydream.com/LearnableProgramming/)
 * [Fab404](https://fab404.com/)
 * [CodeLabs](https://codelabs.developers.google.com/)
+* [Il y a une vie de dev après le boulot](https://www.sitepoint.com/can-9-5-developers-good-developers/)
 
 ### MISC
 * [Slideshows for hackers](http://jdan.github.io/cleaver/)
