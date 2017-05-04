@@ -71,6 +71,8 @@ Plutôt que Trello, utilisez Taïga.
 ### SQL
 * [GROUP BY](https://periscopedata.com/blog//everything-about-group-by.html)
 * [Stored procedures](https://medium.com/@peter.lafferty/mysql-stored-procedures-101-6b4fe230967)
+* [Mot de passe perdu?](https://doc.ubuntu-fr.org/mysql)
+* [Socket perdu?](https://solidfoundationwebdev.com/blog/posts/how-to-fix-mysql-error-1524-hy000-plugin-auth_socket-is-not-loaded-in-mysql-5-7)
 
 ### Javascript
 * [TypeScript](https://thenewstack.io/typescript-getting-popular)
