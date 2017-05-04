@@ -96,6 +96,7 @@ Plutôt que Trello, utilisez Taïga.
 * [Programming concepts](https://thesocietea.org/2014/10/programming-concepts-the-stack-and-the-heap/)
 * [Learnable Programming](http://worrydream.com/LearnableProgramming/)
 * [Fab404](https://fab404.com/)
+* [CodeLabs](https://codelabs.developers.google.com/)
 
 ### MISC
 * [Slideshows for hackers](http://jdan.github.io/cleaver/)
