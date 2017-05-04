@@ -87,6 +87,7 @@ Plutôt que Trello, utilisez Taïga.
 * [Kerning game](http://type.method.ac/#)
 * [Editeur gratuit de SVG en ligne](https://www.vecteezy.com/editor)
 * [Diversity & Design](https://uxdesign.cc/diversity-and-design/home)
+* [Design sprint, concrètement](http://www.dtelepathy.com/blog/design/the-ultimate-and-free-tool-for-facilitating-design-sprints)
 
 ### MISC DEV
 * [StackOverflow survey](https://stackoverflow.blog/2017/04/19/programming-languages-used-late-night)
