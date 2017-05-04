@@ -76,6 +76,10 @@ Plutôt que Trello, utilisez Taïga.
 
 ### HTML/CSS
 * [Grid](http://jonibologna.com/spring-into-css-grid/)
+* [Margin, padding, etc](https://www.sitepoint.com/set-css-margins-padding-cool-layout-tricks/)
+* [Multicolor backgrounds](https://blog.prototypr.io/css-only-multi-color-backgrounds-4d96a5569a20)
+* [Learn CSSGrid](http://griddy.io/)
+* [Slides en HTML/CSS](https://webslides.tv)
 
 ### Git
 
