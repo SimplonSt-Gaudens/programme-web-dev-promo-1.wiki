@@ -62,7 +62,8 @@ Plutôt que Trello, utilisez Taïga.
 ### CV
 * [Job satisfaction](https://80000hours.org/career-guide/job-satisfaction/)
 * [For a better life](https://80000hours.org/career-guide/how-to-be-successful)
-* [Become well-connected](http://firstround.com/review/how-to-become-insanely-well-connected/
+* [Become well-connected](http://firstround.com/review/how-to-become-insanely-well-connected/)
+* [Free resume templates](https://trendytheme.net/20-best-free-html-resume-templates-to-download/)
 
 ### PHP
 * [Did you mean...](https://aurbano.eu/blog/2008/05/30/did-you-mean-in-php/)
