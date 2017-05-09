@@ -96,6 +96,7 @@ Réalisez le programme correspondant en TDD.
 
 ### HTML/CSS
 * [IotaCSS](https://medium.com/iotacss/introducing-iotacss-c2d29d5ff893)
+* [MiniCSS](http://minicss.org/)
 
 ### Git
 
@@ -108,5 +109,8 @@ Réalisez le programme correspondant en TDD.
 * [Devenir dev web](https://www.theodinproject.com/)
 * [Des ressources gratuites et témoignages pour devenir dev FullStack](https://hackernoon.com/100-free-resources-to-learn-full-stack-web-development-5b40e0bdf5f2)
 * [Jeu mobile pour apprendre à coder](http://www.hackedapp.com/)
+* [Se lancer dans la VR](https://blog.ycombinator.com/how-to-get-into-vr)
+* [Liux DIY](https://github.com/MichielDerhaeg/build-linux)
 
 ### MISC
+* [Stop the standup meeting](http://devteams.at/stop_the_daily_standup_meeting)
