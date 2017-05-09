@@ -7,6 +7,15 @@ ___
 ## Dimanche 14 mai minuit
 CV à envoyer impérativement aux formateurs, y compris Victor!
 
+## Présentations
+### 12 mai
+Silex, Slim et Lumen
+
+### 18 mai
+* Odile : Meteor
+* Patrick : e-marketing
+* Thibault : MongoDB
+
 ## Dates
 ### Vacances
 * du 8 au 16 juillet
