@@ -1,24 +1,37 @@
 # Semaine XX
 ## Objectifs
-* 
-* 
-* 
+* Choisir un projet pédago
+* Rédiger un cahier des charges
+* Se préparer pour Carrefour Emploi
 
 ## Lundi
 ### Correction des exos
-### Choisir les présentations de vendredi
+### Choisir les présentations du vendredi suivant
+### Bonus : modèle entité-association
 
 ## Mardi
-### Kata (PHP) 
+### Présentation des projets pédago
+* 9h : MaSphere/Episcene
+* 16h : ProSoluce
+* ??? : Ludmilla
+
+### Rédiger un cahier des charges   
+L'objectif ici est d'avoir un cahier des charges validé par le client pour pouvoir commencer à coder dès lundi 22 mai. 
+* [Modèle de CdC](https://drive.google.com/open?id=0B2XWOEdmVT6WY003MzNJZVNJcUFIa3ZWRkZCbWJBY3F1bVk4)
+* Transcrivez le besoin en détail. Le CDC doit contenir tout ce dont vous avez besoin pour coder ainsi que tout ce que veut le client. Il vous servira de référence tout au long du développement. 
 
 ## Mercredi
 ### Révisions
 
 ## Jeudi 
 ### Randori (PHP)
+### Présentations
 
 ## Vendredi
-### Présentations
+### Carrefour emploi
+* [Le site de l'événement](http://www.carrefoursemploi.org/minisites4/toulouse2017/presentation.php)
+* Cet événement a lieu au parc des expos à Toulouse, de 9h à 17h. 
+* Il est obligatoire de s'y rendre. Avec un CV, c'est mieux. 
 
 
 ## Liens
