@@ -69,8 +69,16 @@ Réalisez le programme correspondant en TDD.
 ### PHP
 
 ### SQL
+* [Pourquoi SQL?](http://blog.sqlizer.io/posts/sql-43)
+* [Se simplifier la vie avec des vues](https://reflect.io/blog/database-views/)
+* [Comprendre les jointures en passant par les maths](https://medium.com/basecs/set-theory-the-method-to-database-madness-5ec4b4f05d79)
 
 ### Javascript
+* [Arrow functions for beginners](https://hackernoon.com/javascript-arrow-functions-for-beginners-926947fc0cdc)
+* ['this' for beginners](https://hackernoon.com/javascript-the-keyword-this-for-beginners-fb5238d99f85)
+* [Regular expressions for beginners](https://hackernoon.com/javascript-learn-regular-expressions-for-beginners-bb6107015d91)
+* [30j pour maîtriser javascript](https://javascript30.com/)
+* [Petit jeu pour maîtriser les boucles en Js](http://play.elevatorsaga.com/
 
 ### HTML/CSS
 * [IotaCSS](https://medium.com/iotacss/introducing-iotacss-c2d29d5ff893)
@@ -82,5 +90,7 @@ Réalisez le programme correspondant en TDD.
 * [Icons](http://img.icons8.com/)
 
 ### MISC DEV
+* [Devenir dev web](https://www.theodinproject.com/)
+* [Des ressources gratuites et témoignages pour devenir dev FullStack](https://hackernoon.com/100-free-resources-to-learn-full-stack-web-development-5b40e0bdf5f2)
 
 ### MISC
