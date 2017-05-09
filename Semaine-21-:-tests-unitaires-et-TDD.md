@@ -36,7 +36,7 @@ Dans l'ordre :
 * Un bug qui apparaît = (au moins) un test unitaire qui manque.
 * Attention : tout au long du cycle de vie du projet, veiller à bien créer un test unitaire également en cas de bug!    
 * Une modif de code => dérouler à nouveau TOUS les tests unitaires.
-* Dans l'idéal le code de chaque test unitaire permet à lui seul de comprendre à quoi sert celui-ci.
+* Dans l'idéal, le code de chaque test unitaire permet à lui seul de comprendre à quoi sert celui-ci.
 
 #### Ressources
 * [TDD](https://martinfowler.com/bliki/TestDrivenDevelopment.html)
