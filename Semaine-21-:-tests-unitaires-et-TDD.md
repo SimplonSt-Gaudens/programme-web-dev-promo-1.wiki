@@ -13,9 +13,10 @@ Note : cette semaine, nous verrons les tests via PHP. Sachez qu'il existe des ou
 
 ### Choisir les présentations de vendredi 19 mai
 
-### Veille techno en mode facile
+### Veille techno en mode facile  
+En gras : si vous deviez n'en garder que deux. 
 * http://www.uxbooth.com/
-* http://javascriptweekly.com/
+* **http://javascriptweekly.com/**
 * https://dbweekly.com/
 * http://frontendfocus.co/
 * https://mobilewebweekly.com/
@@ -23,6 +24,7 @@ Note : cette semaine, nous verrons les tests via PHP. Sachez qu'il existe des ou
 * http://nodeweekly.com/
 * http://www.phpweekly.com/
 * http://sidebar.io/
+* **http://www.hackernewsletter.com/**  
 
 ### Tests unitaires
 Dans l'ordre : 
