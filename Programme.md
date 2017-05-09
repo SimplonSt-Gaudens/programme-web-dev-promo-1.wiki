@@ -19,6 +19,10 @@ ___
 * [Semaine 17](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-17-:-en-attendant-les-vacances)
 * [Vacances](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Vacances)
 * [Semaine 18 : PHP/MySQL](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-18---PHP-SQL)
+* [Semaine 19 : PHP+POO](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-19-:-PHP-POO)
+* [Semaine 20 : projets de groupe](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-20-:-projet)
+* [Semaine 21 : PHP Unit et TDD](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-21-:-tests-unitaires-et-TDD)
+* [Semaine 22 : cahier des charges et insertion](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-22-:-cahier-des-charges,-insertion)
 
 
 
