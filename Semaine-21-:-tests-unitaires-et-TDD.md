@@ -13,6 +13,17 @@ Note : cette semaine, nous verrons les tests via PHP. Sachez qu'il existe des ou
 
 ### Choisir les présentations de vendredi 19 mai
 
+### Veille techno en mode facile
+* http://www.uxbooth.com/
+* http://javascriptweekly.com/
+* https://dbweekly.com/
+* http://frontendfocus.co/
+* https://mobilewebweekly.com/
+* https://news.ycombinator.com/
+* http://nodeweekly.com/
+* http://www.phpweekly.com/
+* http://sidebar.io/
+
 ### Tests unitaires
 Dans l'ordre : 
 * Installez [PHPUnit](https://phpunit.de/getting-started.html).
