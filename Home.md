@@ -10,7 +10,8 @@ CV à envoyer impérativement aux formateurs, **y compris Victor!**
 ## Jeudi 18 mai minuit
 Mise à jour du site de la promo : 
 * "Ils nous ont fait confiance" : projets pédago.
-* Evénements auxquels la promo va participer.
+* Evénements auxquels la promo va participer.   
+-> Aymeric, Lesly, Odile et Thibault.
 
 ## Présentations
 ### 12 mai
