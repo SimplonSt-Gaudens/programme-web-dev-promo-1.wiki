@@ -104,6 +104,7 @@ Réalisez le programme correspondant en TDD.
 * [Icons](http://img.icons8.com/)
 
 ### MISC DEV
+* [Security WTF](https://www.troyhunt.com/reckon-youve-seen-some-stupid-security-things-here-hold-my-beer/)
 * [Devenir dev web](https://www.theodinproject.com/)
 * [Des ressources gratuites et témoignages pour devenir dev FullStack](https://hackernoon.com/100-free-resources-to-learn-full-stack-web-development-5b40e0bdf5f2)
 * [Jeu mobile pour apprendre à coder](http://www.hackedapp.com/)
