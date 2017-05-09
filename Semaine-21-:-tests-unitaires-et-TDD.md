@@ -73,6 +73,8 @@ Réalisez le programme correspondant en TDD.
 ### Javascript
 
 ### HTML/CSS
+* [Icons](http://img.icons8.com/)
+* [IotaCSS](https://medium.com/iotacss/introducing-iotacss-c2d29d5ff893)
 
 ### Git
 
