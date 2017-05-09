@@ -5,7 +5,12 @@ ___
 > N'oubliez pas pour chaque rendu de bien mettre [simplon_stgau_formateurs@framalistes.org](simplon_stgau_formateurs@framalistes.org) en copie et de déposer le tout sur votre github! Dans votre mail, indiquez bien l'adresse de CHAQUE repository! Si vous le pouvez, envoyez directement un lien vers votre travail en ligne via github pages. Pour PHP, passez par Heroku.
 
 ## Dimanche 14 mai minuit
-CV à envoyer impérativement aux formateurs, y compris Victor!
+CV à envoyer impérativement aux formateurs, **y compris Victor!**
+
+## Jeudi 18 mai minuit
+Mise à jour du site de la promo : 
+* "Ils nous ont fait confiance" : projets pédago.
+* Evénements auxquels la promo va participer.
 
 ## Présentations
 ### 12 mai
