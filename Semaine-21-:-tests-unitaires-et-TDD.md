@@ -61,11 +61,11 @@ Dans l'ordre :
 * [Calculator](https://github.com/ldevernay/UnitTestCalculator)
 
 #### Nombre mystère 
-● Il faut deviner le nombre choisi par l'ordinateur
-○ choisir un nombre entre 0 et 9
-○ le programme dit si le nombre mystère est plus
+Il faut deviner le nombre choisi par l'ordinateur
+* Choisir un nombre entre 0 et 9
+* Le programme dit si le nombre mystère est plus
 ou moins
-○ après 3 tentatives, la partie est perdue
+* Après 3 tentatives, la partie est perdue
 
 En TDD!
 
@@ -80,6 +80,7 @@ En TDD!
 * 40+5 = 55
 
 Réalisez le programme correspondant en TDD.
+Attention, le code produit sera testé avec d'autres tests.
 
 ## Vendredi
 ### Présentations
