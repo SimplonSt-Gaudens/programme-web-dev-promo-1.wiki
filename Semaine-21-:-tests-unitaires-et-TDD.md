@@ -114,6 +114,7 @@ Attention, le code produit sera testé avec d'autres tests.
 * [Une app iOS sans code?](https://medium.com/@suzannexie/introducing-lightwell-365287103ff5)
 * [Icons](http://img.icons8.com/)
 * [Wireframes](https://medium.muz.li/wireframes-are-dead-why-i-havent-used-wires-in-over-a-year-8027fcce1b3f)
+* [Figma](https://www.figma.com/)
 
 ### MISC DEV
 * [Security WTF](https://www.troyhunt.com/reckon-youve-seen-some-stupid-security-things-here-hold-my-beer/)
