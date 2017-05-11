@@ -115,6 +115,7 @@ Attention, le code produit sera testé avec d'autres tests.
 * [Icons](http://img.icons8.com/)
 * [Wireframes](https://medium.muz.li/wireframes-are-dead-why-i-havent-used-wires-in-over-a-year-8027fcce1b3f)
 * [Figma](https://www.figma.com/)
+* [Mobile navigation patterns](https://blogs.adobe.com/creativecloud/basic-patterns-of-mobile-navigation)
 
 ### MISC DEV
 * [Security WTF](https://www.troyhunt.com/reckon-youve-seen-some-stupid-security-things-here-hold-my-beer/)
