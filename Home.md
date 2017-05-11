@@ -7,6 +7,9 @@ ___
 ## Dimanche 14 mai minuit
 CV à envoyer impérativement aux formateurs, **y compris Victor!**
 
+## Mardi 16 mai minuit
+[Choisir un projet pédagogique](https://docs.google.com/spreadsheets/d/1BiPZP6aW27zviYJEfTC2cgYzmBGfRJfHklqWCiGeIfk/edit?usp=sharing)
+
 ## Jeudi 18 mai minuit
 Mise à jour du site de la promo : 
 * "Ils nous ont fait confiance" : projets pédago.
