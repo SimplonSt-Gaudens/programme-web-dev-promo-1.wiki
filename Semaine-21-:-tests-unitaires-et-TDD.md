@@ -124,6 +124,7 @@ Attention, le code produit sera testé avec d'autres tests.
 * [Jeu mobile pour apprendre à coder](http://www.hackedapp.com/)
 * [Se lancer dans la VR](https://blog.ycombinator.com/how-to-get-into-vr)
 * [Liux DIY](https://github.com/MichielDerhaeg/build-linux)
+* [Design better data tables](https://uxdesign.cc/design-better-data-tables-4ecc99d23356)
 
 ### MISC
 * [Stop the standup meeting](http://devteams.at/stop_the_daily_standup_meeting)
