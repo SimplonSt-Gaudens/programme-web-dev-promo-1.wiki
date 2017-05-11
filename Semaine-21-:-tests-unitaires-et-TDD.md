@@ -129,3 +129,4 @@ Attention, le code produit sera testé avec d'autres tests.
 ### MISC
 * [Stop the standup meeting](http://devteams.at/stop_the_daily_standup_meeting)
 * [SEO : Google's algorithm](https://medium.freecodecamp.com/seo-secrets-reverse-engineering-googles-algorithm-92fad4f5a39)
+* [**Exprimer son besoin**](https://www.smashingmagazine.com/2017/05/writing-mobile-application-requirements/)
