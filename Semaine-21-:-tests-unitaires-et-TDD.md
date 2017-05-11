@@ -56,6 +56,8 @@ Dans l'ordre :
 * [Les katas pour apprendre le TDD](http://www.peterprovost.org/blog/2012/05/02/kata-the-only-way-to-learn-tdd)
 * [Topo Agile](http://referentiel.institut-agile.fr/tdd.html)
 * [Critères pour mesurer la simplicité du code](http://referentiel.institut-agile.fr/simplicite.html)
+* [Par l'exemple](http://www.eecs.yorku.ca/course_archive/2003-04/W/3311/sectionM/case_studies/money/KentBeck_TDD_byexample.pdf)
+* [Master Class](https://www.youtube.com/watch?v=l8dQr28Y6BU)
 
 ### Exercice
 * [Calculator](https://github.com/ldevernay/UnitTestCalculator)
@@ -125,6 +127,7 @@ Attention, le code produit sera testé avec d'autres tests.
 * [Se lancer dans la VR](https://blog.ycombinator.com/how-to-get-into-vr)
 * [Liux DIY](https://github.com/MichielDerhaeg/build-linux)
 * [Design better data tables](https://uxdesign.cc/design-better-data-tables-4ecc99d23356)
+* [Front-end dev](https://alligator.io)
 
 ### MISC
 * [Stop the standup meeting](http://devteams.at/stop_the_daily_standup_meeting)
