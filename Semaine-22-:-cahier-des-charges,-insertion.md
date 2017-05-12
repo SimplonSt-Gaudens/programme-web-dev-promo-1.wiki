@@ -7,13 +7,14 @@
 ## Lundi
 ### Correction des exos
 ### Choisir les présentations du vendredi suivant
-### Bonus : modèle entité-association
+### MasterClass React par Jordan
 
 ## Mardi
 ### Présentation des projets pédago
 * 9h : MaSphere/Episcene
 * 16h : ProSoluce
-* ??? : Ludmilla
+
+=> [Choisir un projet pédagogique avant mardi 16 mai minuit](https://drive.google.com/open?id=1BiPZP6aW27zviYJEfTC2cgYzmBGfRJfHklqWCiGeIfk)
 
 ### Rédiger un cahier des charges   
 L'objectif ici est d'avoir un cahier des charges validé par le client pour pouvoir commencer à coder dès lundi 22 mai. 
@@ -24,7 +25,6 @@ L'objectif ici est d'avoir un cahier des charges validé par le client pour pouv
 ### Révisions
 
 ## Jeudi 
-### Randori (PHP)
 ### Présentations
 
 ## Vendredi
