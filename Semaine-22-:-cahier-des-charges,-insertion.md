@@ -1,4 +1,4 @@
-# Semaine XX
+# Semaine 22
 ## Objectifs
 * Choisir un projet pédago
 * Rédiger un cahier des charges
