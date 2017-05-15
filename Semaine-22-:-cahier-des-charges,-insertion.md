@@ -6,7 +6,7 @@
 
 ## Lundi
 ### Correction des exos
-### Choisir les présentations du vendredi suivant
+### Présentation AltSysNet
 ### MasterClass React par Jordan
 
 ## Mardi
