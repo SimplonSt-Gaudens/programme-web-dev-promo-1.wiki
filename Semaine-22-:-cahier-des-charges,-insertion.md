@@ -46,8 +46,10 @@ L'objectif ici est d'avoir un cahier des charges validé par le client pour pouv
 ### Javascript
 * [Lexique](http://jargon.js.org/)
 * [Secure NodeJS code](https://community.risingstack.com/writing-secure-node-js-code-danny-grander/)
+* [DOM manipulation](https://zellwk.com/blog/js-in-dom/)
 
 ### HTML/CSS
+* [Minimal CSS theme](https://github.com/oxalorg/sakura)
 
 ### Git
 
@@ -59,6 +61,10 @@ L'objectif ici est d'avoir un cahier des charges validé par le client pour pouv
 ### MISC DEV
 * [Project Init](https://pin.gy/cli/)
 * [Small sites & hackers](https://www.sitepoint.com/someone-hack-small-business-website/)
+* [Code coverage](http://labs.ig.com/code-coverage-100-percent-tragedy)
+* [Customize Atom](https://medium.com/productivity-freak/my-atom-editor-setup-for-js-react-9726cd69ad20)
 
 ### MISC
 * [Du crowdfunding pour se lancer?](https://business.tutsplus.com/tutorials/building-your-startup-leveraging-crowdfunding--cms-26723)
+* [The 1% Rule](http://jamesclear.com/the-1-percent-rule)
+* [Pour ceux qui utilisent Pocket](https://github.com/pirate/pocket-archive-stream)
