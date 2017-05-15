@@ -42,6 +42,7 @@ L'objectif ici est d'avoir un cahier des charges validé par le client pour pouv
 ### SQL
 
 ### Javascript
+* [Lexique](http://jargon.js.org/)
 
 ### HTML/CSS
 
