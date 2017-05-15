@@ -38,11 +38,14 @@ L'objectif ici est d'avoir un cahier des charges validé par le client pour pouv
 ### CV
 
 ### PHP
+* [Hosting PHP applications](https://auth0.com/blog/the-ultimate-guide-to-deploying-php-applications/)
 
 ### SQL
+* [Live SQL](https://github.com/rickbergfalk/sqlpad)
 
 ### Javascript
 * [Lexique](http://jargon.js.org/)
+* [Secure NodeJS code](https://community.risingstack.com/writing-secure-node-js-code-danny-grander/)
 
 ### HTML/CSS
 
@@ -51,7 +54,11 @@ L'objectif ici est d'avoir un cahier des charges validé par le client pour pouv
 ### Game
 
 ### Design
+* [Inclusiveness in design](http://byalicelee.com/wordpress/)
 
 ### MISC DEV
+* [Project Init](https://pin.gy/cli/)
+* [Small sites & hackers](https://www.sitepoint.com/someone-hack-small-business-website/)
 
 ### MISC
+* [Du crowdfunding pour se lancer?](https://business.tutsplus.com/tutorials/building-your-startup-leveraging-crowdfunding--cms-26723)
