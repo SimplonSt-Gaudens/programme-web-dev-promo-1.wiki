@@ -47,6 +47,7 @@ L'objectif ici est d'avoir un cahier des charges validé par le client pour pouv
 * [Lexique](http://jargon.js.org/)
 * [Secure NodeJS code](https://community.risingstack.com/writing-secure-node-js-code-danny-grander/)
 * [DOM manipulation](https://zellwk.com/blog/js-in-dom/)
+* [Fetch](https://css-tricks.com/using-fetch/)
 
 ### HTML/CSS
 * [Minimal CSS theme](https://github.com/oxalorg/sakura)
