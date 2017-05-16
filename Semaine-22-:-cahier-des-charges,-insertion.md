@@ -21,6 +21,10 @@ L'objectif ici est d'avoir un cahier des charges validé par le client pour pouv
 * [Modèle de CdC](https://drive.google.com/open?id=0B2XWOEdmVT6WY003MzNJZVNJcUFIa3ZWRkZCbWJBY3F1bVk4)
 * Transcrivez le besoin en détail. Le CDC doit contenir tout ce dont vous avez besoin pour coder ainsi que tout ce que veut le client. Il vous servira de référence tout au long du développement. 
 
+### Kata
+Déterminer à quelle date et quelle heure une personne sera âgée d'une Gigaseconde en fonction de sa date et de son heure de naissance.   
+https://github.com/simplonco/php-gigasecond
+
 ## Mercredi
 ### Révisions
 
