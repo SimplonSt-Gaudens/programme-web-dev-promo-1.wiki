@@ -7,7 +7,7 @@
 ## Lundi
 ### Correction des exos
 ### Présentation AltSysNet
-### MasterClass React par Jordan
+### [MasterClass React par Jordan](https://github.com/SimplonSt-Gaudens/MC-React)
 
 ## Mardi
 ### Présentation des projets pédago
