@@ -70,6 +70,7 @@ https://github.com/simplonco/php-gigasecond
 * [Small sites & hackers](https://www.sitepoint.com/someone-hack-small-business-website/)
 * [Code coverage](http://labs.ig.com/code-coverage-100-percent-tragedy)
 * [Customize Atom](https://medium.com/productivity-freak/my-atom-editor-setup-for-js-react-9726cd69ad20)
+* [Am I a real developper](http://amiarealdeveloper.com/)
 
 ### MISC
 * [Du crowdfunding pour se lancer?](https://business.tutsplus.com/tutorials/building-your-startup-leveraging-crowdfunding--cms-26723)
