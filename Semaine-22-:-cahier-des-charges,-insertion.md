@@ -46,6 +46,7 @@ https://github.com/simplonco/php-gigasecond
 
 ### SQL
 * [Live SQL](https://github.com/rickbergfalk/sqlpad)
+* [Free DB Hosting](https://www.caspio.com/)
 
 ### Javascript
 * [Lexique](http://jargon.js.org/)
