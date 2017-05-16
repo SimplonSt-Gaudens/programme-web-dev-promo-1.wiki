@@ -52,6 +52,7 @@ https://github.com/simplonco/php-gigasecond
 * [Secure NodeJS code](https://community.risingstack.com/writing-secure-node-js-code-danny-grander/)
 * [DOM manipulation](https://zellwk.com/blog/js-in-dom/)
 * [Fetch](https://css-tricks.com/using-fetch/)
+* [Recursion](http://lucasfcosta.com/2017/05/08/All-About-Recursion-PTC-TCO-and-STC-in-JavaScript.html)
 
 ### HTML/CSS
 * [Minimal CSS theme](https://github.com/oxalorg/sakura)
