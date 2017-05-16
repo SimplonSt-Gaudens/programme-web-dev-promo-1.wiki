@@ -63,6 +63,7 @@ https://github.com/simplonco/php-gigasecond
 
 ### Design
 * [Inclusiveness in design](http://byalicelee.com/wordpress/)
+* [Evil icons](http://evil-icons.io/)
 
 ### MISC DEV
 * [Project Init](https://pin.gy/cli/)
