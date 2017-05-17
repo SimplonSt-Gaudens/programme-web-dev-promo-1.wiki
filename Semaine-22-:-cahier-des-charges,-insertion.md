@@ -30,6 +30,7 @@ https://github.com/simplonco/php-gigasecond
 
 ## Jeudi 
 ### Présentations
+### Restitution des cahiers des charges avant minuit
 
 ## Vendredi
 ### Carrefour emploi
