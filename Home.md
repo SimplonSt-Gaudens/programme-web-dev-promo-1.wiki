@@ -18,6 +18,8 @@ ___
 ### 18 mai
 * Odile : Meteor
 * Patrick : e-marketing
+
+### 25 mai
 * Thibault : MongoDB
 
 ## Dates
