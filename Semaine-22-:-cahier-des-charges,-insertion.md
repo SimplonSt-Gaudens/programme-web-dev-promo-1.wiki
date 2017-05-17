@@ -56,6 +56,7 @@ https://github.com/simplonco/php-gigasecond
 * [Recursion](http://lucasfcosta.com/2017/05/08/All-About-Recursion-PTC-TCO-and-STC-in-JavaScript.html)
 * [JsWarrior](http://jswarrior.fusioncharts.com/)
 * [CrunchZilla](http://www.crunchzilla.com/)
+* [d3.js/learning curve](https://medium.com/@enjalot/the-hitchhikers-guide-to-d3-js-a8552174733a)
 
 ### HTML/CSS
 * [Minimal CSS theme](https://github.com/oxalorg/sakura)
