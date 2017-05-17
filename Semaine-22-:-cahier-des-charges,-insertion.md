@@ -64,6 +64,7 @@ https://github.com/simplonco/php-gigasecond
 * [Minimal CSS theme](https://github.com/oxalorg/sakura)
 
 ### Git
+* [Atom || Desktop](https://github.com/blog/2362-announcing-git-integration-for-atom-and-github-desktop-beta)
 
 ### Game
 * [Apprendre en jouant](https://js.checkio.org/)
