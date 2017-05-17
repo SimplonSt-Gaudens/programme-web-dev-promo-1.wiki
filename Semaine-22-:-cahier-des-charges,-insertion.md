@@ -66,6 +66,7 @@ https://github.com/simplonco/php-gigasecond
 ### Git
 
 ### Game
+* [Apprendre en jouant](https://js.checkio.org/)
 
 ### Design
 * [Inclusiveness in design](http://byalicelee.com/wordpress/)
