@@ -22,6 +22,12 @@ ___
 ### 25 mai
 * Thibault : MongoDB
 
+### 12 juin à 13h30  
+RDV à la Chapelle St-Jacques pour une après-midi AR.
+
+### 13 et 14 juin  
+Challenge interpromo.
+
 ## Dates
 ### Vacances
 * du 8 au 16 juillet
