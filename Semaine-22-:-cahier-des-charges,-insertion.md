@@ -37,6 +37,7 @@ https://github.com/simplonco/php-gigasecond
 * [Le site de l'événement](http://www.carrefoursemploi.org/minisites4/toulouse2017/presentation.php)
 * Cet événement a lieu au parc des expos à Toulouse, de 9h à 17h. 
 * Il est obligatoire de s'y rendre. Avec un CV, c'est mieux. 
+* [S'organiser pour vendredi](https://docs.google.com/spreadsheets/d/1dJJq3xGOK7mzZHhoveYjmKU1b0FE5Ju-knZtjCAl3sw/edit?usp=sharing)
 
 
 ## Liens
