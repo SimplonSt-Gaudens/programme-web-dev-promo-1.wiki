@@ -11,6 +11,7 @@
 * [PHP Unit par Aymeric](http://slides.com/aymeric-1/php_unit#/)
 * [Lumen](https://prezi.com/9hwendaefywa/untitled-prezi/)
 * [Slim](http://slides.com/aymeric-1/deck#/)
+* [Prestashop par David](http://slides.com/ddiez31/prestashop-masterclass#/)
 
 ## Outils
 * [Codepen.io par Raphaël](https://prezi.com/nay1g7c5gasw/codepenio/)
