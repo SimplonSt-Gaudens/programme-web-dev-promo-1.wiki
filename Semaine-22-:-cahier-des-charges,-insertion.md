@@ -75,6 +75,7 @@ https://github.com/simplonco/php-gigasecond
 * [Evil icons](http://evil-icons.io/)
 
 ### MISC DEV
+* [365j de webdev](http://anthonywelc.com/365joursdewebdev/)
 * [Project Init](https://pin.gy/cli/)
 * [Small sites & hackers](https://www.sitepoint.com/someone-hack-small-business-website/)
 * [Code coverage](http://labs.ig.com/code-coverage-100-percent-tragedy)
