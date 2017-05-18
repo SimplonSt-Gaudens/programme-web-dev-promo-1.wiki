@@ -16,11 +16,11 @@ ___
 ## Présentations
 
 ### 18 mai
-* Odile : Meteor
 * Patrick : e-marketing
 
 ### 25 mai
 * Thibault : MongoDB
+* Odile : Meteor
 
 ### 12 juin à 13h30  
 RDV à la Chapelle St-Jacques pour une après-midi AR.
