@@ -73,6 +73,7 @@ https://github.com/simplonco/php-gigasecond
 ### Design
 * [Inclusiveness in design](http://byalicelee.com/wordpress/)
 * [Evil icons](http://evil-icons.io/)
+* [Style guides](https://speckyboy.com/inspirational-examples-ui-style-guides/)
 
 ### MISC DEV
 * [365j de webdev](http://anthonywelc.com/365joursdewebdev/)
@@ -81,6 +82,7 @@ https://github.com/simplonco/php-gigasecond
 * [Code coverage](http://labs.ig.com/code-coverage-100-percent-tragedy)
 * [Customize Atom](https://medium.com/productivity-freak/my-atom-editor-setup-for-js-react-9726cd69ad20)
 * [Am I a real developper](http://amiarealdeveloper.com/)
+* [Prise de notes](http://medleytext.net/)
 
 ### MISC
 * [Du crowdfunding pour se lancer?](https://business.tutsplus.com/tutorials/building-your-startup-leveraging-crowdfunding--cms-26723)
