@@ -45,6 +45,7 @@ https://github.com/simplonco/php-gigasecond
 
 ### PHP
 * [Hosting PHP applications](https://auth0.com/blog/the-ultimate-guide-to-deploying-php-applications/)
+* [Gestion utilisateurs dans Symfony2](https://www.wanadev.fr/11-kit-de-survie-symfony2-gestion-utilisateur-sans-fosuserbundle/)
 
 ### SQL
 * [Live SQL](https://github.com/rickbergfalk/sqlpad)
