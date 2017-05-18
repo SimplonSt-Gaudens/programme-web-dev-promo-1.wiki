@@ -24,6 +24,7 @@
 * [Le cloud computing par Thibault](https://prezi.com/zfi0n32pqxdw/le-cloud-computing)
 * [Veille technologique par David](http://prezi.com/o9levnhkl3ds/)
 * [ESS par Jérôme](https://github.com/SimplonSt-Gaudens/Presentations/blob/master/ESS_presentationJerome.odp)
+* [Digital marketing](http://slides.com/pat31/deck#/)
 
 
 # Présentations Flex
