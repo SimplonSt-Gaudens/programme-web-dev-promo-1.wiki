@@ -42,6 +42,7 @@ Point projet par mail, tests unitaires, kanban, etc.
 * [React fundamentals](https://reacttraining.com/online/react-fundamentals)
 * [Javascript basics](https://www.youtube.com/playlist?list=PLWKjhJtqVAbk2qRZtWSzCIN38JC_NdhW5)
 * [Révisez les logos](https://javascript-game.firebaseapp.com/#/)
+* [Return true](http://alf.nu/ReturnTrue)
 
 ### HTML/CSS
 * [Tuto](http://marksheet.io/)
