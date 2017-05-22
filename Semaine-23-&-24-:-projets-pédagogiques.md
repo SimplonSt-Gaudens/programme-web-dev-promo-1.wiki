@@ -43,6 +43,7 @@ Point projet par mail, tests unitaires, kanban, etc.
 * [Javascript basics](https://www.youtube.com/playlist?list=PLWKjhJtqVAbk2qRZtWSzCIN38JC_NdhW5)
 * [Révisez les logos](https://javascript-game.firebaseapp.com/#/)
 * [Return true](http://alf.nu/ReturnTrue)
+* [DevQuest](https://dev-quests.appspot.com/)
 
 ### HTML/CSS
 * [Tuto](http://marksheet.io/)
