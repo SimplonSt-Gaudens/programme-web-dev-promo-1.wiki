@@ -32,27 +32,33 @@ Point projet par mail, tests unitaires, kanban, etc.
 ### CV
 
 ### PHP
+* [Du neuf dans PHP 7.1](https://sebastiandedeyne.com/posts/2017/the-list-function-and-practical-uses-of-array-destructuring-in-php)
 
 ### SQL
 
 ### Javascript
 * [Functions](https://bocoup.com/blog/the-many-faces-of-functions-in-javascript)
 * [Js Objects](http://blog.brew.com.hk/not-everything-in-javascript-is-an-object)
+* [React fundamentals](https://reacttraining.com/online/react-fundamentals)
+* [Javascript basics](https://www.youtube.com/playlist?list=PLWKjhJtqVAbk2qRZtWSzCIN38JC_NdhW5)
 
 ### HTML/CSS
 * [Tuto](http://marksheet.io/)
 
 ### Git
 * [Submitting a pull request](http://www.stumbleupon.com/su/5ag5YR/:1WIyEjx33:nrBc9ml@/cheesecakelabs.com/blog/git-etiquette-submitting-pull-request)
+* [Tuto](https://gitorials.com/)
 
 ### Game
 
 ### Design
+* [UX/UI](https://uxplanet.org/difference-between-ui-ux-6324fc7402ba)
 
 ### MISC DEV
 * [Kotlin](http://kotlinlang.org/)
 * [Une webapp sans coder](http://mavo.io/)
 * [Tidy code](https://csswizardry.com/2017/05/writing-tidy-code)
+* [Security checklist](https://simplesecurity.sensedeep.com/web-developer-security-checklist-f2e4f43c9c56)
 
 ### MISC
 * [Ma première semaine chez Simplon](https://medium.com/@SteveHeinis/ma-premi%C3%A8re-semaine-%C3%A0-simplon-edc1cf3fba8)
