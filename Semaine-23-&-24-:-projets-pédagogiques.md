@@ -41,6 +41,7 @@ Point projet par mail, tests unitaires, kanban, etc.
 * [Js Objects](http://blog.brew.com.hk/not-everything-in-javascript-is-an-object)
 * [React fundamentals](https://reacttraining.com/online/react-fundamentals)
 * [Javascript basics](https://www.youtube.com/playlist?list=PLWKjhJtqVAbk2qRZtWSzCIN38JC_NdhW5)
+* [Révisez les logos](https://javascript-game.firebaseapp.com/#/)
 
 ### HTML/CSS
 * [Tuto](http://marksheet.io/)
