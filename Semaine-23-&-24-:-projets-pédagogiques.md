@@ -62,6 +62,7 @@ Point projet par mail, tests unitaires, kanban, etc.
 * [Une webapp sans coder](http://mavo.io/)
 * [Tidy code](https://csswizardry.com/2017/05/writing-tidy-code)
 * [Security checklist](https://simplesecurity.sensedeep.com/web-developer-security-checklist-f2e4f43c9c56)
+* [Déploiement rapide](https://zeit.co/now)
 
 ### MISC
 * [Ma première semaine chez Simplon](https://medium.com/@SteveHeinis/ma-premi%C3%A8re-semaine-%C3%A0-simplon-edc1cf3fba8)
