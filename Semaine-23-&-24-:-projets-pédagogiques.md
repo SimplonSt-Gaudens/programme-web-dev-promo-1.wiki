@@ -44,6 +44,7 @@ Point projet par mail, tests unitaires, kanban, etc.
 * [Révisez les logos](https://javascript-game.firebaseapp.com/#/)
 * [Return true](http://alf.nu/ReturnTrue)
 * [DevQuest](https://dev-quests.appspot.com/)
+* [Design patterns](https://code.tutsplus.com/courses/php-design-patterns?ec_promo=teaser_post_short)
 
 ### HTML/CSS
 * [Tuto](http://marksheet.io/)
