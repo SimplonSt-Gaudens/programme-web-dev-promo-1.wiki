@@ -45,6 +45,7 @@ Point projet par mail, tests unitaires, kanban, etc.
 * [Return true](http://alf.nu/ReturnTrue)
 * [DevQuest](https://dev-quests.appspot.com/)
 * [Design patterns](https://code.tutsplus.com/courses/php-design-patterns?ec_promo=teaser_post_short)
+* [Tests unitaires](https://raygun.com/blog/javascript-unit-testing-frameworks/)
 
 ### HTML/CSS
 * [Tuto](http://marksheet.io/)
@@ -69,6 +70,7 @@ Point projet par mail, tests unitaires, kanban, etc.
 * [Les bases du webdev](https://www.youtube.com/watch?v=sBzRwzY7G-k&feature=youtu.be)
 * [Maîtriser le dev](https://www.youtube.com/watch?v=0yzRW8yqN4M&feature=youtu.be)
 * [Devenir employable en tant que dev](https://www.youtube.com/watch?v=6G3kQyqMFpQ&feature=youtu.be)
+* [Google I/O](https://dev.to/mxcoder/google-io-for-web-development)
 
 ### MISC DEV
 * [Kotlin](http://kotlinlang.org/)
@@ -78,6 +80,7 @@ Point projet par mail, tests unitaires, kanban, etc.
 * [Déploiement rapide](https://zeit.co/now)
 * [Free tools](https://medium.com/@ti_asif/200-best-free-tools-resources-for-front-end-web-developers-3fb3c415a643)
 * [Hébergement](https://bitnami.com/)
+* [Le futur du webdev](https://css-tricks.com/future-front-end-web-development)
 
 ### MISC
 * [Ma première semaine chez Simplon](https://medium.com/@SteveHeinis/ma-premi%C3%A8re-semaine-%C3%A0-simplon-edc1cf3fba8)
