@@ -15,11 +15,12 @@ Présentation des résultats
 ### ES6
 Pour le JS orienté objet, mieux vaut se diriger vers l'EcmaScript 2015 (aka ES2015 aka ES6), voire Typescript.
 
-## Ecmascript 2015
+* [ES2015 rajoute un certain nombre de fonctionnalités et de sucres syntaxiques](https://github.com/SimplonSt-Gaudens/programme-web-dev/blob/master/es6.pdf)
+
+
+#### Liens
 
 * [Spécificités](http://es6-features.org)
-
-* [ES2015 rajoute un certain nombre de fonctionnalités et de sucres syntaxiques](https://github.com/SimplonSt-Gaudens/programme-web-dev/blob/master/es6.pdf)
 
 * [Principales nouveautés de ES2015](http://ronanlevesque.fr/articles/les-principales-nouveautes-de-es6/)
 
@@ -36,12 +37,12 @@ Pour le JS orienté objet, mieux vaut se diriger vers l'EcmaScript 2015 (aka ES2
 * [Promises](http://kosamari.com/notes/the-promise-of-a-burger-party)
 
 
-## Babel
+#### Babel
 * [BabelJS](http://www.babeljs.io) » *transpiler* / traducteur ES2015 vers "vanillaJS"
 * [BabelJS CLI](https://github.com/SimplonTlse02/programme-dev-web/tree/master/2016-12-19_semaine-16/babel-cli)
 * [Version en ligne](http://babeljs.io/repl/#?babili=false&evaluate=true&lineWrap=false&presets=latest%2Creact%2Cstage-2&targets=&browsers=&builtIns=false&experimental=false&loose=false&spec=false&code=%5B1%2C2%2C3%5D.map(n%20%3D%3E%20n%20%2B%201)%3B&playground=true)
 
-## Exercice
+#### Exercice
 * https://github.com/SimplonTlse02/programme-dev-web/tree/master/2016-12-19_semaine-16/hello-xmas
 
 ## Vendredi
