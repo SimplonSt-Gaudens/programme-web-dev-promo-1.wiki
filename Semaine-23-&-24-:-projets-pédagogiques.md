@@ -77,6 +77,7 @@ Point projet par mail, tests unitaires, kanban, etc.
 * [Security checklist](https://simplesecurity.sensedeep.com/web-developer-security-checklist-f2e4f43c9c56)
 * [Déploiement rapide](https://zeit.co/now)
 * [Free tools](https://medium.com/@ti_asif/200-best-free-tools-resources-for-front-end-web-developers-3fb3c415a643)
+* [Hébergement](https://bitnami.com/)
 
 ### MISC
 * [Ma première semaine chez Simplon](https://medium.com/@SteveHeinis/ma-premi%C3%A8re-semaine-%C3%A0-simplon-edc1cf3fba8)
