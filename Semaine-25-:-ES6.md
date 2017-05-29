@@ -1,4 +1,19 @@
-Pour le JS orienté objet mieux vaut se diriger vers l'EcmaScript 2015 (aka ES2015 aka ES6), voire Typescript.
+# Semaine 25
+## Objectifs
+* Se remettre dans le bain avec Js
+* Préparer le terrain pour les frameworks Js
+
+## Mardi
+### Présentations
+* Faire le point sur les présentations de cette semaine
+* Lister les présentations de la semaine prochaine.
+
+## Jeudi 
+### Projets pédagogiques
+Présentation des résultats
+
+### ES6
+Pour le JS orienté objet, mieux vaut se diriger vers l'EcmaScript 2015 (aka ES2015 aka ES6), voire Typescript.
 
 ## Ecmascript 2015
 
@@ -21,7 +36,6 @@ Pour le JS orienté objet mieux vaut se diriger vers l'EcmaScript 2015 (aka ES20
 * [Promises](http://kosamari.com/notes/the-promise-of-a-burger-party)
 
 
-
 ## Babel
 * [BabelJS](http://www.babeljs.io) » *transpiler* / traducteur ES2015 vers "vanillaJS"
 * [BabelJS CLI](https://github.com/SimplonTlse02/programme-dev-web/tree/master/2016-12-19_semaine-16/babel-cli)
@@ -29,10 +43,12 @@ Pour le JS orienté objet mieux vaut se diriger vers l'EcmaScript 2015 (aka ES20
 
 ## Exercice
 * https://github.com/SimplonTlse02/programme-dev-web/tree/master/2016-12-19_semaine-16/hello-xmas
-* [Reprendre What a day en ES6 avec Brunch](https://github.com/SimplonTlse02/what-a-day)
+
+## Vendredi
+### Présentations
 
 
-## Typescript
+### Typescript
 
 TypeScript est une extension de JS et de ES6. La particularité de TS est d'offrir un système de typage.
 
@@ -49,3 +65,26 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 - [:memo: Visual Studio Code](https://code.visualstudio.com) : meilleur éditeur (gratuit) pour Typescript
 
 - [:memo: Introduction à typeScript :fr:](http://yahiko.developpez.com/tutoriels/introduction-typescript/)
+
+
+## Liens
+### CV
+
+### PHP
+
+### SQL
+
+### Javascript
+
+### HTML/CSS
+
+### Git
+
+### Game
+
+### Design
+
+### MISC DEV
+
+### MISC
+
