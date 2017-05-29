@@ -56,7 +56,19 @@ Point projet par mail, tests unitaires, kanban, etc.
 ### Game
 
 ### Design
-* [UX/UI](https://uxplanet.org/difference-between-ui-ux-6324fc7402ba)
+* [UX/UI](https://uxplanet.org/difference-between-ui-ux-6324fc7https://www.youtube.com/watch?v=qZKvZzRynLE&feature=youtu.be402ba)
+
+### Le plein de vidéos!
+* [Apprendre à coder](https://www.youtube.com/watch?v=qZKvZzRynLE&feature=youtu.be)
+* [Tuto portfolio](https://www.youtube.com/watch?v=2klCZXwfvLs&feature=youtu.be)
+* [Expressions régulières](https://www.youtube.com/watch?v=EkluES9Rvak&feature=youtu.be)
+* [Js en une vidéo](https://www.youtube.com/watch?v=fju9ii8YsGs&feature=youtu.be)
+* [this](https://www.youtube.com/watch?v=JduQUNn7L4w&feature=youtu.be)
+* [Weird parts of Js](https://www.youtube.com/watch?v=Bv_5Zv5c-Ts&feature=youtu.be)
+* [Apprendre à coder](https://www.youtube.com/watch?v=cySXdUEX0Xw&feature=youtu.be)
+* [Les bases du webdev](https://www.youtube.com/watch?v=sBzRwzY7G-k&feature=youtu.be)
+* [Maîtriser le dev](https://www.youtube.com/watch?v=0yzRW8yqN4M&feature=youtu.be)
+* [Devenir employable en tant que dev](https://www.youtube.com/watch?v=6G3kQyqMFpQ&feature=youtu.be)
 
 ### MISC DEV
 * [Kotlin](http://kotlinlang.org/)
