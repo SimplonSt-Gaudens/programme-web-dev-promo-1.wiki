@@ -48,6 +48,8 @@ Point projet par mail, tests unitaires, kanban, etc.
 * [Tests unitaires](https://raygun.com/blog/javascript-unit-testing-frameworks/)
 * [La propagation des événements expliquée clairement](https://www.sitepoint.com/event-bubbling-javascript/)
 * [Fun experiments](https://www.sitepoint.com/improve-javascript-learning-experiments)
+* [Build a quizz](https://www.sitepoint.com/simple-javascript-quiz/)
+* [Quels frameworks/librairies utiliser?](https://www.sitepoint.com/top-javascript-frameworks-libraries-tools-use/)
 
 ### HTML/CSS
 * [Tuto](http://marksheet.io/)
