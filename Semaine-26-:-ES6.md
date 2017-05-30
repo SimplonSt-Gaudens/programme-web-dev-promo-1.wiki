@@ -9,9 +9,6 @@
 * Lister les présentations de la semaine prochaine.
 
 ## Jeudi 
-### Projets pédagogiques
-Présentation des résultats
-
 ### ES6
 Pour le JS orienté objet, mieux vaut se diriger vers l'EcmaScript 2015 (aka ES2015 aka ES6), voire Typescript.
 
