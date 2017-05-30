@@ -91,3 +91,4 @@ Point projet par mail, tests unitaires, kanban, etc.
 ### MISC
 * [Ma première semaine chez Simplon](https://medium.com/@SteveHeinis/ma-premi%C3%A8re-semaine-%C3%A0-simplon-edc1cf3fba8)
 * [Freelance](https://www.and.co/slash-workers)
+* [Gérer des projets info avec des enfants](https://openclassrooms.com/courses/gerer-un-projet-informatique-avec-des-enfants)
