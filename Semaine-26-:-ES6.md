@@ -1,4 +1,4 @@
-# Semaine 25
+# Semaine 26
 ## Objectifs
 * Se remettre dans le bain avec Js
 * Préparer le terrain pour les frameworks Js
