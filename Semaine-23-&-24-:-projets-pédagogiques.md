@@ -59,7 +59,10 @@ Point projet par mail, tests unitaires, kanban, etc.
 ### Game
 
 ### Design
+* [Inspiration](http://calltoidea.com/)
 * [UX/UI](https://uxplanet.org/difference-between-ui-ux-6324fc7https://www.youtube.com/watch?v=qZKvZzRynLE&feature=youtu.be402ba)
+* [Design for emotion](https://inside.dogstudio.be/how-to-design-for-emotions-a-starters-guide-5652073b7a65)
+* [Storytelling in UX](https://uxdesign.cc/6-storytelling-principles-to-improve-your-ux-737f0fc34261)
 
 ### Le plein de vidéos!
 * [Apprendre à coder](https://www.youtube.com/watch?v=qZKvZzRynLE&feature=youtu.be)
