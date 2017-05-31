@@ -30,9 +30,11 @@ Point projet par mail, tests unitaires, kanban, etc.
 
 ## Liens
 ### CV
+* [Tuto pour un CV en une page](https://fr.tuto.com/photoshop/gratuit-creer-son-cv-one-page-en-ligne-photoshop,81941.html)
 
 ### PHP
 * [Du neuf dans PHP 7.1](https://sebastiandedeyne.com/posts/2017/the-list-function-and-practical-uses-of-array-destructuring-in-php)
+* [Composer](https://www.sitepoint.com/re-introducing-composer/)
 
 ### SQL
 
@@ -54,18 +56,25 @@ Point projet par mail, tests unitaires, kanban, etc.
 
 ### HTML/CSS
 * [Tuto](http://marksheet.io/)
+* [Du responsif vite fait bien fait](https://github.com/kitze/sizzy)
+* [Introduction to Sass](https://designmodo.com/introduction-sass/)
 
 ### Git
 * [Submitting a pull request](http://www.stumbleupon.com/su/5ag5YR/:1WIyEjx33:nrBc9ml@/cheesecakelabs.com/blog/git-etiquette-submitting-pull-request)
 * [Tuto](https://gitorials.com/)
+* [Good to know](https://csswizardry.com/2017/05/little-things-i-like-to-do-with-git)
 
 ### Game
+* [Epic moments](https://moments.epic.net) et [le code qui va avec](https://codepen.io/Yakudoo/pen/YXxmYR)
 
 ### Design
 * [Inspiration](http://calltoidea.com/)
 * [UX/UI](https://uxplanet.org/difference-between-ui-ux-6324fc7https://www.youtube.com/watch?v=qZKvZzRynLE&feature=youtu.be402ba)
 * [Design for emotion](https://inside.dogstudio.be/how-to-design-for-emotions-a-starters-guide-5652073b7a65)
-* [Storytelling in UX](https://uxdesign.cc/6-storytelling-principles-to-improve-your-ux-737f0fc34261)
+* [Storytelling in UX](https://uxdesign.cc/6-storytelling-principles-to-improve-your-ux-737f0fc34261)*
+* [Les formulaires, une page à la fois](https://www.smashingmagazine.com/2017/05/better-form-design-one-thing-per-page)
+* [Personas](https://blog.prototypr.io/personas-74c4e1c12ee2)
+* [Trends](https://www.uxpin.com/web-design-trends-2016-definitive-guide?section=intro
 
 ### Le plein de vidéos!
 * [Apprendre à coder](https://www.youtube.com/watch?v=qZKvZzRynLE&feature=youtu.be)
@@ -90,6 +99,7 @@ Point projet par mail, tests unitaires, kanban, etc.
 * [Hébergement](https://bitnami.com/)
 * [Le futur du webdev](https://css-tricks.com/future-front-end-web-development)
 * **[Glossaire tech](http://www.welcometothejungle.co/articles/acronymes-tech)**
+* [Payment Handler API](https://www.w3.org/TR/2017/WD-payment-handler-20170518)
 
 ### MISC
 * [Ma première semaine chez Simplon](https://medium.com/@SteveHeinis/ma-premi%C3%A8re-semaine-%C3%A0-simplon-edc1cf3fba8)
