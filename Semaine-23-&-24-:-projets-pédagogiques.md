@@ -50,6 +50,7 @@ Point projet par mail, tests unitaires, kanban, etc.
 * [Fun experiments](https://www.sitepoint.com/improve-javascript-learning-experiments)
 * [Build a quizz](https://www.sitepoint.com/simple-javascript-quiz/)
 * [Quels frameworks/librairies utiliser?](https://www.sitepoint.com/top-javascript-frameworks-libraries-tools-use/)
+* [Learn Js](https://jscomplete.com/learn-javascript)
 
 ### HTML/CSS
 * [Tuto](http://marksheet.io/)
