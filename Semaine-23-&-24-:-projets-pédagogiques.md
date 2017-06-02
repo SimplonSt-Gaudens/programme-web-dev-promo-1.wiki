@@ -31,6 +31,7 @@ Point projet par mail, tests unitaires, kanban, etc.
 ## Liens
 ### CV
 * [Tuto pour un CV en une page](https://fr.tuto.com/photoshop/gratuit-creer-son-cv-one-page-en-ligne-photoshop,81941.html)
+* [Pitch mail](https://laruche.wizbii.com/lettre-motivation-pitch-mail/)
 
 ### PHP
 * [Du neuf dans PHP 7.1](https://sebastiandedeyne.com/posts/2017/the-list-function-and-practical-uses-of-array-destructuring-in-php)
