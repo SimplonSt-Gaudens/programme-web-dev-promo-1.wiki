@@ -21,6 +21,8 @@ Pour le JS orienté objet, mieux vaut se diriger vers l'EcmaScript 2015 (aka ES2
 
 * [Principales nouveautés de ES2015](http://ronanlevesque.fr/articles/les-principales-nouveautes-de-es6/)
 
+* [Les nouvelles fonctionnalités en détail](https://zellwk.com/blog/es6/)
+
 * [Introduction au JS de demain](https://www.wanadev.fr/introduction-a-ecmascript-6-le-javascript-de-demain/)
 
 * [Dites adieu aux boucles](http://jrsinclair.com/articles/2017/javascript-without-loops/)
