@@ -78,6 +78,7 @@ Point projet par mail, tests unitaires, kanban, etc.
 * [Les formulaires, une page à la fois](https://www.smashingmagazine.com/2017/05/better-form-design-one-thing-per-page)
 * [Personas](https://blog.prototypr.io/personas-74c4e1c12ee2)
 * [Trends](https://www.uxpin.com/web-design-trends-2016-definitive-guide?section=intro)
+* [Get started with UI](http://trydesignlab.com/blog/how-to-get-started-user-interface-ui-design/)
 
 ### Le plein de vidéos!
 * [Apprendre à coder](https://www.youtube.com/watch?v=qZKvZzRynLE&feature=youtu.be)
