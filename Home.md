@@ -5,10 +5,10 @@ ___
 > N'oubliez pas pour chaque rendu de bien mettre [simplon_stgau_formateurs@framalistes.org](simplon_stgau_formateurs@framalistes.org) en copie et de déposer le tout sur votre github! Dans votre mail, indiquez bien l'adresse de CHAQUE repository! Si vous le pouvez, envoyez directement un lien vers votre travail en ligne via github pages. Pour PHP, passez par Heroku.
 
 
-## Mercredi 7 juin minuit
+## Jeudi 8 juin 12h30
 * Rendu des projets pédagogiques
 
-## Jeudi 8 juin
+## Jeudi 8 juin après-midi
 * Restitution des projets pédagogiques
 
 ## Présentations
