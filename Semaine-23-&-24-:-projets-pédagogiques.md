@@ -77,7 +77,7 @@ Point projet par mail, tests unitaires, kanban, etc.
 * [Storytelling in UX](https://uxdesign.cc/6-storytelling-principles-to-improve-your-ux-737f0fc34261)*
 * [Les formulaires, une page à la fois](https://www.smashingmagazine.com/2017/05/better-form-design-one-thing-per-page)
 * [Personas](https://blog.prototypr.io/personas-74c4e1c12ee2)
-* [Trends](https://www.uxpin.com/web-design-trends-2016-definitive-guide?section=intro
+* [Trends](https://www.uxpin.com/web-design-trends-2016-definitive-guide?section=intro)
 
 ### Le plein de vidéos!
 * [Apprendre à coder](https://www.youtube.com/watch?v=qZKvZzRynLE&feature=youtu.be)
