@@ -64,6 +64,7 @@ Point projet par mail, tests unitaires, kanban, etc.
 * [Submitting a pull request](http://www.stumbleupon.com/su/5ag5YR/:1WIyEjx33:nrBc9ml@/cheesecakelabs.com/blog/git-etiquette-submitting-pull-request)
 * [Tuto](https://gitorials.com/)
 * [Good to know](https://csswizardry.com/2017/05/little-things-i-like-to-do-with-git)
+* [Visual Git History of your website](https://github.com/javierbyte/gitpage-timemachine/)
 
 ### Game
 * [Epic moments](https://moments.epic.net) et [le code qui va avec](https://codepen.io/Yakudoo/pen/YXxmYR)
