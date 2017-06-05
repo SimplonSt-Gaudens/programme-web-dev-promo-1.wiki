@@ -87,6 +87,7 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 ### SQL
 
 ### Javascript
+* [Tuto complet](http://javascript.info/)
 
 ### HTML/CSS
 
