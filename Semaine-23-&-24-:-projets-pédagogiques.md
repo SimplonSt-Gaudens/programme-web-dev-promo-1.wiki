@@ -54,6 +54,7 @@ Point projet par mail, tests unitaires, kanban, etc.
 * [Build a quizz](https://www.sitepoint.com/simple-javascript-quiz/)
 * [Quels frameworks/librairies utiliser?](https://www.sitepoint.com/top-javascript-frameworks-libraries-tools-use/)
 * [Learn Js](https://jscomplete.com/learn-javascript)
+* **[Ce qu'il faut savoir sur Js/Node](http://www.infoworld.com/article/3196070/application-development/10-javascript-concepts-nodejs-programmers-must-master.html)**
 
 ### HTML/CSS
 * [Tuto](http://marksheet.io/)
