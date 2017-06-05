@@ -3,12 +3,11 @@
 * Se remettre dans le bain avec Js
 * Préparer le terrain pour les frameworks Js
 
-## Mardi
+## Lundi
 ### Présentations
 * Faire le point sur les présentations de cette semaine
 * Lister les présentations de la semaine prochaine.
 
-## Jeudi 
 ### ES6
 Pour le JS orienté objet, mieux vaut se diriger vers l'EcmaScript 2015 (aka ES2015 aka ES6), voire Typescript.
 
@@ -44,8 +43,14 @@ Pour le JS orienté objet, mieux vaut se diriger vers l'EcmaScript 2015 (aka ES2
 #### Exercice
 * https://github.com/SimplonTlse02/programme-dev-web/tree/master/2016-12-19_semaine-16/hello-xmas
 
-## Vendredi
-### Présentations
+## Mardi
+### Kata
+
+## Mercredi
+### Révisions
+
+## Jeudi
+### Randori
 
 
 ### Typescript
@@ -66,6 +71,9 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 
 - [:memo: Introduction à typeScript :fr:](http://yahiko.developpez.com/tutoriels/introduction-typescript/)
 
+
+## Vendredi
+### Présentations
 
 ## Liens
 ### CV
