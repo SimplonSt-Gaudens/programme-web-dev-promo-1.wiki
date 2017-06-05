@@ -88,6 +88,8 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 
 ### Javascript
 * **[Tuto complet](http://javascript.info/)**
+* [Ce qu'on trouve dans une appli js](https://www.sitepoint.com/anatomy-of-a-modern-javascript-application/)
+* [Exemple détaillé d'une appli Node.js en archi MVC](https://www.sitepoint.com/node-js-mvc-application)
 
 ### HTML/CSS
 
@@ -98,6 +100,7 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 ### Design
 
 ### MISC DEV
+* [Working with legacy code](https://jacquesmattheij.com/improving-a-legacy-codebase)
 
 ### MISC
 
