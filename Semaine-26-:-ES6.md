@@ -34,6 +34,8 @@ Pour le JS orienté objet, mieux vaut se diriger vers l'EcmaScript 2015 (aka ES2
 
 * [Promises](http://kosamari.com/notes/the-promise-of-a-burger-party)
 
+* [Plein de liens](http://codecondo.com/learn-ecmascript-6-resources-javascript-devs/
+
 
 #### Babel
 * [BabelJS](http://www.babeljs.io) » *transpiler* / traducteur ES2015 vers "vanillaJS"
@@ -44,13 +46,15 @@ Pour le JS orienté objet, mieux vaut se diriger vers l'EcmaScript 2015 (aka ES2
 * https://github.com/SimplonTlse02/programme-dev-web/tree/master/2016-12-19_semaine-16/hello-xmas
 
 ## Mardi
-### Kata
+### Kata : c'est la crise ma bonne dame
+Convertissez une colonne de montants en dollars en euros. 
+Ne gardez que les résultats supérieurs à 50€.
 
 ## Mercredi
 ### Révisions
 
 ## Jeudi
-### Randori
+### Randori : [99 bouteilles sur le mur](https://github.com/simplonco/js-beer-song/)
 
 
 ### Typescript
