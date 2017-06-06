@@ -98,6 +98,7 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 ### Game
 
 ### Design
+* [Wake](http://blog.wake.com/free-design-collaboration/)
 
 ### MISC DEV
 * [Working with legacy code](https://jacquesmattheij.com/improving-a-legacy-codebase)
