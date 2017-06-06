@@ -92,6 +92,7 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 * [Exemple détaillé d'une appli Node.js en archi MVC](https://www.sitepoint.com/node-js-mvc-application)
 
 ### HTML/CSS
+* [Mavo](https://mavo.io/)
 
 ### Git
 
@@ -99,6 +100,7 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 
 ### Design
 * [Wake](http://blog.wake.com/free-design-collaboration/)
+* [Inspi : Doberman](https://doberman.co/)
 
 ### MISC DEV
 * [Working with legacy code](https://jacquesmattheij.com/improving-a-legacy-codebase)
