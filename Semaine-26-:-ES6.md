@@ -101,6 +101,7 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 
 ### MISC DEV
 * [Working with legacy code](https://jacquesmattheij.com/improving-a-legacy-codebase)
+* [Read the docs](https://readthedocs.org/)
 
 ### MISC
 
