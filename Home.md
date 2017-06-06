@@ -39,6 +39,12 @@ Challenge interpromo.
 ### Certification
 * dans le mois qui suit la fin de formation
 
+# Dates à retenir
+* Challenge interpromo : 13 & 14 juin
+* Hackathon de Mende : 26 au 28 juin
+* [Devfest Toulouse](https://devfesttoulouse.fr/) : 28 septembre
+* [Mêlée Numérique](https://stgaudens.simplon.co/) : du 18 au 24 septembre
+
 # Tools
 ___
 
@@ -64,3 +70,4 @@ ___
 * [Liens utiles pour chacun](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Promo-%231)
 * [La page facebook de la promo](https://www.facebook.com/simplon.occitanie)
 * [Présentations](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Presentations)
+* [Le site de la promo](https://stgaudens.simplon.co/)
