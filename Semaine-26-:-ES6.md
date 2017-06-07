@@ -81,6 +81,7 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 
 ## Liens
 ### CV
+* [Trouver du boulot, passer des entretiens](http://haseebq.com/how-to-break-into-tech-job-hunting-and-interviews/)
 
 ### PHP
 
@@ -91,24 +92,37 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 * [Ce qu'on trouve dans une appli js](https://www.sitepoint.com/anatomy-of-a-modern-javascript-application/)
 * [Exemple détaillé d'une appli Node.js en archi MVC](https://www.sitepoint.com/node-js-mvc-application)
 
+### SQL
+* [SQL en une page](http://www.cheat-sheets.org/sites/sql.su/)
+
 ### HTML/CSS
 * [Mavo](https://mavo.io/)
 * [Dois-je utiliser?](https://doisjeutiliser.fr/)
 
 ### Git
+* [Hacker's guide to Git](https://wildlyinaccurate.com/a-hackers-guide-to-git/
 
 ### Game
 
 ### Design
 * [Wake](http://blog.wake.com/free-design-collaboration/)
 * [Inspi : Doberman](https://doberman.co/)
+* [Trucs et astuces en vrac](http://carlcheo.com/tech-life-hacks)
 
 ### MISC DEV
 * [Working with legacy code](https://jacquesmattheij.com/improving-a-legacy-codebase)
 * [Read the docs](https://readthedocs.org/)
 * [Test responsive frameworks online](https://www.codeply.com/)
+* **[Ce qu'on attend d'un dev junior](http://blog.thefirehoseproject.com/posts/expectations-of-a-junior-developer/)**
+* [bootcamp Ruby](http://www.thefirehoseproject.com/)
+* [Reconversion en dev](https://realworldcoding.io/become-a-software-developer-at-mid-career-similar-to-a-mountain-climb-5d3e59d9bce6)
+* [Comment devenir dev](http://stories.thefirehoseproject.com/coders-compass)
+* [Ce qu'il faut savoir sur les langages](http://www.thefirehoseproject.com/programming_languages_download)
+* [Mieux coder, mieux gérer les entretiens](http://stories.thefirehoseproject.com/coders-compass/coding-hacks)
+* [L'apprentissage du code](http://blog.thefirehoseproject.com/posts/learn-to-code-and-be-self-reliant/)
 
 ### MISC
 * [Web History](http://thehistoryoftheweb.com/timeline/)
 * [SEO Optimization](https://www.godaddy.com/garage/ebook-seo-small-business/)
+* [Faire de la réalité augmentée](http://www.realite-virtuelle.com/creer-application-realite-augmentee)
 
