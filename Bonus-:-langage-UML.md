@@ -15,6 +15,7 @@ Concrètement, on en utilise surtout trois :
 * Diagramme de classes (très proche de la modélisation entité/association) -> modèle objet/BDD
 * Diagramme de cas d'utilisation (qui peut faire quoi?) -> user stories
 * Diagramme de séquence : interactions entre les différents systèmes
+* Diagramme d'activité : enchaînement des écrans
 
 ### Diagramme de classes
 ![Class](http://sticef.univ-lemans.fr/num/vol2010/03-alonso/images/sticef_2010_alonso_0301.jpg)
@@ -24,6 +25,9 @@ Concrètement, on en utilise surtout trois :
 
 ### Diagramme de séquence
 ![Hotel](http://www.ibm.com/support/knowledgecenter/SS6RBX_11.4.2/com.ibm.sa.oomethod.doc/images/umlsequencediagram.gif)
+
+### Diagramme d'activité
+![Activité](https://sdz-upload.s3.amazonaws.com/prod/upload/exemple%20diagr%20activit%C3%A9.png)
 
 ## Ressources
 * [Tuto OC](https://openclassrooms.com/courses/debutez-l-analyse-logicielle-avec-uml/uml-c-est-quoi)
