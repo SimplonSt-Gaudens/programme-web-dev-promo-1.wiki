@@ -110,4 +110,5 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 
 ### MISC
 * [Web History](http://thehistoryoftheweb.com/timeline/)
+* [SEO Optimization](https://www.godaddy.com/garage/ebook-seo-small-business/)
 
