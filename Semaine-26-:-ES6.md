@@ -86,14 +86,14 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 ### PHP
 
 ### SQL
+* [SQL en une page](http://www.cheat-sheets.org/sites/sql.su/)
+* [Guide de MySQL](http://www.techotopia.com/index.php/MySQL_Essentials)
+* [Tuto pour MySQL](http://www.mysqltutorial.org/)
 
 ### Javascript
 * **[Tuto complet](http://javascript.info/)**
 * [Ce qu'on trouve dans une appli js](https://www.sitepoint.com/anatomy-of-a-modern-javascript-application/)
 * [Exemple détaillé d'une appli Node.js en archi MVC](https://www.sitepoint.com/node-js-mvc-application)
-
-### SQL
-* [SQL en une page](http://www.cheat-sheets.org/sites/sql.su/)
 
 ### HTML/CSS
 * [Mavo](https://mavo.io/)
@@ -101,6 +101,7 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 
 ### Git
 * [Hacker's guide to Git](https://wildlyinaccurate.com/a-hackers-guide-to-git/
+* [Tout sur Git](https://maryrosecook.com/blog/post/git-from-the-inside-out)
 
 ### Game
 
@@ -120,6 +121,7 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 * [Ce qu'il faut savoir sur les langages](http://www.thefirehoseproject.com/programming_languages_download)
 * [Mieux coder, mieux gérer les entretiens](http://stories.thefirehoseproject.com/coders-compass/coding-hacks)
 * [L'apprentissage du code](http://blog.thefirehoseproject.com/posts/learn-to-code-and-be-self-reliant/)
+* [Collection de cheat sheets](http://overapi.com/)
 
 ### MISC
 * [Web History](http://thehistoryoftheweb.com/timeline/)
