@@ -82,6 +82,9 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 ## Liens
 ### CV
 * [Trouver du boulot, passer des entretiens](http://haseebq.com/how-to-break-into-tech-job-hunting-and-interviews/)
+* [Préparer les entretiens](http://kelukelu.me/interview/index.html)
+
+### Agile
 
 ### PHP
 
@@ -102,6 +105,7 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 ### Git
 * [Hacker's guide to Git](https://wildlyinaccurate.com/a-hackers-guide-to-git/
 * [Tout sur Git](https://maryrosecook.com/blog/post/git-from-the-inside-out)
+* [Alternative à github](https://about.gitlab.com/
 
 ### Game
 
@@ -122,6 +126,10 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 * [Mieux coder, mieux gérer les entretiens](http://stories.thefirehoseproject.com/coders-compass/coding-hacks)
 * [L'apprentissage du code](http://blog.thefirehoseproject.com/posts/learn-to-code-and-be-self-reliant/)
 * [Collection de cheat sheets](http://overapi.com/)
+* [Encore des eBooks gratos](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md)
+* [Plein de katas](https://avidullu.wordpress.com/)
+* [The art of google](https://okepi.wordpress.com/2014/08/21/how-to-become-a-programmer-or-the-art-of-googling-well/)
+* [Devenir développeur](https://henrikwarne.com/2012/12/12/working-as-a-software-developer/)
 
 ### MISC
 * [Web History](http://thehistoryoftheweb.com/timeline/)
