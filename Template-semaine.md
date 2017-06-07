@@ -24,6 +24,8 @@
 ## Liens
 ### CV/Insertion
 
+### Agile
+
 ### PHP
 
 ### SQL
