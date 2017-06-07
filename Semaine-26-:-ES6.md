@@ -109,4 +109,5 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 * [Test responsive frameworks online](https://www.codeply.com/)
 
 ### MISC
+* [Web History](http://thehistoryoftheweb.com/timeline/)
 
