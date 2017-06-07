@@ -27,7 +27,9 @@ Concrètement, on en utilise surtout trois :
 ![Hotel](http://www.ibm.com/support/knowledgecenter/SS6RBX_11.4.2/com.ibm.sa.oomethod.doc/images/umlsequencediagram.gif)
 
 ### Diagramme d'activité
-![Activité](https://sdz-upload.s3.amazonaws.com/prod/upload/exemple%20diagr%20activit%C3%A9.png)
+![Activité](https://sdz-upload.s3.amazonaws.com/prod/upload/exemple%20diagr%20activit%C3%A9.png)   
+Note : le diagramme d'activité peut se substituer au diagramme de séquence.
+![Swimlanes](https://sdz-upload.s3.amazonaws.com/prod/upload/swimlanes.png)
 
 ## Ressources
 * [Tuto OC](https://openclassrooms.com/courses/debutez-l-analyse-logicielle-avec-uml/uml-c-est-quoi)
