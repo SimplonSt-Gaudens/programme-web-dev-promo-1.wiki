@@ -87,6 +87,11 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 ### Agile
 
 ### PHP
+* [Laravel on Heroku](https://devcenter.heroku.com/articles/getting-started-with-laravel)
+* [Laravel 4 sur Heroku](http://blog.neoxia.com/deployer-son-application-laravel-4-sur-heroku/)
+* [Heroku et Postgres](https://trailhead.salesforce.com/fr/projects/quickstart-heroku-connect/steps/qs-heroku-connect-1)
+* [TUto Heroku](https://github.com/nedseb/TutoHeroku)
+
 
 ### SQL
 * [SQL en une page](http://www.cheat-sheets.org/sites/sql.su/)
@@ -130,9 +135,15 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 * [Plein de katas](https://avidullu.wordpress.com/)
 * [The art of google](https://okepi.wordpress.com/2014/08/21/how-to-become-a-programmer-or-the-art-of-googling-well/)
 * [Devenir développeur](https://henrikwarne.com/2012/12/12/working-as-a-software-developer/)
+* [Yoda conditions](http://www.dodgycoder.net/2011/11/yoda-conditions-pokemon-exception.html)
+* [Dev en 2017](http://www.edumobile.org/web-development/a-guide-to-becoming-a-full-stack-developer-in-2017)
+* [Coder, ce n'est ni fun ni marrant](https://www.franceculture.fr/emissions/la-vie-numerique/coder-ce-nest-ni-facile-ni-marrant)
+* [Hébergement d'un site](http://geekmeup.fr/les-bases-de-l-hebergement-d-un-site/)
+* [Exemples de projets pour inspi](https://github.com/karan/Projects
 
 ### MISC
 * [Web History](http://thehistoryoftheweb.com/timeline/)
 * [SEO Optimization](https://www.godaddy.com/garage/ebook-seo-small-business/)
 * [Faire de la réalité augmentée](http://www.realite-virtuelle.com/creer-application-realite-augmentee)
+* [Nouvelle façon de faire des slides](https://ludus.one/)
 
