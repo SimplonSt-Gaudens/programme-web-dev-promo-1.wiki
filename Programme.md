@@ -24,7 +24,7 @@ ___
 * [Semaine 21 : PHP Unit et TDD](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-21-:-tests-unitaires-et-TDD)
 * [Semaine 22 : cahier des charges et insertion](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-22-:-cahier-des-charges,-insertion)
 * [Semaine 23, 24 et 25 : projets pédagogiques](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-23-&-24-:-projets-p%C3%A9dagogiques)
-* Semaine 27 : challenge interpromo!!!
+* Semaine 26 : challenge interpromo!!!
 * [Semaine 27 : ES6](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-27-:-ES6)
 
 
