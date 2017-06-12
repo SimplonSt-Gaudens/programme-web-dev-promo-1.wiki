@@ -141,6 +141,7 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 * [Hébergement d'un site](http://geekmeup.fr/les-bases-de-l-hebergement-d-un-site/)
 * [Exemples de projets pour inspi](https://github.com/karan/Projects)
 * [Making software](http://jrsinclair.com/articles/2017/faster-better-cheaper-art-of-making-software)
+* [Sites à voir pour un dev](https://github.com/sdmg15/Best-websites-a-programmer-should-visit)
 
 ### MISC
 * [Web History](http://thehistoryoftheweb.com/timeline/)
