@@ -12,6 +12,7 @@ ___
 * Aymeric : http://minicss.org/
 
 ### 16 juin
+* Odile : Art & Numérique
 
 
 ### 12 juin à 13h30  
