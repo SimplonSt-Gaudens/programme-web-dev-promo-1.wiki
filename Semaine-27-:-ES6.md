@@ -139,7 +139,8 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 * [Dev en 2017](http://www.edumobile.org/web-development/a-guide-to-becoming-a-full-stack-developer-in-2017)
 * [Coder, ce n'est ni fun ni marrant](https://www.franceculture.fr/emissions/la-vie-numerique/coder-ce-nest-ni-facile-ni-marrant)
 * [Hébergement d'un site](http://geekmeup.fr/les-bases-de-l-hebergement-d-un-site/)
-* [Exemples de projets pour inspi](https://github.com/karan/Projects
+* [Exemples de projets pour inspi](https://github.com/karan/Projects)
+* [Making software](http://jrsinclair.com/articles/2017/faster-better-cheaper-art-of-making-software)
 
 ### MISC
 * [Web History](http://thehistoryoftheweb.com/timeline/)
