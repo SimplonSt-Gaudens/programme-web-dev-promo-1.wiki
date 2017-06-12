@@ -6,14 +6,13 @@ ___
 
 
 ## Présentations
-* Patrick : e-marketing
-
-### 2 juin
-* Thibault : MongoDB
-* Odile : Meteor
 
 ### 9 juin
 * Jérôme : GreenIT
+* Aymeric : http://minicss.org/
+
+### 16 juin
+
 
 ### 12 juin à 13h30  
 RDV à la Chapelle St-Jacques pour une après-midi AR.
