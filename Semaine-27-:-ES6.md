@@ -142,6 +142,7 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 * [Exemples de projets pour inspi](https://github.com/karan/Projects)
 * [Making software](http://jrsinclair.com/articles/2017/faster-better-cheaper-art-of-making-software)
 * [Sites à voir pour un dev](https://github.com/sdmg15/Best-websites-a-programmer-should-visit)
+* Des petits outils pour chrome spécialement pour le dev, ça vous intéresse? https://stackify.com/chrome-extensions-for-developers/
 
 ### MISC
 * [Web History](http://thehistoryoftheweb.com/timeline/)
