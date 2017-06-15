@@ -115,7 +115,7 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 * Petite enquête sur les usages de CSS : https://www.sitepoint.com/results-ultimate-css-survey-2017
 
 ### Git
-* [Hacker's guide to Git](https://wildlyinaccurate.com/a-hackers-guide-to-git/
+* [Hacker's guide to Git](https://wildlyinaccurate.com/a-hackers-guide-to-git/)
 * [Tout sur Git](https://maryrosecook.com/blog/post/git-from-the-inside-out)
 * [Alternative à github](https://about.gitlab.com/)
 
