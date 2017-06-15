@@ -6,6 +6,7 @@
 * [React par Raphaël](https://github.com/SimplonSt-Gaudens/Presentations/blob/master/React.odp)
 * [Grav par David](https://prezi.com/ig5qbimfvc85/cms-grav/)
 * [Vue.Js par Jérôme](https://drive.google.com/open?id=0B4Z41PXyztroNzBQYTdnYUc1ZkU)
+* [Meteor par Odile](http://slides.com/dilou89/deck?ref=share#/)
 
 ## PHP
 * [PHP Unit par Aymeric](http://slides.com/aymeric-1/php_unit#/)
@@ -24,7 +25,8 @@
 * [Le cloud computing par Thibault](https://prezi.com/zfi0n32pqxdw/le-cloud-computing)
 * [Veille technologique par David](http://prezi.com/o9levnhkl3ds/)
 * [ESS par Jérôme](https://github.com/SimplonSt-Gaudens/Presentations/blob/master/ESS_presentationJerome.odp)
-* [Digital marketing](http://slides.com/pat31/deck#/)
+* [Digital marketing par Patrick](http://slides.com/pat31/deck#/)
+* [MongoDB par Thibault](https://prezi.com/73fbfcfy6iih/pourquoi-ca-s039appelle-comme-ca/)
 
 
 # Présentations Flex
