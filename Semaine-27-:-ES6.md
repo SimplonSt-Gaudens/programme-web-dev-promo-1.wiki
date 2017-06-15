@@ -102,15 +102,22 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 * **[Tuto complet](http://javascript.info/)**
 * [Ce qu'on trouve dans une appli js](https://www.sitepoint.com/anatomy-of-a-modern-javascript-application/)
 * [Exemple détaillé d'une appli Node.js en archi MVC](https://www.sitepoint.com/node-js-mvc-application)
+* Découvrez les web components (comment en créer, comment en récupéré) : https://meowni.ca/posts/web-components-with-otters/
+* React version allégée : https://blog.codeinfuse.com/getting-started-with-preactjs-a-step-by-step-guide-f3197f871753
+* Un petit guide de npm : https://www.sitepoint.com/beginners-guide-node-package-manager/
+* Petit topo sur la création de classes en Js : https://medium.com/@kentcdodds/classes-complexity-and-functional-programming-a8dd86903747
+* De la bonne lecture sur les design patterns en Js : https://addyosmani.com/resources/essentialjsdesignpatterns/book/
+* Et sur le functional programming : https://drboolean.gitbooks.io/mostly-adequate-guide/
 
 ### HTML/CSS
 * [Mavo](https://mavo.io/)
 * [Dois-je utiliser?](https://doisjeutiliser.fr/)
+* Petite enquête sur les usages de CSS : https://www.sitepoint.com/results-ultimate-css-survey-2017
 
 ### Git
 * [Hacker's guide to Git](https://wildlyinaccurate.com/a-hackers-guide-to-git/
 * [Tout sur Git](https://maryrosecook.com/blog/post/git-from-the-inside-out)
-* [Alternative à github](https://about.gitlab.com/
+* [Alternative à github](https://about.gitlab.com/)
 
 ### Game
 
