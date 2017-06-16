@@ -28,6 +28,7 @@
 * [Digital marketing par Patrick](http://slides.com/pat31/deck#/)
 * [MongoDB par Thibault](https://prezi.com/73fbfcfy6iih/pourquoi-ca-s039appelle-comme-ca/)
 * [TDD par Julien](https://github.com/julien31210/Pr-sentation-du-TDD)
+* [Python par Julien](https://github.com/julien31210/Pr-sentation-Python)
 
 
 # Présentations Flex
