@@ -34,7 +34,7 @@ Pour le JS orienté objet, mieux vaut se diriger vers l'EcmaScript 2015 (aka ES2
 
 * [Promises](http://kosamari.com/notes/the-promise-of-a-burger-party)
 
-* [Plein de liens](http://codecondo.com/learn-ecmascript-6-resources-javascript-devs/
+* [Plein de liens](http://codecondo.com/learn-ecmascript-6-resources-javascript-devs/)
 
 
 #### Babel
