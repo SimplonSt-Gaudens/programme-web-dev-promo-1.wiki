@@ -7,13 +7,13 @@ ___
 
 ## Présentations
 
-### 9 juin
+### 23 juin
 * Jérôme : GreenIT
 * Aymeric : http://minicss.org/
 * Odile : Art & Numérique
 * Thibault : Parallax
 
-### 16 juin
+### 30 juin
 * Raphaël : http://gohugo.io/
 * Cyril : https://jekyllrb.com/
 * Jef : http://mavo.io/
