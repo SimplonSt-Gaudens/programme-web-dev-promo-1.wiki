@@ -14,10 +14,10 @@ ___
 * Thibault : Parallax
 
 ### 16 juin
-* Raphaël : 
-* Cyril : 
-* Jef : 
-* Julien : 
+* Raphaël : http://gohugo.io/
+* Cyril : https://jekyllrb.com/
+* Jef : http://mavo.io/
+* Julien : https://spiritapp.io/
 
 
 ### 12 juin à 13h30  
