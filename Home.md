@@ -10,9 +10,14 @@ ___
 ### 9 juin
 * Jérôme : GreenIT
 * Aymeric : http://minicss.org/
+* Odile : Art & Numérique
+* Thibault : Parallax
 
 ### 16 juin
-* Odile : Art & Numérique
+* Raphaël : 
+* Cyril : 
+* Jef : 
+* Julien : 
 
 
 ### 12 juin à 13h30  
