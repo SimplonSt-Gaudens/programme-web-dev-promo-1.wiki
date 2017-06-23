@@ -102,7 +102,7 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 * **[Tuto complet](http://javascript.info/)**
 * [Ce qu'on trouve dans une appli js](https://www.sitepoint.com/anatomy-of-a-modern-javascript-application/)
 * [Exemple détaillé d'une appli Node.js en archi MVC](https://www.sitepoint.com/node-js-mvc-application)
-* Découvrez les web components (comment en créer, comment en récupéré) : https://meowni.ca/posts/web-components-with-otters/
+* Découvrez les web components (comment en créer, comment en récupérer) : https://meowni.ca/posts/web-components-with-otters/
 * React version allégée : https://blog.codeinfuse.com/getting-started-with-preactjs-a-step-by-step-guide-f3197f871753
 * Un petit guide de npm : https://www.sitepoint.com/beginners-guide-node-package-manager/
 * Petit topo sur la création de classes en Js : https://medium.com/@kentcdodds/classes-complexity-and-functional-programming-a8dd86903747
