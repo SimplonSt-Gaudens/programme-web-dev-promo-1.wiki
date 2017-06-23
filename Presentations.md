@@ -8,6 +8,9 @@
 * [Vue.Js par Jérôme](https://drive.google.com/open?id=0B4Z41PXyztroNzBQYTdnYUc1ZkU)
 * [Meteor par Odile](http://slides.com/dilou89/deck?ref=share#/)
 
+## HTML/CSS
+* [Mini.css par Aymeric](https://slides.com/aymeric-1/mini-css)
+
 ## PHP
 * [PHP Unit par Aymeric](http://slides.com/aymeric-1/php_unit#/)
 * [Lumen](https://prezi.com/9hwendaefywa/untitled-prezi/)
