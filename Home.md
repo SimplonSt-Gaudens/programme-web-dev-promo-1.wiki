@@ -12,20 +12,13 @@ ___
 * Jérôme : GreenIT
 * Aymeric : http://minicss.org/
 * Odile : Art & Numérique
-* Thibault : Parallax
 
 ### 30 juin
 * Raphaël : http://gohugo.io/
 * Cyril : https://jekyllrb.com/
 * Jef : http://mavo.io/
 * Julien : https://spiritapp.io/
-
-
-### 12 juin à 13h30  
-RDV à la Chapelle St-Jacques pour une après-midi AR.
-
-### 13 et 14 juin  
-Challenge interpromo.
+* Thibault : Parallax
 
 ## Dates
 ### Vacances
@@ -43,7 +36,6 @@ Challenge interpromo.
 * dans le mois qui suit la fin de formation
 
 # Dates à retenir
-* Challenge interpromo : 13 & 14 juin
 * Hackathon de Mende : 26 au 28 juin
 * [Devfest Toulouse](https://devfesttoulouse.fr/) : 28 septembre
 * [Mêlée Numérique](https://stgaudens.simplon.co/) : du 18 au 24 septembre
