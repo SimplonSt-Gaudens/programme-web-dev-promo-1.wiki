@@ -33,6 +33,7 @@
 * [TDD par Julien](https://github.com/julien31210/Pr-sentation-du-TDD)
 * [Python par Julien](https://github.com/julien31210/Pr-sentation-Python)
 * [Green IT par Jérôme](https://drive.google.com/open?id=0B4Z41PXyztroS3JXaHBKX1B2TFE)
+* [Art et Numérique par Odile](https://prezi.com/view/RdKFGrKKRAP04yx3Q08y/)
 
 
 # Présentations Flex
