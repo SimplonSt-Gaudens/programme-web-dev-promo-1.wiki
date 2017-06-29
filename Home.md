@@ -66,4 +66,3 @@ ___
 * [La page facebook de la promo](https://www.facebook.com/simplon.occitanie)
 * [Présentations](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Presentations)
 * [Le site de la promo](https://stgaudens.simplon.co/)
-* [Jeux réalisés]()
