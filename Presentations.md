@@ -7,6 +7,7 @@
 * [Grav par David](https://prezi.com/ig5qbimfvc85/cms-grav/)
 * [Vue.Js par Jérôme](https://drive.google.com/open?id=0B4Z41PXyztroNzBQYTdnYUc1ZkU)
 * [Meteor par Odile](http://slides.com/dilou89/deck?ref=share#/)
+* [GoHugo.io par Thibault](https://prezi.com/auqgwh8gpsv5/gohugoio)
 
 ## HTML/CSS
 * [Mini.css par Aymeric](https://slides.com/aymeric-1/mini-css)
