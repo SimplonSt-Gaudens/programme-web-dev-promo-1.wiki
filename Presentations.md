@@ -11,6 +11,7 @@
 
 ## HTML/CSS
 * [Mini.css par Aymeric](https://slides.com/aymeric-1/mini-css)
+* [Parallax par Thibault](http://prezi.com/zkt2xjbroxiu/?utm_campaign=share&utm_medium=copy&rc=ex0share)
 
 ## PHP
 * [PHP Unit par Aymeric](http://slides.com/aymeric-1/php_unit#/)
