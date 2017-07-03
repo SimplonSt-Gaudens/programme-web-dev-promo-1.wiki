@@ -11,7 +11,7 @@
 
 ## Les diagrammes  
 UML permet de réaliser plusieurs types de diagrammes.   
-Concrètement, on en utilise surtout trois : 
+Concrètement, on en utilise surtout quatre : 
 * Diagramme de classes (très proche de la modélisation entité/association) -> modèle objet/BDD
 * Diagramme de cas d'utilisation (qui peut faire quoi?) -> user stories
 * Diagramme de séquence : interactions entre les différents systèmes
