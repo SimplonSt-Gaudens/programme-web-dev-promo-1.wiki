@@ -31,6 +31,7 @@ ___
 * [Semaine 29 : Modélisation](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Certification-:-mod%C3%A9le-entit%C3%A9-association)
 * [Semaine 30 : vacances]
 * [Semaine 31 : CMS et eCommerce]
+* [Semaine 32 & 33 : Projets pédagogiques](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Projets-p%C3%A9dagogiques-:-le-re-retour)
 
 
 
