@@ -46,3 +46,15 @@ On commence quand vous voulez/pouvez.
 
 
 * BONUS : le client s'interroge sur la possibilité de mettre en place un système de carte de fidélité.
+
+## Liens en vrac
+Les generators dans es6 : https://medium.freecodecamp.org/lets-explore-es6-generators-5e58ed23b0f1
+Le futur de javascript : https://ponyfoo.com/articles/tc39-ecmascript-proposals-future-of-javascript
+es6 en bref : https://ponyfoo.com/articles/es6
+Encore une façon d'apprendre React simplement : https://reactarmory.com/
+Intro à Webpack 3 : https://www.liquidlight.co.uk/blog/article/getting-started-with-webpack-3/
+Alors comme ça vous pensez connaître Js? https://performancejs.com/post/hde6d32/The-Best-Frontend-JavaScript-Interview-Questions-%28written-by-a-Frontend-Engineer%29
+De l'UI directement en Js : https://redom.js.org/
+Une librairie front-end en Js en moins d'1kb : https://github.com/hyperapp/hyperapp
+Un easter egg pour une personne : http://einaregilsson.com/an-easter-egg-for-one-user-luke-skywalker/
+Apprendre à coder après 30 ans : https://medium.com/udacity/how-i-learned-to-code-in-my-30s-61ad21180208
