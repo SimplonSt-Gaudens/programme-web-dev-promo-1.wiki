@@ -59,3 +59,4 @@ On commence quand vous voulez/pouvez.
 * Un easter egg pour une personne : http://einaregilsson.com/an-easter-egg-for-one-user-luke-skywalker/
 * Apprendre à coder après 30 ans : https://medium.com/udacity/how-i-learned-to-code-in-my-30s-61ad21180208
 * Une alternative à PHPMyAdmin : https://www.npmjs.com/package/nodeadmin
+* Pour vos futurs projets pédago : https://datatables.net/
