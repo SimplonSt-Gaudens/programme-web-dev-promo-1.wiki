@@ -47,6 +47,9 @@ On commence quand vous voulez/pouvez.
 
 * BONUS : le client s'interroge sur la possibilité de mettre en place un système de carte de fidélité.
 
+### UML  
+[On enchaîne avec UML!](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Bonus-:-langage-UML)
+
 ## Liens en vrac
 * Les generators dans es6 : https://medium.freecodecamp.org/lets-explore-es6-generators-5e58ed23b0f1
 * Le futur de javascript : https://ponyfoo.com/articles/tc39-ecmascript-proposals-future-of-javascript
