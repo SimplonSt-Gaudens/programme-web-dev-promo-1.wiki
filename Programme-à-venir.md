@@ -13,4 +13,4 @@
 
 
 * [Semaine XX : ES6](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-XX)
-* [Semaine Angular](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-Angular)
+* [Semaine XX : Angular](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-28-:-Angular)
