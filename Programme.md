@@ -27,7 +27,8 @@ ___
 * Semaine 26 : challenge interpromo!!!
 * [Semaine 27 : ES6](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-27-:-ES6)
 * [Semaine 27 version autonomie : React](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-27-version-autonomie-:-React)
-* [Semaine 28 & 29 : Hackathon et modélisation]
+* [Semaine 28 : Hackathon]
+* [Semaine 29 : Modélisation](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Bonus-:-mod%C3%A9le-entit%C3%A9-association)
 * [Semaine 30 : vacances]
 * [Semaine 31 : CMS et eCommerce]
 * [Semaine XX : Angular](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-28-:-Angular)
