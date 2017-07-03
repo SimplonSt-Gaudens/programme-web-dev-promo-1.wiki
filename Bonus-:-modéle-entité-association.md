@@ -33,7 +33,7 @@ La bibliothèque : carte, utilisateur, document.
 * [Intégrité sémantique avancée (ouais gros)](http://www.lsis.org/espinasseb/Supports/BD/IntegriteAvancee-4p.pdf)
 
 ### Exercice
-En vue de la place d'un logiciel de réservation de places de cinéma, modélisez en trinômes la base de données attendue grâce au modèle entité-association.  
+En vue de la mise en place d'un logiciel de réservation de places de cinéma, modélisez en trinômes la base de données attendue grâce au modèle entité-association.  
 Le client attend que vous leur présentiez ce que vous avez fait ce soir à partir de 16h.
 Vous avez 5 min chrono pour y réfléchir puis 5 min chrono pour poser des questions.   
 Après, le client repart et vous vous débrouillez!
