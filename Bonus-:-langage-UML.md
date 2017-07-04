@@ -42,5 +42,9 @@ Note : le diagramme d'activité peut se substituer au diagramme de séquence.
 * [Ca pique les yeux mais ça m'a l'air pas mal](http://uml.free.fr/cours/i-p20.html)
 * [Très bonne vue d'ensemble](http://www.uml-sysml.org/uml/lanalyse-et-la-conception-architecturale)
 
+### Des outils 
+* http://staruml.io/
+* https://yuml.me
+
 ## Exercice  
 * [Back to school](https://github.com/SimplonReunion/developpeur-web/wiki/Exercices-UML)
