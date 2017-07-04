@@ -1,3 +1,4 @@
+# Les groupes
 ## Planning - Léa
 * Julien
 * Kévin 
@@ -20,3 +21,14 @@
 * Jef
 * Odile
 * Raf
+
+# Les livrables
+* Modélisation E/A
+* Modélisation UML
+* Cahier des charges (fr/en)
+* Kanban (Trello, Taïga ou autre)
+* Tests unitaires
+* Manuel utilisateur (fr/en)
+* Repo github
+* Lien pour utilisation en ligne
+* Pitch du projet en anglais en 2 min.
