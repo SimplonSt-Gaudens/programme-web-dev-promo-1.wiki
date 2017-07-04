@@ -8,17 +8,15 @@ ___
 * [Ressources](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Certification)
 ## Présentations
 
-### 23 juin
-* Jérôme : GreenIT
-* Aymeric : http://minicss.org/
-* Odile : Art & Numérique
 
-### 30 juin
-* Raphaël : http://gohugo.io/
-* Cyril : https://jekyllrb.com/
-* Jef : http://mavo.io/
+
+### 7 juillet
 * Julien : https://spiritapp.io/
-* Thibault : Parallax
+* Patrick : PugJs
+* Lesly : Bolt.cm
+
+### 21 juillet
+* Gena : webpack
 
 ## Dates
 ### Vacances
