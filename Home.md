@@ -13,10 +13,10 @@ ___
 ### 7 juillet
 * Julien : https://spiritapp.io/
 * Patrick : PugJs
-* Lesly : Bolt.cm
 
 ### 21 juillet
 * Gena : webpack
+* Lesly : Bolt.cm
 
 ## Dates
 ### Vacances
