@@ -71,21 +71,21 @@
 * Méthodes et techniques : https://uxplanet.org/most-common-ux-design-methods-and-techniques-c9a9fdc25a1e
 
 ### MISC DEV
-Des repos github pour les débutants : https://medium.freecodecamp.org/the-10-github-repos-people-mention-the-most-in-freecodecamps-main-chat-room-189750600fa4
-Merci chrome : https://codeburst.io/15-chrome-extensions-for-developers-1c35444a4d61
-Ces commandes en ligne méconnues : https://hackernoon.com/unknown-and-forgotten-cli-commands-ca73b3cdd1fd
-Apprendre grâce aux recherches google : https://medium.freecodecamp.org/google-not-learn-not-why-searching-can-be-better-than-knowing-79838f7a0f06
-Sécurité personnelle sur le web : https://medium.com/@nickrosener/an-in-depth-guide-to-personal-cybersecurity-be98ba47c968
-Bonne pratiques de sécurité : https://hackernoon.com/security-best-practices-in-2017-cfdf1784c0a2
-Par où commencer pour apprendre le dev : https://medium.freecodecamp.org/want-to-learn-web-development-but-dont-know-where-to-start-478ed62e0e55
-D'agent de sécurité à développeur web : https://medium.freecodecamp.org/from-self-taught-coder-to-professional-backend-developer-my-long-winding-road-d8f7c428b637
-Code et journalisme : https://code.likeagirl.io/code-and-journalism-today-ce8909628ce5
-Ce qu'il faut désapprendre avant d'apprendre : https://hackernoon.com/5-things-ive-had-to-unlearn-before-learning-how-to-code-4433eba0466d
-Des cours gratos : https://medium.freecodecamp.org/460-free-online-programming-computer-science-courses-you-can-start-in-july-ea767bb22092
-Toujours plus de cours gratos : https://medium.freecodecamp.org/a-massive-list-of-free-online-course-providers-from-around-the-world-925766226f46
-T'es dev et tu connais pas Git? Non mais allô quoi : https://codeburst.io/number-one-piece-of-advice-for-new-developers-ddd08abc8bfa
-The truth is in the code : https://medium.freecodecamp.org/the-truth-is-in-the-code-86a712362c99
-Poser les bonnes questions : https://realworldcoding.io/asking-scary-questions-26decb5a2a4b
-Internet, comment ça marche? https://medium.com/iotforall/how-does-the-internet-work-1898bbcfbba9
+* Des repos github pour les débutants : https://medium.freecodecamp.org/the-10-github-repos-people-mention-the-most-in-freecodecamps-main-chat-room-189750600fa4
+* Merci chrome : https://codeburst.io/15-chrome-extensions-for-developers-1c35444a4d61
+* Ces commandes en ligne méconnues : https://hackernoon.com/unknown-and-forgotten-cli-commands-ca73b3cdd1fd
+* Apprendre grâce aux recherches google : https://medium.freecodecamp.org/google-not-learn-not-why-searching-can-be-better-than-knowing-79838f7a0f06
+* Sécurité personnelle sur le web : https://medium.com/@nickrosener/an-in-depth-guide-to-personal-cybersecurity-be98ba47c968
+* Bonne pratiques de sécurité : https://hackernoon.com/security-best-practices-in-2017-cfdf1784c0a2
+* Par où commencer pour apprendre le dev : https://medium.freecodecamp.org/want-to-learn-web-development-but-dont-know-where-to-start-478ed62e0e55
+* D'agent de sécurité à développeur web : https://medium.freecodecamp.org/from-self-taught-coder-to-professional-backend-developer-my-long-winding-road-d8f7c428b637
+* Code et journalisme : https://code.likeagirl.io/code-and-journalism-today-ce8909628ce5
+* Ce qu'il faut désapprendre avant d'apprendre : https://hackernoon.com/5-things-ive-had-to-unlearn-before-learning-how-to-code-4433eba0466d
+* Des cours gratos : https://medium.freecodecamp.org/460-free-online-programming-computer-science-courses-you-can-start-in-july-ea767bb22092
+* Toujours plus de cours gratos : https://medium.freecodecamp.org/a-massive-list-of-free-online-course-providers-from-around-the-world-925766226f46
+* T'es dev et tu connais pas Git? Non mais allô quoi : https://codeburst.io/number-one-piece-of-advice-for-new-developers-ddd08abc8bfa
+* The truth is in the code : https://medium.freecodecamp.org/the-truth-is-in-the-code-86a712362c99
+* Poser les bonnes questions : https://realworldcoding.io/asking-scary-questions-26decb5a2a4b
+* Internet, comment ça marche? https://medium.com/iotforall/how-does-the-internet-work-1898bbcfbba9
 
 ### MISC
