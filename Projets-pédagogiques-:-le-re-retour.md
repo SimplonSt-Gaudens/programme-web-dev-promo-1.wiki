@@ -39,6 +39,7 @@
 ### Agile
 
 ### PHP
+* Symfony Flex is coming : https://hackernoon.com/why-you-should-learn-symfony-in-2017-e0cf564f0b21
 
 ### SQL
 * Les jointures en bref et en clair : https://blog.teamsql.io/the-seven-types-of-sql-joins-5bc72f69a609
@@ -56,6 +57,9 @@
 * Webpack, les bases : https://hackernoon.com/webpack-the-basics-2712a7ad640b
 * Memoize : https://medium.freecodecamp.org/understanding-memoize-in-javascript-51d07d19430e
 * Ta première PWA : https://medium.com/samsung-internet-dev/a-beginners-guide-to-making-progressive-web-apps-beb56224948e
+* Bonnes pratiques NodeJs pour la prod : http://goldbergyoni.com/checklist-best-practice-of-node-js-in-production/
+* Contribuer à NodeJs : https://nodesource.com/blog/how-to-start-contributing-to-node-js
+* Practical NodeJs : https://github.com/azat-co/practicalnode
 
 ### HTML/CSS
 
@@ -87,5 +91,8 @@
 * The truth is in the code : https://medium.freecodecamp.org/the-truth-is-in-the-code-86a712362c99
 * Poser les bonnes questions : https://realworldcoding.io/asking-scary-questions-26decb5a2a4b
 * Internet, comment ça marche? https://medium.com/iotforall/how-does-the-internet-work-1898bbcfbba9
+* Apprendre à écrire du code lisible : https://thephp.cc/news/2017/07/why-developers-should-not-code
+* Said no user ever : https://uxdesign.cc/said-no-user-ever-1a3790a96dd1
+* Tendances pour les mails : https://explore.reallygoodemails.com/2017-email-design-trends-5911f819e7b2
 
 ### MISC
