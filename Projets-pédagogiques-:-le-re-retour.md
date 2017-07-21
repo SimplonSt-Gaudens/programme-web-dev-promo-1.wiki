@@ -60,6 +60,10 @@
 * Bonnes pratiques NodeJs pour la prod : http://goldbergyoni.com/checklist-best-practice-of-node-js-in-production/
 * Contribuer à NodeJs : https://nodesource.com/blog/how-to-start-contributing-to-node-js
 * Practical NodeJs : https://github.com/azat-co/practicalnode
+* PWA et frontend : https://hackernoon.com/a-beginners-guide-to-progressive-web-apps-the-frontend-web-424b6d697e35
+* Gérer le debug en JS : https://codeburst.io/javascript-error-messages-debugging-d23f84f0ae7c
+* Javascript 2017 Survey : https://medium.freecodecamp.org/announcing-the-state-of-javascript-2017-survey-13e8742270d5
+* Tester son code JS avec Mocha : https://codeburst.io/how-to-test-javascript-with-mocha-the-basics-80132324752e
 
 ### HTML/CSS
 
@@ -94,5 +98,12 @@
 * Apprendre à écrire du code lisible : https://thephp.cc/news/2017/07/why-developers-should-not-code
 * Said no user ever : https://uxdesign.cc/said-no-user-ever-1a3790a96dd1
 * Tendances pour les mails : https://explore.reallygoodemails.com/2017-email-design-trends-5911f819e7b2
+* Coding/Programming : https://hackernoon.com/programming-isnt-easy-coding-is-a1efcf97a264
+* Comment on code à la NASA : https://medium.com/@abnercoimbre/a-look-into-nasas-coding-philosophy-b747957c7f8a
+* Les habitudes cachées qui font un bon dev : https://medium.freecodecamp.org/start-from-square-zero-hidden-habits-you-need-for-a-successful-career-in-tech-3e4b86636d6
+* Apprendre plusieurs langages en même temps : https://hackernoon.com/continuous-learning-with-polyglot-development-9308df575a2e
+* Ce qu'on ne vous dit pas sur les hackathons : https://blog.mindorks.com/things-hackers-dont-tell-you-about-hackathons-7bdeb165efa2
+* L'importance du storytelling : https://medium.com/the-mission/storytelling-should-be-the-number-one-skill-you-want-to-improve-746c5e7c8afe
+* Braquage d'ethereum, comment ça s'est passé? https://medium.freecodecamp.org/a-hacker-stole-31m-of-ether-how-it-happened-and-what-it-means-for-ethereum-9e5dc29e33ce
 
 ### MISC
