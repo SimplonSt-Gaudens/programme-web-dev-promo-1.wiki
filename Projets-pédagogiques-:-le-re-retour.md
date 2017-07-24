@@ -43,6 +43,7 @@
 
 ### SQL
 * Les jointures en bref et en clair : https://blog.teamsql.io/the-seven-types-of-sql-joins-5bc72f69a609
+* Rise and fall of MongoDB : https://www.nemil.com/mongo/1.html
 
 ### Javascript
 * Repérer les bouts de code inutilisés : https://developers.google.com/web/updates/2017/04/devtools-release-notes#coverage
@@ -64,6 +65,11 @@
 * Gérer le debug en JS : https://codeburst.io/javascript-error-messages-debugging-d23f84f0ae7c
 * Javascript 2017 Survey : https://medium.freecodecamp.org/announcing-the-state-of-javascript-2017-survey-13e8742270d5
 * Tester son code JS avec Mocha : https://codeburst.io/how-to-test-javascript-with-mocha-the-basics-80132324752e
+* Ce qu'il faut connaîre de React avant de se lancer dans Redux : https://www.robinwieruch.de/learn-react-before-using-redux
+* Les bases de Gatsby (générateur de sites statiques avec React) : https://objectpartners.com/2017/07/19/creating-a-static-blog-with-gatsby
+* Du MVC en vanillaJS (pas mal pour comprendre MVC) : https://www.sitepoint.com/mvc-design-pattern-javascript/
+* VueJS en 60 min : https://www.youtube.com/watch?v=z6hQqgvGI4Y
+* create-react-app avec Express : https://medium.com/burke-knows-words/introducing-express-react-starter-b6d299206a3a
 
 ### HTML/CSS
 
@@ -77,6 +83,8 @@
 ### Design
 * Accessibilité : https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/
 * Méthodes et techniques : https://uxplanet.org/most-common-ux-design-methods-and-techniques-c9a9fdc25a1e
+* Un alphabet conçu à partir de logos de groupes de rock : http://kottke.org/17/07/an-alphabet-made-from-classic-rock-band-logos
+* Introducing UX debt : https://medium.com/@finiteattention/an-interaction-designer-books-a-holiday-5803037d5024
 
 ### MISC DEV
 * Des repos github pour les débutants : https://medium.freecodecamp.org/the-10-github-repos-people-mention-the-most-in-freecodecamps-main-chat-room-189750600fa4
@@ -105,5 +113,10 @@
 * Ce qu'on ne vous dit pas sur les hackathons : https://blog.mindorks.com/things-hackers-dont-tell-you-about-hackathons-7bdeb165efa2
 * L'importance du storytelling : https://medium.com/the-mission/storytelling-should-be-the-number-one-skill-you-want-to-improve-746c5e7c8afe
 * Braquage d'ethereum, comment ça s'est passé? https://medium.freecodecamp.org/a-hacker-stole-31m-of-ether-how-it-happened-and-what-it-means-for-ethereum-9e5dc29e33ce
+* Hacking 101 : https://www.hackthis.co.uk/
+* Neural Networks 101 : http://karpathy.github.io/neuralnets
+* Ethereum 101 : https://ocalog.com/post/10/
+* Il va bientôt falloir accompagner tous ces braves sites pour qu'ils adoptent HTTPS : https://www.troyhunt.com/life-is-about-to-get-harder-for-websites-without-https
+* Vous cherchez encore comment présente votre site perso? http://theden.sh
 
 ### MISC
