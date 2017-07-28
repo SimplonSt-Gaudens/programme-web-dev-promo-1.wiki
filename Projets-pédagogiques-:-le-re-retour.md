@@ -120,3 +120,18 @@
 * Vous cherchez encore comment présente votre site perso? http://theden.sh
 
 ### MISC
+Quelques liens au passage (surtout du Js mais pas que) :
+*https://codeburst.io/array-functions-map-filter-18a6e5f75da1
+* https://codeburst.io/javascript-and-logical-operators-89b2ac3409f8
+(je vous recommande vivement de suivre ce que font codeburst.io en général et cet auteur en particulier pour avoir  des articles pertinents sur JS)
+* https://medium.com/@benschac/how-i-got-my-first-dev-job-and-what-im-going-to-do-next-4837b1e9c89c
+* Au cas où, la référence sur Git : https://git-scm.com/book/fr/v2
+* Parce qu'on s'est tous posé la question à un moment : https://www.sitepoint.com/why-is-a-string-called-a-string/
+* Fonctionnement des DNS : https://medium.freecodecamp.org/the-domain-name-system-dns-is-the-backbone-of-the-internet-heres-how-it-all-works-5706d0afa0fa
+[Laravel]
+* Quels packages Laravel installer? https://mattstauffer.co/blog/what-packages-do-you-install-on-every-laravel-application-you-create
+* Les middlewares dans Laravel :  https://code.tutsplus.com/tutorials/understand-the-basics-of-laravel-middleware--cms-29147
+[Js]
+* Les erreurs qu'on commet le plus fréquemment en Js : https://codeburst.io/avoid-these-common-javascript-mistakes-ec7fbb642e8b
+* Closures : https://codeburst.io/understand-closures-in-javascript-d07852fa51e7
+* Les erreurs les plus fréquentes des devs Angular : https://hackernoon.com/top-common-mistakes-of-angular-developers-2a36524f2c21
