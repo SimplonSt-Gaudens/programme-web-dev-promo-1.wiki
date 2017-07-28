@@ -135,3 +135,5 @@ Quelques liens au passage (surtout du Js mais pas que) :
 * Les erreurs qu'on commet le plus fréquemment en Js : https://codeburst.io/avoid-these-common-javascript-mistakes-ec7fbb642e8b
 * Closures : https://codeburst.io/understand-closures-in-javascript-d07852fa51e7
 * Les erreurs les plus fréquentes des devs Angular : https://hackernoon.com/top-common-mistakes-of-angular-developers-2a36524f2c21
+* https://laracasts.com/discuss/channels/laravel/how-to-open-downloaded-laravel-projects-from-github-on-localhost-xampp?page=1
+* https://github.com/laravel/framework/issues/9080
