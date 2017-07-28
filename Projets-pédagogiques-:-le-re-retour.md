@@ -120,8 +120,8 @@
 * Vous cherchez encore comment présente votre site perso? http://theden.sh
 
 ### MISC
-Quelques liens au passage (surtout du Js mais pas que) :
-*https://codeburst.io/array-functions-map-filter-18a6e5f75da1
+Quelques liens au passage (surtout du Js mais pas que) :  
+* https://codeburst.io/array-functions-map-filter-18a6e5f75da1
 * https://codeburst.io/javascript-and-logical-operators-89b2ac3409f8
 (je vous recommande vivement de suivre ce que font codeburst.io en général et cet auteur en particulier pour avoir  des articles pertinents sur JS)
 * https://medium.com/@benschac/how-i-got-my-first-dev-job-and-what-im-going-to-do-next-4837b1e9c89c
