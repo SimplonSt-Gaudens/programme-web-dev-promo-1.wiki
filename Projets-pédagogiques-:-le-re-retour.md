@@ -137,3 +137,14 @@ Quelques liens au passage (surtout du Js mais pas que) :
 * Les erreurs les plus fréquentes des devs Angular : https://hackernoon.com/top-common-mistakes-of-angular-developers-2a36524f2c21
 * https://laracasts.com/discuss/channels/laravel/how-to-open-downloaded-laravel-projects-from-github-on-localhost-xampp?page=1
 * https://github.com/laravel/framework/issues/9080
+
+[JS]
+Le retour du "this" : https://codeburst.io/the-simple-rules-to-this-in-javascript-35d97f31bde3
+[Dev]
+Checklist securité : https://simplesecurity.sensedeep.com/web-developer-security-checklist-f2e4f43c9c56
+Savoir tout faire mais à quel prix : https://hackernoon.com/jack-the-master-of-all-trades-37921874349f
+[Petit focus sur la tech debt]
+Pourquoi tout ce code pourri  : https://hackernoon.com/stop-building-car-boats-tech-debt-101-bc0b08312fa
+Pourquoi est-ce-que même Google a autant de bugs : https://codeburst.io/why-do-huge-companies-such-as-google-still-have-bugs-in-their-products-8c8439fffc18
+De bonnes raisons pour ne pas écrire de tests : https://medium.freecodecamp.org/2-most-frequent-reasons-why-developers-avoid-writing-tests-e13fc74ee2ab
+La différence entre le bon code et le mauvais code : https://codeburst.io/good-code-vs-bad-code-35624b4e91bc
