@@ -10,17 +10,12 @@ ___
 
 
 
-### 7 juillet
-* Julien : https://spiritapp.io/
-* Patrick : PugJs
-
-### 21 juillet
+### 4 août
 * Gena : webpack
 * Lesly : Bolt.cm
 
 ## Dates
 ### Vacances
-* du 8 au 16 juillet
 * du 12 au 20 août
 
 ### Stage
@@ -34,7 +29,6 @@ ___
 * dans le mois qui suit la fin de formation
 
 # Dates à retenir
-* Hackathon de Mende : 26 au 28 juin
 * [Devfest Toulouse](https://devfesttoulouse.fr/) : 28 septembre
 * [Mêlée Numérique](https://stgaudens.simplon.co/) : du 18 au 24 septembre
 
