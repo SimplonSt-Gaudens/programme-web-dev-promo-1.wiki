@@ -147,4 +147,15 @@ Savoir tout faire mais à quel prix : https://hackernoon.com/jack-the-master-of-
 Pourquoi tout ce code pourri  : https://hackernoon.com/stop-building-car-boats-tech-debt-101-bc0b08312fa
 Pourquoi est-ce-que même Google a autant de bugs : https://codeburst.io/why-do-huge-companies-such-as-google-still-have-bugs-in-their-products-8c8439fffc18
 De bonnes raisons pour ne pas écrire de tests : https://medium.freecodecamp.org/2-most-frequent-reasons-why-developers-avoid-writing-tests-e13fc74ee2ab
-La différence entre le bon code et le mauvais code : https://codeburst.io/good-code-vs-bad-code-35624b4e91bc
+La différence entre le bon code et le mauvais code : https://codeburst.io/good-code-vs-bad-code-35624b4e91bc    
+
+
+
+Générateur de gradients en CSS : https://www.grabient.com/
+Ecrire du JS propre : https://medium.com/javascript-scene/elements-of-javascript-style-caa8821cb99f
+State in React : https://www.aomran.com/react-the-hard-parts
+Quel modèle de données derrière Sim City? http://www.vertabelo.com/blog/technical-articles/build-your-own-city-an-open-ended-building-game-data-model
+Êtes-vous un bon développeur? http://www.danielslater.net/2017/07/how-do-i-know-if-im-good-at-programming.html
+Modern JS : https://github.com/bpesquet/thejsway/#readme
+10 choses à savoir sur JS : https://benmccormick.org/2017/07/19/ten-things-javascript/
+Javascript Fatigue : http://lucasfcosta.com/2017/07/17/The-Ultimate-Guide-to-JavaScript-Fatigue.html
