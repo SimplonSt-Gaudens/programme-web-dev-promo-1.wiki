@@ -45,14 +45,14 @@ Sur le dashboard Heroku doit apparaître votre projet créé [https://dashboard.
     $ heroku addons:create heroku-postgresql:hobby-dev
 
 - Pour connaître les infos de connexion database:
-     $ heroku config
+    $ heroku config
 
 Cela donnera en retour les infos sous la forme:        `DATABASE_URL:postgres://erkzefgphjmkyx:c734186548093ef987ed83f01ef3d7885cdbafc1fc0379713809281c3bb0e60f@ec2-184-73-167-43.compute-1.amazonaws.com:5432/d8rtr5dppc4hd1`
 Correspondance:
     `{DB_CONNECTION}://{DB_USERNAME}:{DB_PASSWORD}@{DB_HOST}:{DB_PORT}/{DB_DATABASE}`
 
 - Pour générer la clé de connexion database:
-     $ heroku run php artisan key:generate --show
+    $ heroku run php artisan key:generate --show
 
 Cela donnera en retour l'info sous la forme:
      `base64:3LXTBB5F1gvi/GG1fopbqmg+O4NnDj7D7FEGRnuzn5Y=`
