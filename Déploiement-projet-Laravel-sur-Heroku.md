@@ -5,7 +5,7 @@ Les pré-requis sur votre machine pour déployer un projet PHP Laravel depuis un
 - Composer [https://getcomposer.org/](https://getcomposer.org/)
 - Git
 - Github
-- Compte Heroku [http://heroku.com]([http://heroku.com])
+- Compte Heroku [http://heroku.com](http://heroku.com)
 
 ----------
 
@@ -16,12 +16,10 @@ Les pré-requis sur votre machine pour déployer un projet PHP Laravel depuis un
 
 ### Configurer le projet Laravel
 - Modifier le fichier "database.php" dans le dossier "config" en configurant la ligne 'default':
-
-    'default' => env('DB_CONNECTION', 'pgsql'),
+     'default' => env('DB_CONNECTION', 'pgsql'),
 
 - Créer un fichier "Procfile" à la racine du projet:
-
-    web: vendor/bin/heroku-php-apache2 public/
+     web: vendor/bin/heroku-php-apache2 public/
 
 
 ### Se connecter à Heroku depuis le terminal à la racine du projet
@@ -47,22 +45,22 @@ Sur le dashboard Heroku doit apparaître votre projet créé [https://dashboard.
     $ heroku addons:create heroku-postgresql:hobby-dev
 
 - Pour connaître les infos de connexion database:
-    $ heroku config
+     $ heroku config
 
 Cela donnera en retour les infos sous la forme:
-    DATABASE_URL: postgres://erkzefgphjmkyx:c734186548093ef987ed83f01ef3d7885cdbafc1fc0379713809281c3bb0e60f@ec2-184-73-167-43.compute-1.amazonaws.com:5432/d8rtr5dppc4hd1
+    DATABASE_URL:postgres://erkzefgphjmkyx:c734186548093ef987ed83f01ef3d7885cdbafc1fc0379713809281c3bb0e60f@ec2-184-73-167-43.compute-1.amazonaws.com:5432/d8rtr5dppc4hd1
     {DB_CONNECTION}://{DB_USERNAME}:{DB_PASSWORD}@{DB_HOST}:{DB_PORT}/{DB_DATABASE}
 
 - Pour générer la clé de connexion database:
-    $ heroku run php artisan key:generate --show
+     $ heroku run php artisan key:generate --show
 
 Cela donnera en retour l'info sous la forme:
-    base64:3LXTBB5F1gvi/GG1fopbqmg+O4NnDj7D7FEGRnuzn5Y=
+     base64:3LXTBB5F1gvi/GG1fopbqmg+O4NnDj7D7FEGRnuzn5Y=
 
 
 ### Configurer les informations de connexion
 - Ligne de commande sous la forme:
-    $ heroku config:set {nom de la variable}={valeur}
+     $ heroku config:set {nom de la variable}={valeur}
 
 - Lignes de commande nécessaires en reprenant l'exemple précédent:
     $ heroku config:set APP_DEBUG=true
