@@ -2,10 +2,10 @@ Pré-requis
 ===================
 Les pré-requis sur votre machine pour déployer un projet PHP Laravel depuis un repo Github sont :
 - PHP
-- Composer [https://getcomposer.org/]
+- Composer [https://getcomposer.org/](https://getcomposer.org/)
 - Git
 - Github
-- Compte Heroku [http://heroku.com]
+- Compte Heroku [http://heroku.com]([http://heroku.com])
 
 ----------
 
@@ -16,9 +16,11 @@ Les pré-requis sur votre machine pour déployer un projet PHP Laravel depuis un
 
 ### Configurer le projet Laravel
 - Modifier le fichier "database.php" dans le dossier "config" en configurant la ligne 'default':
+
     'default' => env('DB_CONNECTION', 'pgsql'),
 
 - Créer un fichier "Procfile" à la racine du projet:
+
     web: vendor/bin/heroku-php-apache2 public/
 
 
@@ -29,7 +31,7 @@ Les pré-requis sur votre machine pour déployer un projet PHP Laravel depuis un
 ### Créer un projet remote sur Heroku 
     $ heroku create --app nom-du-projet
 
-Sur le dashboard Heroku doit apparaître votre projet créé [https://dashboard.heroku.com/apps].
+Sur le dashboard Heroku doit apparaître votre projet créé [https://dashboard.heroku.com/apps](https://dashboard.heroku.com/apps).
 - Cliquer sur le projet et aller dans l'onglet "Deploy".
 - Cliquer sur "Connect to Github".
 - Sélectionner votre projet sur Github en recherchant le nom du repo.
@@ -46,12 +48,14 @@ Sur le dashboard Heroku doit apparaître votre projet créé [https://dashboard.
 
 - Pour connaître les infos de connexion database:
     $ heroku config
+
 Cela donnera en retour les infos sous la forme:
     DATABASE_URL: postgres://erkzefgphjmkyx:c734186548093ef987ed83f01ef3d7885cdbafc1fc0379713809281c3bb0e60f@ec2-184-73-167-43.compute-1.amazonaws.com:5432/d8rtr5dppc4hd1
     {DB_CONNECTION}://{DB_USERNAME}:{DB_PASSWORD}@{DB_HOST}:{DB_PORT}/{DB_DATABASE}
 
 - Pour générer la clé de connexion database:
     $ heroku run php artisan key:generate --show
+
 Cela donnera en retour l'info sous la forme:
     base64:3LXTBB5F1gvi/GG1fopbqmg+O4NnDj7D7FEGRnuzn5Y=
 
