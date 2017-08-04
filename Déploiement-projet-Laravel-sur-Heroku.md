@@ -44,7 +44,7 @@ Sur le dashboard Heroku doit apparaître votre projet créé [https://dashboard.
 ### Ajouter une base de données PostgreSql
     $ heroku addons:create heroku-postgresql:hobby-dev
 
-- Pour connaître les infos de connexion database:
+Pour connaître les infos de connexion database:
     $ heroku config
     
 
