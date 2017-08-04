@@ -33,6 +33,12 @@
 * Lien pour utilisation en ligne
 * Pitch du projet en anglais en 2 min.
 
+# Rendu   
+07/08 à midi.
+
+# Présentation
+07/08 après-midi.
+
 ## Liens
 ### CV/Insertion
 
