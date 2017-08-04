@@ -44,7 +44,7 @@ Sur le dashboard Heroku doit apparaître votre projet créé [https://dashboard.
 ### Ajouter une base de données PostgreSql
     $ heroku addons:create heroku-postgresql:hobby-dev
 
-##### Pour connaître les infos de connexion database:
+###### Pour connaître les infos de connexion database:
     $ heroku config
     
 
@@ -52,7 +52,7 @@ Cela donnera en retour les infos sous la forme:        `DATABASE_URL:postgres://
 Correspondance:
     `{DB_CONNECTION}://{DB_USERNAME}:{DB_PASSWORD}@{DB_HOST}:{DB_PORT}/{DB_DATABASE}`
 
-- Pour générer la clé de connexion database:
+###### Pour générer la clé de connexion database:
     $ heroku run php artisan key:generate --show
 
 Cela donnera en retour l'info sous la forme:
@@ -60,10 +60,10 @@ Cela donnera en retour l'info sous la forme:
 
 
 ### Configurer les informations de connexion
-- Ligne de commande sous la forme:
+###### Ligne de commande sous la forme:
      $ heroku config:set {nom de la variable}={valeur}
 
-- Lignes de commande nécessaires en reprenant l'exemple précédent:
+###### Lignes de commande nécessaires en reprenant l'exemple précédent:
     $ heroku config:set APP_DEBUG=true
     $ heroku config:set APP_KEY=base64:3LXTBB5F1gvi/GG1fopbqmg+O4NnDj7D7FEGRnuzn5Y=
     $ heroku config:set DB_CONNECTION=postgres
