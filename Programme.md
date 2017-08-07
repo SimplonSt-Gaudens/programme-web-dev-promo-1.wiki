@@ -32,6 +32,7 @@ ___
 * [Semaine 30 : vacances]
 * [Semaine 31 : CMS et eCommerce]
 * [Semaine 32 & 33 : Projets pédagogiques](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Projets-p%C3%A9dagogiques-:-le-re-retour)
+* [Semaine 34 : Dernière ligne droite avant le stage]()
 
 
 
