@@ -7,6 +7,13 @@
 * Révisions à la carte
 * Mini-projets au choix, de préférence en rapport avec le stage.
  
+# Petit recap bonus sur les tests unitaires
+* Présentation sur TU et TDD : https://docs.google.com/presentation/d/1nVD5DP8Mf1GX_1L1_Ww1RhwkOBRHpb-WNDlPKy5n4kk/pub?slide=id.p
+* Mocha : https://github.com/mjackson/expect
+* Expect (pour des assertions plus lisibles) : https://mochajs.org/
+* Le repo avec ce qu'on a fait : https://github.com/ldevernay/unittest  
+
+
 # Liens    
 * Comment se la péter à la machine à café : https://hackernoon.com/10-hallway-conversations-in-2017-about-web-development-6db77ade3c18
 * Guide de survie à React (encore) : https://medium.com/@mariusespejo/how-to-navigate-the-react-js-ecosystem-without-getting-lost-43db14b00e08
