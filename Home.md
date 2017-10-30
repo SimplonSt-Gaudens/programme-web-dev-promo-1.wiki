@@ -9,15 +9,7 @@ ___
 ## Présentations
 
 
-
-### 4 août
-* Gena : webpack
-* Lesly : Bolt.cm
-
 ## Dates
-### Vacances
-* du 12 au 20 août
-
 ### Stage
 * du 21 août au 27 octobre
 * puis 3 semaines pour préparer la certification
@@ -29,8 +21,6 @@ ___
 * dans le mois qui suit la fin de formation
 
 # Dates à retenir
-* [Devfest Toulouse](https://devfesttoulouse.fr/) : 28 septembre
-* [Mêlée Numérique](https://stgaudens.simplon.co/) : du 18 au 24 septembre
 
 # Tools
 ___
