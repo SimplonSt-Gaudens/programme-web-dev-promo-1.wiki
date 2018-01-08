@@ -36,7 +36,7 @@ Chaque semaine :
 * Mardi : kata
 * Mercredi : révisions en livecoding
 * Jeudi : randori + ateliers insertion
-* Vendredi : show & tell   
+* Vendredi : évaluation     
 
 # Nos apprenants ont un incroyable talent (voire plusieurs)
 ___
