@@ -72,8 +72,8 @@ L'idée ici est de regarder un peu tout ça dans le but de se construire une cul
 * [https://www.youtube.com/watch?v=f8QosW4_W4o](Big Data)
 * [https://www.youtube.com/watch?v=7ZBe1VFy0gc](The Internet's own boy)
 * [https://www.youtube.com/watch?v=EbDOuZYmv68](La défense des libertés)
-* [https://www.youtube.com/watch?v=z_qo20DiW1A&feature=youtu.be](Dégooglisons internet)
-* (https://hackernoon.com/a-brief-history-of-women-in-computing-e7253ac24306)[Les femmes qui ont inventé l'informatique]
+* [Dégooglisons internet](https://www.youtube.com/watch?v=z_qo20DiW1A&feature=youtu.be)
+* [Les femmes qui ont inventé l'informatique](https://hackernoon.com/a-brief-history-of-women-in-computing-e7253ac24306)
 * [Ils savent tout de nous](https://www.youtube.com/watch?v=uRhtJBplSow)
 
 
