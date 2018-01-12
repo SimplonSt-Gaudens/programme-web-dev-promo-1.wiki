@@ -59,3 +59,11 @@ Exercice intro au javascript [Mini-CRM](https://github.com/SimplonSt-Gaudens/min
 Vous vous souvenez de la ToDoList en Js?
 <http://todomvc.com/>
 
+### Un peu de lecture
+#### Culture web 
+https://www.youtube.com/playlist?list=PLWKjhJtqVAblzbwhT83fRh5nNSHqywxrw
+https://www.youtube.com/playlist?list=PLWKjhJtqVAbmfoj2Th9fvxhHIeqFO7wOy
+https://www.youtube.com/watch?v=lZQqr6Lwjhg
+https://www.youtube.com/watch?v=_yEHa6dIKgg
+
+
