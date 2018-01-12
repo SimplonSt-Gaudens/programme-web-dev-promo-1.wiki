@@ -1,9 +1,9 @@
 # Semaine 3
 ## Objectifs
 * Retrouvailles avec Bootstrap
-* Découverte d’autres frameworks CSS   
+* Découvrir et comparer d’autres frameworks CSS   
 
-## Mardi
+## Lundi
 ### Installation des outils
 Installation des outils nécessaires pour son environnement de travail:
 * [Caddy server](https://caddyserver.com/)
@@ -23,7 +23,7 @@ Par groupe vous allez refaire le site de AirBnB avec les framework CSS qui vous 
 * Table 3 : Semantic UI
 * Table 4 : Foundation  
 
-## Mercredi
+## Mardi
 ### Projet AirBnB :  le retour!
 Par groupe vous allez refaire le site de AirBnB avec les framework CSS qui vous seront assignés par table. Cette fois, on fait tourner les frameworks
 * Table 1 : Semantic UI
@@ -31,12 +31,25 @@ Par groupe vous allez refaire le site de AirBnB avec les framework CSS qui vous 
 * Table 3 : Foundation
 * Table 4 : Semantic UI  
 
-### Bonus
-Et si vous utilisiez tous ces nouveaux outils pour améliorer votre CV?  
+## Mercredi
+### Interlude prise de tête
+#### Kata : synthétiser une liste
+En TDD, écrivez une fonction qui réduise une liste d'entiers positifs sous la forme d'intervalles.
+Exemples : 
+[1, 2, 3, 5, 7, 8] => [1-3, 5, 7-8]
+
+#### S'amuser en codant
+Pour le reste de la journée, codingame en compétition ou codewars, au choix de chacun.
+Dans tous les cas : notez quelque part tout ce que vous aurez appris aujourd'hui. 
+A 16h30, on arrête tout pour restituer ce que chacun aura appris.
 
 ## Jeudi
+### Projet AirBnB :  la vengeance!
+Allez, c'est reparti pour faire tourner les frameworks.
+Cette fois, c'est simple, vous allez plancher sur celui que vous n'avez pas encore vu! 
 
-Journée de team-building et apprendre à apprendre avec Victor.
+### Bonus
+Et si vous utilisiez tous ces nouveaux outils pour améliorer votre CV?  
 
 ## Vendredi
 
