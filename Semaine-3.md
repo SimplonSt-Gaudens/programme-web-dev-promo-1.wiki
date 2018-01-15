@@ -38,6 +38,9 @@ En TDD, écrivez une fonction qui réduise une liste d'entiers positifs sous la 
 Exemples : 
 [1, 2, 3, 5, 7, 8] => [1-3, 5, 7-8]
 
+##### Ressources
+* [Le tuto qui va bien sur codecademy](https://www.codecademy.com/beta-catalog/subject/testing)
+
 #### S'amuser en codant
 Pour le reste de la journée, codingame en compétition ou codewars, au choix de chacun.
 Dans tous les cas : notez quelque part tout ce que vous aurez appris aujourd'hui. 
