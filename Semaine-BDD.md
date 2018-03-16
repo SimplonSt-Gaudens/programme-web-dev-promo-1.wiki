@@ -34,9 +34,10 @@ Etre capable de persister des données depuis un applicatif Node.
 * Le journal de bord est bien incrémenté chaque jour.
 * Chaque groupe a vu au moins deux systèmes de persistance et les trois systèmes de persistance ont été couverts par l’ensemble des projets des apprenants.
 
-## Livrable.s
+## Livrables
 * Adresse du repo github.
 * Modèles de conception.
+* Hébergement sous Heroku
 
 DeadLine ??.??.2018
 
