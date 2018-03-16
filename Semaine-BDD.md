@@ -84,6 +84,8 @@ _Conseil :_ Prenez le temps d'explorer les sites officiels, de comprendre commen
 * [npmjs.com](https://www.npmjs.com/) pour trouver les librairies nodejs dont vous allez avoir besoin.
 * [la doc de npm](https://docs.npmjs.com/) pour bien comprendre comment bien utiliser npm. :-)
 * [mongodb.com](https://www.mongodb.com/) le site officiel de mongodb. Vous y trouverez tout ce qu'il faut pour prendre en main mongo à condition de savoir chercher ;).
+* [la doc officielle mysql](https://dev.mysql.com/doc/refman/5.7/en/)
+* [sql data manipulation syntax](https://dev.mysql.com/doc/refman/5.7/en/sql-syntax-data-manipulation.html)
 #### Debriefing : 15 min avant la fin
 On attend des retours sur votre journée.
 ### Mardi : Insertion/suppression d’un post
