@@ -129,6 +129,18 @@ humanYears >= 1
 #### Debriefing : 15 min avant la fin
 ### Jeudi
 #### Stand Up : 15 min.
+#### :smiling_imp: Randori
+```
+J'ai un chat et un chien qui s'appellent Kitten et Puppy.
+
+J'ai oublié à quel moment je les ai eus mais je connais leurs âges respectifs en année de chat et en année de chien.
+
+Trouver depuis combien de temps je possède Kitten et Putty. A retourner sous forme de liste [ownedCat, ownedDog]
+
+NOTES:
+Voir les équivalences utilisées mardi.
+Les résultats doivent être arrondis.
+```
 #### Etape du jour : Réitérer l’exercice sur la deuxième Bdd choisie par le groupe
 ### Vendredi : 
 #### Stand Up : 15 min.
