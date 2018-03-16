@@ -150,4 +150,7 @@ Les résultats doivent être arrondis.
 
 #### Quelques ressources tutos et autres
 [Débuter avec Mongodb](https://zestedesavoir.com/tutoriels/312/debuter-avec-mongodb-pour-node-js/)
+
 [Accès mysql avec node](http://www.developper-jeux-video.com/acces-mysql-nodejs/)
+
+[Un récap sur Nodejs](https://doc.ubuntu-fr.org/nodejs)
