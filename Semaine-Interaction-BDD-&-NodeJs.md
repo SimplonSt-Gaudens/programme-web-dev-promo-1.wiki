@@ -147,3 +147,6 @@ Les résultats doivent être arrondis.
 #### Stand Up : 15 min.
 #### Etape du jour : Réitérer l’exercice sur la deuxième Bdd choisie par le groupe
 #### Présentations
+
+#### Quelques ressources
+[Un tuto très sympa](https://zestedesavoir.com/tutoriels/312/debuter-avec-mongodb-pour-node-js/)
