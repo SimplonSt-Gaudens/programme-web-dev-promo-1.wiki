@@ -148,5 +148,6 @@ Les résultats doivent être arrondis.
 #### Etape du jour : Réitérer l’exercice sur la deuxième Bdd choisie par le groupe
 #### Présentations
 
-#### Quelques ressources
-[Un tuto très sympa](https://zestedesavoir.com/tutoriels/312/debuter-avec-mongodb-pour-node-js/)
+#### Quelques ressources tutos et autres
+[Débuter avec Mongodb](https://zestedesavoir.com/tutoriels/312/debuter-avec-mongodb-pour-node-js/)
+[Accès mysql avec node](http://www.developper-jeux-video.com/acces-mysql-nodejs/)
