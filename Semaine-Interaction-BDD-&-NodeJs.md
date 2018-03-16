@@ -67,13 +67,13 @@ Réaliser un applicatif node qui permet de gérer un blog :
 * Pouvoir changer facilement le système de persistance utilisé par l’applicatif en une ligne de code.
 
 ## Planning de la semaine
-### Lundi : Connexion à une des trois Bdd
+### Lundi
 #### Stand Up (15 min.)
 #### Présentation du projet de la semaine
 #### Choisir les présentations de vendredi
 #### Brainstorming (10 min.)
 Qu'est-ce qu'une BDD ? à quoi sert-elle ? Il y a t-il différentes catégories de Bdd ? pourquoi ? et selon vous pourquoi vous fait-on travailler sur trois BDD différentes ?
-#### Etape du jour
+#### Etape du jour : Connexion à une des trois Bdd
 * Constituer 3 groupes de 5 personnes 
 * Choix des deux Bdd du projet par groupe. Attention organisez-vous et discutez, toutes les bases de données doivent être couvertes.
 * Modélisation de la table post
@@ -90,9 +90,10 @@ _Conseil :_ Prenez le temps d'explorer les sites officiels, de comprendre commen
 * [Sqlite syntax](https://www.sqlite.org/lang.html) le sql version sqlite
 #### Debriefing : 15 min avant la fin
 On attend des retours sur votre journée.
-### Mardi : Insertion/suppression d’un post
+### Mardi
+#### Stand Up (15 min.)
+#### Retour des formateurs sur la semaine précédente : 15 min.
 #### KATA
-
 J'ai un chat et un chien que j'ai eu en même temps ils s'appellent : kitten et puppy.
 C'était il y a quelques humanYears.
 Retourner leur âge respectif tel que : [humanYears,catYears,dogYears] 
@@ -113,23 +114,22 @@ humanYears >= 1
 * +9 années chien pour la seconde année humaine
 * +5 années chien pour chaque année humaine suivante.
 
-***
-
-* Retour des formateurs sur la semaine précédente : 15 min.
+#### Etape du jour : Insertion/suppression d’un post
 * Insertion d’un post
 * Suppression d’un post
 * Organisation du code pour traiter plusieurs commandes (réflexion stratégique)
-* Debriefing : 15 min avant la fin
-### Mercredi : Insertion des commentaires et afficher la liste des posts d’un user
+#### Debriefing : 15 min avant la fin
+### Mercredi
 * Stand Up : 15 min.
+#### Etape du jour : Insertion des commentaires et afficher la liste des posts d’un user
 * Modéliser la table commentaire
 * Création de la table
 * Insertion d’un commentaire
-* Debriefing : 15 min avant la fin
-### Jeudi : Réitérer l’exercice sur la deuxième Bdd choisie par le groupe
+#### Debriefing : 15 min avant la fin
+### Jeudi
 * Stand Up : 15 min.
+#### Etape du jour : Réitérer l’exercice sur la deuxième Bdd choisie par le groupe
 ### Vendredi : 
 * Stand Up : 15 min.
-* Présentation mysql
-* Présentation sqLite
-* Présentation mongoDb
+#### Etape du jour : Réitérer l’exercice sur la deuxième Bdd choisie par le groupe
+#### Présentations
