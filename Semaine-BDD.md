@@ -68,26 +68,32 @@ Réaliser un applicatif node qui permet de gérer un blog :
 
 ## Planning de la semaine
 Travail de groupe : 3 groupes de 5.
-* Jour 1 : Connexion à une des trois Bdd
-  * Retour des formateurs sur la semaine précédente : 15 min.
-  * Brainstorming 10 min.: Qu'est-ce qu'une BDD et pourquoi vous fait-on travailler sur trois BDD différentes ?
-  * Atelier 15 min.: rechercher des liens de références pertinents.
-  * Constitution des groupes : 5 min.
-  * Choix des deux Bdd du projet
-  * Modélisation de la table post
-  * Création de la table
-  * Script d’établissement de la connexion
-  * Debriefing : 15 min avant la fin
-* Jour 2 : Insertion/suppression d’un post
-  * Stand Up : 15 min.
-  * Insertion d’un post
-  * Suppression d’un post
-  * Organisation du code pour traiter plusieurs commandes (réflexion stratégique)
-  * Debriefing : 15 min avant la fin
-* Jour 3 : Insertion des commentaires et afficher la liste des posts d’un user
-  * Modéliser la table commentaire
-  * Création de la table
-  * Insertion d’un commentaire
-  * Debriefing : 15 min avant la fin
-* Jour 4 & 5: Réitérer l’exercice sur la deuxième Bdd choisie par le groupe (& bonus)
-  * Debriefing : 15 min avant la fin
+### Jour 1 : Connexion à une des trois Bdd
+* Retour des formateurs sur la semaine précédente : 15 min.
+* Brainstorming 10 min.: Qu'est-ce qu'une BDD et pourquoi vous fait-on travailler sur trois BDD différentes ?
+* Atelier 15 min.: rechercher des liens de références pertinents.
+* Constitution des groupes : 5 min.
+* Choix des deux Bdd du projet
+* Modélisation de la table post
+* Création de la table
+* Script d’établissement de la connexion
+* Debriefing : 15 min avant la fin
+### Jour 2 : Insertion/suppression d’un post
+* Stand Up : 15 min.
+* Insertion d’un post
+* Suppression d’un post
+* Organisation du code pour traiter plusieurs commandes (réflexion stratégique)
+* Debriefing : 15 min avant la fin
+### Jour 3 : Insertion des commentaires et afficher la liste des posts d’un user
+* Stand Up : 15 min.
+* Modéliser la table commentaire
+* Création de la table
+* Insertion d’un commentaire
+* Debriefing : 15 min avant la fin
+### Jour 4 : Réitérer l’exercice sur la deuxième Bdd choisie par le groupe
+* Stand Up : 15 min.
+### Jour 5: 
+* Stand Up : 15 min.
+* Présentation mysql
+* Présentation sqLite
+* Présentation mongoDb
