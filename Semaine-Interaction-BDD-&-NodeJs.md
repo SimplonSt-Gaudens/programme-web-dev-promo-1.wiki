@@ -93,7 +93,8 @@ On attend des retours sur votre journée.
 ### Mardi
 #### Stand Up (15 min.)
 #### Retour des formateurs sur la semaine précédente : 15 min.
-#### KATA
+#### :smiling_imp: KATA
+```
 J'ai un chat et un chien que j'ai eu en même temps ils s'appellent : kitten et puppy.
 C'était il y a quelques humanYears.
 Retourner leur âge respectif tel que : [humanYears,catYears,dogYears] 
@@ -113,23 +114,23 @@ humanYears >= 1
 * 15 années chien pour la première année humaine
 * +9 années chien pour la seconde année humaine
 * +5 années chien pour chaque année humaine suivante.
-
+```
 #### Etape du jour : Insertion/suppression d’un post
 * Insertion d’un post
 * Suppression d’un post
 * Organisation du code pour traiter plusieurs commandes (réflexion stratégique)
 #### Debriefing : 15 min avant la fin
 ### Mercredi
-* Stand Up : 15 min.
+#### Stand Up : 15 min.
 #### Etape du jour : Insertion des commentaires et afficher la liste des posts d’un user
 * Modéliser la table commentaire
 * Création de la table
 * Insertion d’un commentaire
 #### Debriefing : 15 min avant la fin
 ### Jeudi
-* Stand Up : 15 min.
+#### Stand Up : 15 min.
 #### Etape du jour : Réitérer l’exercice sur la deuxième Bdd choisie par le groupe
 ### Vendredi : 
-* Stand Up : 15 min.
+#### Stand Up : 15 min.
 #### Etape du jour : Réitérer l’exercice sur la deuxième Bdd choisie par le groupe
 #### Présentations
