@@ -38,10 +38,10 @@ Etre capable de persister des données depuis un applicatif Node.
 * Adresse du repo github.
 * Modèles de conception.
 * Hébergement sous Heroku
-
-DeadLine ??.??.2018
-
 A envoyer par mail :  simplon_stgau_formateurs@framalistes.org
+
+## DeadLine 
+A rendre avant dimanche minuit
 
 ## Réalisations attendues
 Réaliser un applicatif node qui permet de gérer un blog :
@@ -67,32 +67,39 @@ Réaliser un applicatif node qui permet de gérer un blog :
 * Pouvoir changer facilement le système de persistance utilisé par l’applicatif en une ligne de code.
 
 ## Planning de la semaine
-Travail de groupe : 3 groupes de 5.
-### Jour 1 : Connexion à une des trois Bdd
-* Retour des formateurs sur la semaine précédente : 15 min.
-* Brainstorming 10 min.: Qu'est-ce qu'une BDD et pourquoi vous fait-on travailler sur trois BDD différentes ?
-* Atelier 15 min.: rechercher des liens de références pertinents.
-* Constitution des groupes : 5 min.
-* Choix des deux Bdd du projet
+### Lundi : Connexion à une des trois Bdd
+#### Stand Up (15 min.)
+#### Présentation du projet de la semaine
+#### Choisir les présentations de vendredi
+#### Brainstorming (10 min.)
+Qu'est-ce qu'une BDD ? à quoi sert-elle ? Il y a t-il différentes catégories de Bdd ? pourquoi ? et selon vous pourquoi vous fait-on travailler sur trois BDD différentes ?
+#### Départ du projet
+* Constituer 3 groupes de 5 personnes 
+* Choix des deux Bdd du projet par groupe. Attention organisez-vous et discutez, toutes les bases de données doivent être couvertes.
 * Modélisation de la table post
 * Création de la table
 * Script d’établissement de la connexion
-* Debriefing : 15 min avant la fin
-### Jour 2 : Insertion/suppression d’un post
-* Stand Up : 15 min.
+#### Resources
+_Conseil :_ Prenez le temps d'explorer les sites officiels, de comprendre comment ils sont organisés et où trouver la bonne information. Pourquoi ? Parce que c'est souvent La meilleure source d'information.
+* [npmjs.com](https://www.npmjs.com/) pour trouver les librairies dont vous allez avoir besoin.
+* [mongodb.com](https://www.mongodb.com/) le site officiel de mongodb. Vous y trouverez tout ce qu'il faut pour prendre en main mongo à condition de savoir chercher ;).
+#### Debriefing : 15 min avant la fin
+On attend des retours sur votre journée.
+### Mardi : Insertion/suppression d’un post
+* Retour des formateurs sur la semaine précédente : 15 min.
 * Insertion d’un post
 * Suppression d’un post
 * Organisation du code pour traiter plusieurs commandes (réflexion stratégique)
 * Debriefing : 15 min avant la fin
-### Jour 3 : Insertion des commentaires et afficher la liste des posts d’un user
+### Mercredi : Insertion des commentaires et afficher la liste des posts d’un user
 * Stand Up : 15 min.
 * Modéliser la table commentaire
 * Création de la table
 * Insertion d’un commentaire
 * Debriefing : 15 min avant la fin
-### Jour 4 : Réitérer l’exercice sur la deuxième Bdd choisie par le groupe
+### Jeudi : Réitérer l’exercice sur la deuxième Bdd choisie par le groupe
 * Stand Up : 15 min.
-### Jour 5: 
+### Vendredi : 
 * Stand Up : 15 min.
 * Présentation mysql
 * Présentation sqLite
