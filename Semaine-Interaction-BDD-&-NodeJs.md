@@ -73,7 +73,7 @@ Réaliser un applicatif node qui permet de gérer un blog :
 #### Choisir les présentations de vendredi
 #### Brainstorming (10 min.)
 Qu'est-ce qu'une BDD ? à quoi sert-elle ? Il y a t-il différentes catégories de Bdd ? pourquoi ? et selon vous pourquoi vous fait-on travailler sur trois BDD différentes ?
-#### Départ du projet
+#### Etape du jour
 * Constituer 3 groupes de 5 personnes 
 * Choix des deux Bdd du projet par groupe. Attention organisez-vous et discutez, toutes les bases de données doivent être couvertes.
 * Modélisation de la table post
@@ -89,6 +89,30 @@ _Conseil :_ Prenez le temps d'explorer les sites officiels, de comprendre commen
 #### Debriefing : 15 min avant la fin
 On attend des retours sur votre journée.
 ### Mardi : Insertion/suppression d’un post
+#### KATA
+
+J'ai un chat et un chien que j'ai eu en même temps ils s'appellent : kitten et puppy.
+C'était il y a quelques humanYears.
+Retourner leur âge respectif tel que : [humanYears,catYears,dogYears] 
+
+_NOTES:_
+
+humanYears >= 1
+
+*Equivalence des années pour le chat :*
+
+* 15 années de chat pour la première année humaine
+* +9 années de chat pour la seconde année humaine
+* +4 année de chat pour chaque année humaine suivante.
+
+*Equivalence des années pour le chien :*
+
+* 15 années chien pour la première année humaine
+* +9 années chien pour la seconde année humaine
+* +5 années chien pour chaque année humaine suivante.
+
+***
+
 * Retour des formateurs sur la semaine précédente : 15 min.
 * Insertion d’un post
 * Suppression d’un post
