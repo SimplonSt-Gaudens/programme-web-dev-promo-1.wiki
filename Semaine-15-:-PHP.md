@@ -188,7 +188,7 @@ Créez une fonction qui renvoie la somme de tous les entiers positifs du tableau
 * [GET et POST](https://www.apprendre-php.com/tutoriels/tutoriel-12-traitement-des-formulaires-avec-get-et-post.html) 
 * [Les tableaux associatifs](https://www.pierre-giraud.com/php-mysql/cours-complet/php-tableaux-associatifs.php)
 * [TDD et PHPUnit](https://code.tutsplus.com/tutorials/lets-tdd-a-simple-app-in-php--net-26186)
-*[Concevoir son site web avec PHP et Mysql](https://openclassrooms.com/fr/courses/918836-concevez-votre-site-web-avec-php-et-mysql)
+* [Concevoir son site web avec PHP et Mysql](https://openclassrooms.com/fr/courses/918836-concevez-votre-site-web-avec-php-et-mysql)
 
 
 
