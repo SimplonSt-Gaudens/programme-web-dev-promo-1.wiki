@@ -147,6 +147,10 @@ php ­S 0.0.0.0:8000 ­t public
 * [Awesome PHP](https://github.com/ziadoz/awesome-php)
 * [PHPStorm, un IDE pour PHP](https://www.jetbrains.com/phpstorm/)
 
+### En image cela donne ça
+![useful image](/Promo2/Capture d'écran 2018-07-18 16.22.17.png)
+
+
 ### Exercices
 * [Attention, un exercice peut en cacher un autre et un autre et...](https://github.com/SimplonTlse02/php-exercise)
 * **ATTENTION : gardez-vous le TP des exos Date pour plus tard.**
