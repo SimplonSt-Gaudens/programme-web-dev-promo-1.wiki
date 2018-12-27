@@ -118,19 +118,13 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 ![UX UI](http://blog.lunaweb.fr/wp-content/uploads/2013/02/UX-UI-Infographie.png)
 * [Comprendre la différence en quelques images] (http://blogdummi.fr/infographie/ux-design-comprendre-design-experience-10-images/)
 
-#### Exercices à rendre dimanche 08/01
+#### Exercices à rendre dimanche
 * [Colors] (https://github.com/SimplonSt-Gaudens/jq-colors)
 * [La revanche du quatre-quarts] (https://github.com/SimplonSt-Gaudens/jq-cookie-clicker)
 
 ## Vendredi  
 ### La vie du codeur  
 * [Cycle de vie du dev] (http://maitre-du-monde.fr/talks/master2student.html)  
-
-### Show & Tell  
-* Visual Studio Code par David
-* Licences logiciel par Thibault
-* OS par Aymeric
-* Canvas par Carole
 
 ### Un peu de jQuery pour finir la semaine
 * [Et si vous n'aviez pas besoin de jQuery?] (http://youmightnotneedjquery.com/)
