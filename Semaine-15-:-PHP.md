@@ -22,7 +22,7 @@ Conçu pour le développement web, peut être aussi utilisé pour des applicatio
 * 2013 | 79 %
 * 2016 | 82 %  
 
-#### En bref  
+#### PHP En bref  
 * Pas de typage
 * Les variables s'écrivent avec un $ au début
 * Les instructions se terminent avec un ;
